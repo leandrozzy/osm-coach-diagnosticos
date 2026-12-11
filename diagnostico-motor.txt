@@ -1,5 +1,5 @@
 DIAGNÓSTICO DO MOTOR — OSM AI Coach
-Jogos com resultado lido: 229 (de 302 registros). Só o que foi lido; sem leitura = fora.
+Jogos com resultado lido: 229 (de 303 registros). Só o que foi lido; sem leitura = fora.
 
 GERAL
 • 103V 46E 80D • 1,55 pts/jogo • aproveitamento 52%
@@ -185,7 +185,7 @@ JOGO DECISIVO (pedidos à IA; só registro, NÃO pesa na tática até haver resu
 • S4 05/12 15:59 vs KF Skënderbeu [AJUSTE] Formação 4-3-3 B→4-5-1; Estilo de jogo Jogo de passe→Remate à vista
 
 O QUE A IA APRENDEU (lições dos últimos jogos)
-• S1: Evite repetir o estilo Jogo de passe devido ao menor rendimento histórico. Prefira manter a formação 4-3-3 combinada com o estilo Jogar pelas alas, que apresenta melhores resultados. — evitar: {"formation":"","style":"Jogo de passe"} — preferir: {"formation":"4-3-3","style":"Jogar pelas alas"}
+• S1: Mantenha a formação 4-3-3 com o estilo Jogar pelas alas que garantiu vitórias recentes. Evite o Jogo de passe pelo baixo rendimento histórico. — evitar: {"formation":"","style":"Jogo de passe"} — preferir: {"formation":"4-3-3","style":"Jogar pelas alas"}
 • S2: Mantenha o 5-3-2 com Contra-ataque que deu certo no último jogo e evite o Jogo de passe, que tem menor rendimento. — evitar: {"formation":"","style":"Jogo de passe"} — preferir: {"formation":"5-3-2","style":"Contra-ataque"}, {"formation":"4-3-3","style":"Jogar pelas alas"}
 • S3: Em sequência de derrotas, evite repetir a formação e o estilo anteriores. Prefira usar o 4-3-3 com Jogar pelas alas, que apresenta melhor aproveitamento histórico. — evitar: {"formation":"4-5-1","style":"Contra-ataque"} — preferir: {"formation":"4-3-3","style":"Jogar pelas alas"}
 • S4: Evite usar o estilo Jogar pelas alas com a 4-3-3 contra rivais em 4-3-3, pois o desempenho tático e a posse de bola foram muito inferiores. O Jogo de passe na 4-3-3 mostrou-se mais eficiente no último confronto direto equilibrado. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"} — preferir: {"formation":"4-3-3","style":"Jogo de passe"}
