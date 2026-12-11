@@ -1,5 +1,5 @@
 {
- "at": 1796959666779,
+ "at": 1796970482447,
  "lastError": null,
  "app": {
   "version": "5.0.555",
@@ -75,7 +75,7 @@
    "labels": []
   },
   "world_clean_v1": "1",
-  "events_ok_at": "1796927052697",
+  "events_ok_at": "1796963494906",
   "news_evo1": "1",
   "gemini_model": "auto",
   "engine_tree": "content:\/\/com.android.externalstorage.documents\/tree\/primary%3ADownload%2FOSM%2FDiagn%C3%B3stico%20Motor",
@@ -95,8 +95,8 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 11\/12 00:27: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
-  "world_last_tick": "1796959546900",
+  "diaggit_status": "Enviado 11\/12 00:28: diagnostico.json, diagnostico.zip",
+  "world_last_tick": "1796970402847",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -105,7 +105,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"56ded9ab530be693ce0c6106db630b1a66e2caa6\",\"diagnostico-motor.txt\":\"5c67152dc439cf11d4a9df3ac28b43481559deec\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"32b64bc2e422d1fe65cdb9543b2b1ef1d8be4da8\",\"diagnostico-motor.txt\":\"5c67152dc439cf11d4a9df3ac28b43481559deec\"}",
   "meta_try_at": "1796908119760",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -156,7 +156,7 @@
    ]
   },
   "clock_on": "1",
-  "events_try_at": "1796927052697",
+  "events_try_at": "1796963494905",
   "coins_try_at": "1796955119992"
  },
  "prefs": {
@@ -225,7 +225,7 @@
   },
   "formations": {},
   "health": {
-   "svc_alive": "1796959631448"
+   "svc_alive": "1796970449939"
   },
   "machine": {
    "current": "3",
@@ -237,35 +237,35 @@
    "alarm_2_pre": "1797003120000",
    "director_hash": "269864694",
    "timer_0_mission_week": "1797194173104",
-   "timer_1_train_MEI": "1796963483144",
+   "timer_1_train_MEI": "-2",
    "timer_2_stad_Capacidade": "1796999566595",
-   "timer_0_mission_new": "1796960179572",
+   "timer_0_mission_new": "-2",
    "tick_armed": "true",
-   "timer_3_train_ATA": "1796963742987",
-   "timer_3_train_MEI": "1796963802987",
-   "fire_log": "11\/12 00:26:10 monitor ativo iniciado\n11\/12 00:25:47 monitor ativo iniciado\n11\/12 00:25:46 monitor ativo iniciado\n10\/12 23:20:03 notificação enviada: ⚽ Faltam 19 min: S3 • Red Bull Bragantin\n10\/12 23:12:10 monitor ativo iniciado\n10\/12 23:11:59 monitor ativo iniciado",
-   "timer_3_train_DEF": "1796963807126",
-   "timer_1_train_GOL": "1796963489857",
+   "timer_3_train_ATA": "-2",
+   "timer_3_train_MEI": "-2",
+   "fire_log": "11\/12 02:57:49 notificação enviada: 🏋 S2 • Treino terminou: Anatoli Gospodi\n11\/12 02:57:48 alarme recebido: timer S2\n11\/12 02:57:47 notificação enviada: 🏋 S2 • Treino terminou: Robert Bauer (d\n11\/12 02:57:46 alarme recebido: timer S2\n11\/12 02:57:39 notificação enviada: 🏋 S2 • Treino terminou: Misael Dávila (\n11\/12 02:57:39 alarme recebido: timer S2",
+   "timer_3_train_DEF": "-2",
+   "timer_1_train_GOL": "-2",
    "timer_4_doctor": "-2",
    "alarm_2_tactic": "1797000240000",
-   "timer_1_train_DEF": "1796963487064",
+   "timer_1_train_DEF": "-2",
    "alarm_1_tactic": "1797034320000",
    "alarm_3_tactic": "1797028740000",
-   "timer_3_train_GOL": "1796963812254",
-   "timer_1_train_ATA": "1796963479144",
+   "timer_3_train_GOL": "-2",
+   "timer_1_train_ATA": "-2",
    "alarm_3_pre": "1797031620000",
    "alarm_1_result": "1797039720000",
    "alarm_2_result": "1797005640000",
-   "timer_2_train_MEI": "1796968659669",
-   "timer_2_train_ATA": "1796968656669",
+   "timer_2_train_MEI": "-2",
+   "timer_2_train_ATA": "-2",
    "timer_1_stad_Relvado": "1796999323942",
    "timer_4_train_MEI": "-2",
    "timer_4_stad_Relvado": "-2",
    "alarm_3_result": "1797034140000",
    "timer_4_train_ATA": "-2",
    "timer_3_stad_Relvado": "1796999830956",
-   "timer_2_train_GOL": "1796968668971",
-   "timer_2_train_DEF": "1796968666971",
+   "timer_2_train_GOL": "-2",
+   "timer_2_train_DEF": "-2",
    "timer_4_train_DEF": "-2",
    "timer_4_train_GOL": "-2",
    "fired_pre_2": "29941404",
@@ -22999,19 +22999,23 @@
      },
      "train_ATA": {
       "at": 1796963479144,
-      "label": "treino: Igor Jesus (avançados)"
+      "label": "treino: Igor Jesus (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1796963483144,
-      "label": "treino: Christos Zafeiris (médios)"
+      "label": "treino: Christos Zafeiris (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1796963487064,
-      "label": "treino: Andrew Omobamidele (defesas)"
+      "label": "treino: Andrew Omobamidele (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1796963489857,
-      "label": "treino: Jonas Urbig (guarda-redes)"
+      "label": "treino: Jonas Urbig (guarda-redes)",
+      "fired": true
      }
     },
     "tlog_R12": {
@@ -43780,19 +43784,23 @@
      },
      "train_ATA": {
       "at": 1796968656669,
-      "label": "treino: Alan Godoy (avançados)"
+      "label": "treino: Alan Godoy (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1796968659669,
-      "label": "treino: Misael Dávila (médios)"
+      "label": "treino: Misael Dávila (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1796968666971,
-      "label": "treino: Robert Bauer (defesas)"
+      "label": "treino: Robert Bauer (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1796968668971,
-      "label": "treino: Anatoli Gospodinov (guarda-redes)"
+      "label": "treino: Anatoli Gospodinov (guarda-redes)",
+      "fired": true
      }
     },
     "tlog_R4": {
@@ -63307,19 +63315,23 @@
      },
      "train_ATA": {
       "at": 1796963742987,
-      "label": "treino: Brennan Johnson (avançados)"
+      "label": "treino: Brennan Johnson (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1796963802987,
-      "label": "treino: Santi Comesana (médios)"
+      "label": "treino: Santi Comesana (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1796963807126,
-      "label": "treino: Timothy Weah (defesas)"
+      "label": "treino: Timothy Weah (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1796963812254,
-      "label": "treino: Berke Özer (guarda-redes)"
+      "label": "treino: Berke Özer (guarda-redes)",
+      "fired": true
      }
     },
     "tlog_R27": {
@@ -85027,7 +85039,8 @@
    },
    "mission_new": {
     "at": 1796960179572,
-    "label": "missões: novas"
+    "label": "missões: novas",
+    "fired": true
    }
   },
   "tips": {
@@ -144396,57 +144409,52 @@
   "00:26:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4992 ms",
   "00:26:06  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 1019 ms",
   "00:26:11  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "00:27:40  Diagnóstico no GitHub: Enviado 11\/12 00:27: diagnostico.json, diagnostico-motor.txt, diagnostico.zip"
+  "00:27:40  Diagnóstico no GitHub: Enviado 11\/12 00:27: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "00:28:02  Diagnóstico no GitHub: Enviado 11\/12 00:28: diagnostico.json, diagnostico.zip",
+  "00:28:11  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "00:36:19  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4810 ms",
+  "00:37:12  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "00:46:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4686 ms",
+  "00:47:14  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "00:56:22  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4901 ms",
+  "00:57:16  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:06:24  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4632 ms",
+  "01:07:18  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:16:26  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5121 ms",
+  "01:17:20  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:26:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4945 ms",
+  "01:26:29  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 880 ms",
+  "01:27:22  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:31:35  Eventos do OSM (calendário): nenhum hoje",
+  "01:32:23  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:36:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4668 ms",
+  "01:37:23  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:46:31  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4920 ms",
+  "01:47:25  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:56:33  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4818 ms",
+  "01:57:27  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:06:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4862 ms",
+  "02:07:29  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:16:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5009 ms",
+  "02:17:30  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:26:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4862 ms",
+  "02:26:39  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 718 ms",
+  "02:27:32  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:36:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4879 ms",
+  "02:37:34  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:46:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4859 ms",
+  "02:47:36  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:56:43  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4571 ms",
+  "02:57:38  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:06:44  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4340 ms",
+  "03:07:39  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:16:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4380 ms",
+  "03:17:41  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:26:48  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4856 ms",
+  "03:26:49  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 610 ms",
+  "03:27:42  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": [
-  "10\/12 10:09:36  Resultados da liga S2: 4 jogos sem cabeçalho de jornada\/fase (sem continuidade), nada salvo",
-  "10\/12 10:09:36  Bolha: ⚠ Resultados: sem o cabeçalho da jornada — role do topo",
-  "10\/12 10:09:36  Outra tela do OSM → S2 [Condição | 16 ESTUPIÑAN | FREE O]",
-  "10\/12 10:09:43  PARA FAZER: S1: tática=sem tática leituras[pre=1h,ana=1h,rival=1h] | S2: tática=pronta leituras[pre=0h,ana=0h,rival=0h] | S3: tática=sem tática leituras[pre=1h,ana=1h,rival=1h] | S1 Plantel(u1): última leitura há 20 h: forma e cartões antes do jogo | S2 Calendário(u1): o calendário lido não chega às últimas rodadas (faltam 3): role até o fim para eu ter os resultados | S3 Treinamento(u2): 1 treino(s) terminou: reclame e coloque outro jogador",
-  "10\/12 10:09:44  Resultados da liga S2: 4 jogos sem cabeçalho de jornada\/fase (sem continuidade), nada salvo",
-  "10\/12 10:09:44  Bolha: ⚠ Resultados: sem o cabeçalho da jornada — role do topo",
-  "10\/12 10:09:44  Outra tela do OSM → S2 [Condição | 16 ESTUPIÑAN | FREE O]",
-  "10\/12 10:09:48  Resultados da liga S2: 4 jogos sem cabeçalho de jornada\/fase (sem continuidade), nada salvo",
-  "10\/12 10:09:48  Bolha: ⚠ Resultados: sem o cabeçalho da jornada — role do topo",
-  "10\/12 10:09:48  Outra tela do OSM → S2 [Condição | 16 ESTUPIÑAN | FREE O]",
-  "10\/12 10:10:03  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "10\/12 10:10:05  Foto de Busch ← A. Busch (Denmark, 23)",
-  "10\/12 10:10:07  Cartões do campo S2: 4 lidos • 0 recortados agora • 0 já tinham recorte • 3 silhueta (sem foto no OSM) • 0 borrados • 1 sem jogador casado • 0 pequenos (2448×1080)",
-  "10\/12 10:10:07  Descartada: sem barra do OSM",
-  "10\/12 10:10:10  Cartões do campo S2: 10 lidos • 0 recortados agora • 0 já tinham recorte • 8 silhueta (sem foto no OSM) • 0 borrados • 2 sem jogador casado • 0 pequenos (2448×1080)",
-  "10\/12 10:10:10  Resultados da liga S2: 4 jogos sem cabeçalho de jornada\/fase (sem continuidade), nada salvo",
-  "10\/12 10:10:10  Bolha: ⚠ Resultados: sem o cabeçalho da jornada — role do topo",
-  "10\/12 10:10:10  Outra tela do OSM → S2 [Condição | 16 ESTUPIÑÁN | FREE]",
-  "10\/12 10:10:11  Cartões do campo S2: 11 lidos • 0 recortados agora • 0 já tinham recorte • 8 silhueta (sem foto no OSM) • 0 borrados • 3 sem jogador casado • 0 pequenos (2448×1080)",
-  "10\/12 10:10:11  Resultados da liga S2: 4 jogos sem cabeçalho de jornada\/fase (sem continuidade), nada salvo",
-  "10\/12 10:10:11  Bolha: ⚠ Resultados: sem o cabeçalho da jornada — role do topo",
-  "10\/12 10:10:11  Outra tela do OSM → S2 [Condição | 16 ESTUPIÑÁN | FREE O]",
-  "10\/12 10:10:11  Foto de Sowerbu: sem acerto seguro (0 resultados)",
-  "10\/12 10:10:15  Descartada: sem barra do OSM",
-  "10\/12 10:10:16  Outra tela do OSM → S2 [Selecionar | Seleciona os teus Especialistas para melhorares o desempe]",
-  "10\/12 10:10:17  JOGOS de Golovin: bloco de estatísticas não visto neste quadro",
-  "10\/12 10:10:17  Cartão grande de Golovin: o OSM mostra SILHUETA (sem foto)",
-  "10\/12 10:10:17  Cartões do campo S2: 4 lidos • 0 recortados agora • 0 já tinham recorte • 3 silhueta (sem foto no OSM) • 0 borrados • 1 sem jogador casado • 0 pequenos (2448×1080)",
-  "10\/12 10:10:17  Especialistas → S2 (+1 campos)",
-  "10\/12 10:10:19  Descartada: sem barra do OSM",
-  "10\/12 10:10:19  Foto web de Sowerbu: nenhum jogador nascido em 2001 no Wikidata",
-  "10\/12 10:10:19  Modelo da comunidade: a IA respondeu sem o JSON das regras; tente de novo mais tarde",
-  "10\/12 10:10:20  Descartada: sem barra do OSM",
-  "10\/12 10:10:22  Especialistas → S2 (+1 campos)",
-  "10\/12 10:10:24  JOGOS de Heuer Fernandes: bloco de estatísticas não visto neste quadro",
-  "10\/12 10:10:24  Cartão grande de Heuer Fernandes: quadro borrado (nitidez 2.3), espere a tela parar",
-  "10\/12 10:10:24  Especialistas → S2 (+1 campos)",
-  "10\/12 10:10:25  Descartada: sem barra do OSM",
-  "10\/12 10:10:26  Rosto de Heuer Fernandes recortado do CARTÃO GRANDE (nitidez 3.2)",
-  "10\/12 10:10:26  BOLHA S2: ✅ Foto de Heuer Fernandes capturada e salva no app (Elenco S2).",
-  "10\/12 10:10:26  Especialistas → S2 (+1 campos)",
-  "10\/12 10:10:27  Descartada: sem barra do OSM",
-  "10\/12 10:10:28  Cartão grande de Heuer Fernandes: já tinha foto igual ou mais nítida",
-  "10\/12 10:10:28  Especialistas → S2 (+1 campos)",
-  "10\/12 10:10:30  Descartada: sem barra do OSM",
-  "10\/12 10:10:31  Especialistas → S2 (+1 campos)",
-  "10\/12 10:10:34  Cartão grande de Heuer Fernandes: quadro borrado (nitidez 2.8), espere a tela parar",
-  "10\/12 10:10:34  Especialistas → S2 (+1 campos)",
   "10\/12 10:10:35  Descartada: sem barra do OSM",
   "10\/12 10:10:36  Tática → S2 [Europa Point | leandrozzy | Estilo de jogo]",
   "10\/12 10:10:49  Tática → S2 [Táticas por sector ? | FREE | Avançados]",
@@ -147398,6 +147406,54 @@
   "11\/12 00:26:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4992 ms",
   "11\/12 00:26:06  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 1019 ms",
   "11\/12 00:26:11  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "11\/12 00:27:40  Diagnóstico no GitHub: Enviado 11\/12 00:27: diagnostico.json, diagnostico-motor.txt, diagnostico.zip"
+  "11\/12 00:27:40  Diagnóstico no GitHub: Enviado 11\/12 00:27: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "11\/12 00:28:02  Diagnóstico no GitHub: Enviado 11\/12 00:28: diagnostico.json, diagnostico.zip",
+  "11\/12 00:28:11  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 00:36:19  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4810 ms",
+  "11\/12 00:36:23  PARA FAZER: S1: tática=faltam leituras montada leituras[pre=1h,ana=-,rival=-] | S2: tática=pronta montada leituras[pre=1h,ana=9h,rival=9h] | S3: tática=faltam leituras montada leituras[pre=1h,ana=-,rival=-] | S3 Plantel(u1): última leitura há 14 h: forma e cartões antes do jogo | S0 Missões(u1): novas missões já devem estar disponíveis",
+  "11\/12 00:37:12  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 00:46:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4686 ms",
+  "11\/12 00:47:14  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 00:56:22  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4901 ms",
+  "11\/12 00:57:16  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 00:57:20  PARA FAZER: S1: tática=faltam leituras montada leituras[pre=1h,ana=-,rival=-] | S2: tática=pronta montada leituras[pre=1h,ana=9h,rival=9h] | S3: tática=faltam leituras montada leituras[pre=1h,ana=-,rival=-] | S2 Plantel(u1): última leitura há 12 h: forma e cartões antes do jogo | S3 Plantel(u1): última leitura há 14 h: forma e cartões antes do jogo | S0 Missões(u1): novas missões já devem estar disponíveis",
+  "11\/12 01:06:24  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4632 ms",
+  "11\/12 01:07:18  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 01:16:26  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5121 ms",
+  "11\/12 01:17:20  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 01:26:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4945 ms",
+  "11\/12 01:26:29  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 880 ms",
+  "11\/12 01:27:22  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 01:31:27  PARA FAZER: S1: tática=faltam leituras montada leituras[pre=2h,ana=-,rival=-] | S2: tática=pronta montada leituras[pre=2h,ana=10h,rival=10h] | S3: tática=faltam leituras montada leituras[pre=2h,ana=-,rival=-] | S1 Treinamento(u2): 2 treino(s) terminou: reclame e coloque outro jogador | S2 Plantel(u1): última leitura há 12 h: forma e cartões antes do jogo | S3 Plantel(u1): última leitura há 15 h: forma e cartões antes do jogo | S0 Missões(u1): novas missões já devem estar disponíveis",
+  "11\/12 01:31:35  Eventos do OSM (calendário): nenhum hoje",
+  "11\/12 01:32:23  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 01:36:27  PARA FAZER: S1: tática=faltam leituras montada leituras[pre=2h,ana=-,rival=-] | S2: tática=pronta montada leituras[pre=2h,ana=10h,rival=10h] | S3: tática=faltam leituras montada leituras[pre=2h,ana=-,rival=-] | S1 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S2 Plantel(u1): última leitura há 12 h: forma e cartões antes do jogo | S3 Treinamento(u2): 1 treino(s) terminou: reclame e coloque outro jogador | S3 Plantel(u1): última leitura há 15 h: forma e cartões antes do jogo | S0 Missões(u1): novas missões já devem estar disponíveis",
+  "11\/12 01:36:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4668 ms",
+  "11\/12 01:37:23  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 01:46:31  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4920 ms",
+  "11\/12 01:47:25  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 01:56:33  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4818 ms",
+  "11\/12 01:57:27  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 02:06:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4862 ms",
+  "11\/12 02:07:29  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 02:16:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5009 ms",
+  "11\/12 02:17:30  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 02:26:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4862 ms",
+  "11\/12 02:26:39  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 718 ms",
+  "11\/12 02:27:32  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 02:36:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4879 ms",
+  "11\/12 02:37:34  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 02:46:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4859 ms",
+  "11\/12 02:47:36  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 02:56:43  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4571 ms",
+  "11\/12 02:57:38  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 02:57:42  PARA FAZER: S1: tática=faltam leituras montada leituras[pre=3h,ana=-,rival=-] | S2: tática=pronta montada leituras[pre=3h,ana=11h,rival=11h] | S3: tática=faltam leituras montada leituras[pre=3h,ana=-,rival=-] | S1 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S2 Treinamento(u2): 2 treino(s) terminou: reclame e coloque outro jogador | S2 Plantel(u1): última leitura há 14 h: forma e cartões antes do jogo | S3 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Plantel(u1): última leitura há 16 h: forma e cartões antes do jogo | S0 Missões(u1): n",
+  "11\/12 03:06:44  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4340 ms",
+  "11\/12 03:07:39  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 03:16:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4380 ms",
+  "11\/12 03:17:41  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 03:26:48  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4856 ms",
+  "11\/12 03:26:49  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 610 ms",
+  "11\/12 03:27:42  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ]
 }
