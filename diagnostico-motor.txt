@@ -14,6 +14,52 @@ HUMANO × CPU
 • Contra humano: 1,24 pts/jogo (53V 35E 68D, 156 jogos) — neutro
 • Contra CPU: 3,00 pts/jogo (32V 0E 0D, 32 jogos) — funcionando
 
+TÁTICA × RIVAL HUMANO / CPU (jogos, pts/jogo, com tática jogada confirmada)
+Contra HUMANO (156 jogos, 22 confirmados)
+• 4-3-3 A • Jogar pelas alas: 60 jogos, 1,58 pts/jogo (28V 11E 21D), 13 confirmados
+• 4-3-3 B • Jogo de passe: 19 jogos, 1,21 pts/jogo (6V 5E 8D), 3 confirmados
+• 4-3-3 B • Jogar pelas alas: 15 jogos, 2,00 pts/jogo (9V 3E 3D), 1 confirmado
+• 5-2-3 B • Remate à vista: 9 jogos, 0,67 pts/jogo (1V 3E 5D), 0 confirmados
+• 5-4-1 A • Contra-ataque: 5 jogos, 0,40 pts/jogo (0V 2E 3D), 0 confirmados
+• 5-3-2 • Remate à vista: 5 jogos, 0,80 pts/jogo (1V 1E 3D), 0 confirmados
+• 4-5-1 • Contra-ataque: 4 jogos, 0,00 pts/jogo (0V 0E 4D), 0 confirmados
+• 4-3-3 B • Remate à vista: 4 jogos, 0,25 pts/jogo (0V 1E 3D), 0 confirmados
+• 4-3-3 A • Contra-ataque: 3 jogos, 0,67 pts/jogo (0V 2E 1D), 0 confirmados
+• 4-2-3-1 • Contra-ataque: 3 jogos, 0,00 pts/jogo (0V 0E 3D), 0 confirmados
+• 4-4-2 A • Jogar pelas alas: 3 jogos, 1,33 pts/jogo (1V 1E 1D), 0 confirmados
+• 4-4-2 A • Contra-ataque: 2 jogos, 1,50 pts/jogo (1V 0E 1D), 0 confirmados — poucos jogos
+• 5-2-3 A • Contra-ataque: 2 jogos, 2,00 pts/jogo (1V 1E 0D), 0 confirmados — poucos jogos
+• 4-2-3-1 • Remate à vista: 2 jogos, 0,50 pts/jogo (0V 1E 1D), 0 confirmados — poucos jogos
+• 5-3-2 • Jogo de passe: 2 jogos, 0,50 pts/jogo (0V 1E 1D), 1 confirmado — poucos jogos
+• 3-4-3 A • Jogar pelas alas: 2 jogos, 0,00 pts/jogo (0V 0E 2D), 0 confirmados — poucos jogos
+• 4-2-3-1 • Jogar pelas alas: 2 jogos, 0,50 pts/jogo (0V 1E 1D), 0 confirmados — poucos jogos
+• 4-3-3 • Jogar pelas alas: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 0 confirmados — poucos jogos
+• 5-3-2 • Jogar pelas alas: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
+• 4-3-3 A • Bola longa: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
+• 4-3-3 A • Jogo de passe: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 1 confirmado — poucos jogos
+• 3-4-3 B • Remate à vista: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 1 confirmado — poucos jogos
+• 5-3-2 • Contra-ataque: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 1 confirmado — poucos jogos
+• 4-4-2 B • Jogo de passe: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
+• 5-4-1 A • Jogo de passe: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
+• 3-5-2 • Jogo de passe: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
+• 3-2-3-2 • Jogo de passe: 1 jogo, 1,00 pts/jogo (0V 1E 0D), 0 confirmados — poucos jogos
+• 4-2-4 A • Jogar pelas alas: 1 jogo, 1,00 pts/jogo (0V 1E 0D), 0 confirmados — poucos jogos
+• 4-5-1 • Jogo de passe: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 1 confirmado — poucos jogos
+• 4-5-1 • Jogar pelas alas: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
+• 5-2-3 A • Jogar pelas alas: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
+Contra CPU (32 jogos, 10 confirmados)
+• 4-3-3 A • Jogar pelas alas: 15 jogos, 3,00 pts/jogo (15V 0E 0D), 7 confirmados
+• 4-3-3 B • Jogo de passe: 4 jogos, 3,00 pts/jogo (4V 0E 0D), 0 confirmados
+• 4-3-3 B • Jogar pelas alas: 3 jogos, 3,00 pts/jogo (3V 0E 0D), 0 confirmados
+• 3-2-3-2 • Jogo de passe: 3 jogos, 3,00 pts/jogo (3V 0E 0D), 0 confirmados
+• 4-3-3 A • Jogo de passe: 2 jogos, 3,00 pts/jogo (2V 0E 0D), 2 confirmados — poucos jogos
+• 3-4-3 B • Jogar pelas alas: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 0 confirmados — poucos jogos
+• 4-3-3 • Jogar pelas alas: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 0 confirmados — poucos jogos
+• 4-2-4 B • Jogo de passe: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 1 confirmado — poucos jogos
+• 3-3-4 B • Jogo de passe: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 0 confirmados — poucos jogos
+• 5-3-2 • Jogo de passe: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 0 confirmados — poucos jogos
+  Rival não identificado (humano ou CPU) fica fora. Confirmado = tática jogada lida inteira neste jogo.
+
 CASA × FORA
 • Fora: 1,38 pts/jogo (46V 21E 48D, 115 jogos) — neutro
 • Em casa: 1,71 pts/jogo (55V 23E 32D, 110 jogos) — neutro
