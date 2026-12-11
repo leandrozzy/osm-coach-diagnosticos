@@ -1,5 +1,5 @@
 {
- "at": 1796959642743,
+ "at": 1796959666779,
  "lastError": null,
  "app": {
   "version": "5.0.555",
@@ -95,6 +95,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
+  "diaggit_status": "Enviado 11\/12 00:27: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
   "world_last_tick": "1796959546900",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -104,6 +105,7 @@
    ]
   },
   "world_mobile_data": "1",
+  "diaggit_last": "{\"diagnostico.json\":\"56ded9ab530be693ce0c6106db630b1a66e2caa6\",\"diagnostico-motor.txt\":\"5c67152dc439cf11d4a9df3ac28b43481559deec\"}",
   "meta_try_at": "1796908119760",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -137,6 +139,7 @@
     "…kSu7"
    ]
   },
+  "diaggit_on": "1",
   "diaggit_token": {
    "count": 1,
    "labels": [
@@ -144392,10 +144395,10 @@
   "00:25:46  Dicas semanais: Ainda não é hora (próxima janela estimada).",
   "00:26:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4992 ms",
   "00:26:06  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 1019 ms",
-  "00:26:11  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "00:26:11  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "00:27:40  Diagnóstico no GitHub: Enviado 11\/12 00:27: diagnostico.json, diagnostico-motor.txt, diagnostico.zip"
  ],
  "live": [
-  "10\/12 10:09:36  Cartões do campo S2: 10 lidos • 0 recortados agora • 0 já tinham recorte • 8 silhueta (sem foto no OSM) • 0 borrados • 2 sem jogador casado • 0 pequenos (2448×1080)",
   "10\/12 10:09:36  Resultados da liga S2: 4 jogos sem cabeçalho de jornada\/fase (sem continuidade), nada salvo",
   "10\/12 10:09:36  Bolha: ⚠ Resultados: sem o cabeçalho da jornada — role do topo",
   "10\/12 10:09:36  Outra tela do OSM → S2 [Condição | 16 ESTUPIÑAN | FREE O]",
@@ -147394,6 +147397,7 @@
   "11\/12 00:25:47  PARA FAZER: S1: tática=faltam leituras montada leituras[pre=1h,ana=-,rival=-] | S2: tática=pronta montada leituras[pre=1h,ana=8h,rival=8h] | S3: tática=faltam leituras montada leituras[pre=0h,ana=-,rival=-] | S3 Plantel(u1): última leitura há 14 h: forma e cartões antes do jogo",
   "11\/12 00:26:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4992 ms",
   "11\/12 00:26:06  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 1019 ms",
-  "11\/12 00:26:11  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "11\/12 00:26:11  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11\/12 00:27:40  Diagnóstico no GitHub: Enviado 11\/12 00:27: diagnostico.json, diagnostico-motor.txt, diagnostico.zip"
  ]
 }
