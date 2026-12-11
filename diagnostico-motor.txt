@@ -1,12 +1,12 @@
 DIAGNÓSTICO DO MOTOR — OSM AI Coach
-Jogos com resultado lido: 229 (de 303 registros). Só o que foi lido; sem leitura = fora.
+Jogos com resultado lido: 217 (de 238 registros). Só o que foi lido; sem leitura = fora.
 
 GERAL
-• 102V 47E 80D • 1,54 pts/jogo • aproveitamento 51%
-• Gols: 73–62 em 41 jogos com placar (média 1,78 a favor, 1,51 contra); marcou em 35, sem sofrer em 8
+• 95V 45E 77D • 1,52 pts/jogo • aproveitamento 51%
+• Gols: 40–45 em 26 jogos com placar (média 1,54 a favor, 1,73 contra); marcou em 22, sem sofrer em 2
 • Remates (jogos com os 2 lados lidos: 142): 10,56 a favor × 9,70 contra por jogo
-• Liga: 43V 16E 25D (1,73 pts/jogo, 84 jogos)
 • Sem marca: 50V 31E 50D (1,38 pts/jogo, 131 jogos)
+• Liga: 36V 14E 22D (1,69 pts/jogo, 72 jogos)
 • Copa: 3V 0E 2D (1,80 pts/jogo, 5 jogos)
 • Batalha: 6V 0E 3D (2,00 pts/jogo, 9 jogos)
 
@@ -38,8 +38,8 @@ Contra HUMANO (156 jogos, 22 confirmados)
 • 4-3-3 A • Bola longa: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
 • 4-3-3 A • Jogo de passe: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 1 confirmado — poucos jogos
 • 3-4-3 B • Remate à vista: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 1 confirmado — poucos jogos
-• 5-3-2 • Contra-ataque: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 1 confirmado — poucos jogos
 • 4-4-2 B • Jogo de passe: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
+• 5-3-2 • Contra-ataque: 1 jogo, 3,00 pts/jogo (1V 0E 0D), 1 confirmado — poucos jogos
 • 5-4-1 A • Jogo de passe: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
 • 3-5-2 • Jogo de passe: 1 jogo, 0,00 pts/jogo (0V 0E 1D), 0 confirmados — poucos jogos
 • 3-2-3-2 • Jogo de passe: 1 jogo, 1,00 pts/jogo (0V 1E 0D), 0 confirmados — poucos jogos
@@ -61,8 +61,8 @@ Contra CPU (32 jogos, 10 confirmados)
   Rival não identificado (humano ou CPU) fica fora. Confirmado = tática jogada lida inteira neste jogo.
 
 CASA × FORA
-• Fora: 1,37 pts/jogo (45V 22E 48D, 115 jogos) — neutro
-• Em casa: 1,71 pts/jogo (55V 23E 32D, 110 jogos) — neutro
+• Fora: 1,36 pts/jogo (42V 21E 45D, 108 jogos) — neutro
+• Em casa: 1,67 pts/jogo (51V 22E 32D, 105 jogos) — neutro
 
 TÁTICAS JOGADAS (confirmadas na tela Tática)
 • 4-3-3 A • Jogar pelas alas: 2,15 pts/jogo (14V 1E 5D, 20 jogos) — funcionando
@@ -70,8 +70,8 @@ TÁTICAS JOGADAS (confirmadas na tela Tática)
 • 4-3-3 B • Jogo de passe: 1,00 pts/jogo (1V 0E 2D, 3 jogos) — atenção
 • 4-3-3 B • Jogar pelas alas: 0,00 pts/jogo (0V 0E 1D, 1 jogo) — poucos jogos
 • 3-4-3 B • Remate à vista: 3,00 pts/jogo (1V 0E 0D, 1 jogo) — poucos jogos
-• 5-3-2 • Contra-ataque: 3,00 pts/jogo (1V 0E 0D, 1 jogo) — poucos jogos
 • 4-2-4 B • Jogo de passe: 3,00 pts/jogo (1V 0E 0D, 1 jogo) — poucos jogos
+• 5-3-2 • Contra-ataque: 3,00 pts/jogo (1V 0E 0D, 1 jogo) — poucos jogos
 • 4-5-1 • Jogo de passe: 3,00 pts/jogo (1V 0E 0D, 1 jogo) — poucos jogos
 • 5-3-2 • Jogo de passe: 0,00 pts/jogo (0V 0E 1D, 1 jogo) — poucos jogos
   Só aqui a tática é fato lido. n<3 não conclui nada.
@@ -143,13 +143,13 @@ FORÇA RELATIVA DO RIVAL
 • azarão (−9 a −3): 0,78 pts/jogo (9V 12E 29D, 50 jogos) — atenção
 • favorito forte (≥ +10): 2,91 pts/jogo (45V 2E 0D, 47 jogos) — funcionando
 • parelho (−2 a +2): 1,30 pts/jogo (15V 11E 17D, 43 jogos) — neutro
-• força desconhecida: 1,44 pts/jogo (14V 10E 12D, 36 jogos) — neutro
 • azarão forte (≤ −10): 0,55 pts/jogo (3V 8E 20D, 31 jogos) — atenção
+• força desconhecida: 1,21 pts/jogo (7V 8E 9D, 24 jogos) — neutro
 • favorito (+3 a +9): 2,36 pts/jogo (16V 4E 2D, 22 jogos) — funcionando
 
 POR SLOT
-• Slot 1: 2,19 pts/jogo (43V 9E 11D, 63 jogos) — funcionando
-• Slot 2: 1,87 pts/jogo (32V 7E 16D, 55 jogos) — neutro
+• Slot 1: 2,23 pts/jogo (37V 7E 9D, 53 jogos) — funcionando
+• Slot 2: 1,89 pts/jogo (31V 7E 15D, 53 jogos) — neutro
 • Slot 3: 0,97 pts/jogo (15V 23E 32D, 70 jogos) — atenção
 • Slot 4: 1,07 pts/jogo (12V 8E 21D, 41 jogos) — neutro
 
@@ -171,8 +171,8 @@ O QUE NÃO FUNCIONOU (≥3 jogos, ≤1,0 pts/jogo)
 • 4-3-3 B • Jogo de passe: 1,00 pts/jogo (1V 0E 2D, 3 jogos) — atenção
 
 COBERTURA DOS DADOS
-• 229 jogos com resultado • 41 com placar • 142 com remates • 32 com tática jogada confirmada
-• 197 jogo(s) sem tática confirmada: o motor não sabe com certeza o que foi jogado neles (abra a tela Tática do OSM antes dos jogos).
+• 217 jogos com resultado • 26 com placar • 142 com remates • 32 com tática jogada confirmada
+• 185 jogo(s) sem tática confirmada: o motor não sabe com certeza o que foi jogado neles (abra a tela Tática do OSM antes dos jogos).
 
 APRENDIZADO DO MOTOR (o que pode bonificar, punir ou vetar)
 • Entram: 31 registro(s) com partida inequívoca, resultado e tática jogada INTEIRA confirmada
