@@ -193,7 +193,7 @@ JOGO DECISIVO (pedidos à IA; só registro, NÃO pesa na tática até haver resu
 O QUE A IA APRENDEU (lições dos últimos jogos)
 • S1: Mantenha a formação 4-3-3 com o estilo Jogar pelas alas que garantiu vitórias recentes. Evite o Jogo de passe pelo baixo rendimento histórico. — evitar: {"formation":"","style":"Jogo de passe"} — preferir: {"formation":"4-3-3","style":"Jogar pelas alas"}
 • S2: Mantenha o 5-3-2 com Contra-ataque que deu certo no último jogo e evite o Jogo de passe, que tem menor rendimento. — evitar: {"formation":"","style":"Jogo de passe"} — preferir: {"formation":"5-3-2","style":"Contra-ataque"}, {"formation":"4-3-3","style":"Jogar pelas alas"}
-• S3: Evite repetir as táticas que perderam na sequência de derrotas e busque alternativas no histórico com melhor aproveitamento para pontuar. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"}, {"formation":"4-5-1","style":"Contra-ataque"} — preferir: {"formation":"4-2-3-1","style":"Jogo de passe"}
+• S3: Evite repetir formações e estilos que perderam recentemente contra rivais fortes. Prefira o estilo Contra-ataque, que apresentou melhor aproveitamento real nos dados. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"}, {"formation":"4-5-1","style":""} — preferir: {"formation":"5-3-2","style":"Contra-ataque"}
 • S4: Evite usar o estilo Jogar pelas alas com a 4-3-3 contra rivais em 4-3-3, pois o desempenho tático e a posse de bola foram muito inferiores. O Jogo de passe na 4-3-3 mostrou-se mais eficiente no último confronto direto equilibrado. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"} — preferir: {"formation":"4-3-3","style":"Jogo de passe"}
 
 LIMITES: amostra pequena; correlação não é causa; Liga, Copa e Batalha nunca são somadas na análise do motor.
