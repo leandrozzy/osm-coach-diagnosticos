@@ -1,5 +1,5 @@
 {
- "at": 1797064131253,
+ "at": 1797074957044,
  "lastError": null,
  "app": {
   "version": "5.0.568",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 12\/12 02:28: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviado 12\/12 05:29: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797029302585",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"805e8131c6e1054d5ee4a1bfb97121f152074690\",\"diagnostico-motor.txt\":\"64a15ca9df1f2ab9f4145c84272e7f6f7cd82ba1\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"61c0ece85d961e818e54208311d270cd39bc5472\",\"diagnostico-motor.txt\":\"64a15ca9df1f2ab9f4145c84272e7f6f7cd82ba1\"}",
   "meta_try_at": "1797001512128",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1321,7 +1321,7 @@
    "tick_armed": "true",
    "timer_3_train_ATA": "-2",
    "timer_3_train_MEI": "-2",
-   "fire_log": "12\/12 00:17:48 notificação enviada: 🎯 Novas missões disponíveis\n12\/12 00:17:48 calendário avisou: 🎯 Novas missões disponíveis\n11\/12 20:30:02 notificação enviada: ⚽ Faltam 12 min: S3 • Red Bull Bragantin\n11\/12 20:30:02 calendário avisou: ⚽ Faltam 12 min: S3 • Red Bull Bragantin\n11\/12 19:48:44 monitor ativo iniciado\n11\/12 19:48:24 monitor ativo iniciado",
+   "fire_log": "12\/12 06:51:28 notificação enviada: 🏟 S3 • Obra do estádio terminou: Capaci\n12\/12 06:51:28 calendário avisou: 🏟 S3 • Obra do estádio terminou: Capaci\n12\/12 06:46:02 notificação enviada: 🏟 S1 • Obra do estádio terminou: Relvad\n12\/12 06:46:02 calendário avisou: 🏟 S1 • Obra do estádio terminou: Relvad\n12\/12 06:43:07 notificação enviada: 🏟 S2 • Obra do estádio terminou: Capaci\n12\/12 06:43:07 calendário avisou: 🏟 S2 • Obra do estádio terminou: Capaci",
    "timer_3_train_DEF": "-2",
    "timer_1_train_GOL": "-2",
    "timer_4_doctor": "-2",
@@ -140528,7 +140528,9 @@
  "pipeline": [
   "20:21:50  Diagnóstico no GitHub: Enviado 11\/12 20:21: diagnostico.json, diagnostico.zip",
   "23:24:41  Diagnóstico no GitHub: Enviado 11\/12 23:24: diagnostico.json, diagnostico.zip",
-  "02:28:25  Diagnóstico no GitHub: Enviado 12\/12 02:28: diagnostico.json, diagnostico.zip"
+  "02:28:25  Diagnóstico no GitHub: Enviado 12\/12 02:28: diagnostico.json, diagnostico.zip",
+  "05:29:16  Diagnóstico no GitHub: Enviado 12\/12 05:29: diagnostico.json, diagnostico.zip",
+  "07:03:27  Dicas semanais (WorkManager): Ainda não é hora (próxima janela estimada)."
  ],
  "live": []
 }
