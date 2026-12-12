@@ -1,5 +1,5 @@
 {
- "at": 1797084579090,
+ "at": 1797085783597,
  "lastError": null,
  "app": {
   "version": "5.0.568",
@@ -96,8 +96,8 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 12\/12 08:29: diagnostico.json, diagnostico.zip",
-  "world_last_tick": "1797084528309",
+  "diaggit_status": "Enviou o JSON e o texto, mas não o zip: sem permissão (token)",
+  "world_last_tick": "1797085771975",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"eea5a67e9da9b6959ea5430ba4778c0a780312a8\",\"diagnostico-motor.txt\":\"64a15ca9df1f2ab9f4145c84272e7f6f7cd82ba1\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"191fc1b1dd7391060e69fc17342387ebbaa107cd\",\"diagnostico-motor.txt\":\"16edcbaf1a319433bad7d51c9156272cd0456c79\"}",
   "meta_try_at": "1797001512128",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1784,7 +1784,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797084572275
+     "at": 1797085775074
     },
     {
      "key": "L15",
@@ -147434,16 +147434,16 @@
   "11:08:59  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 3339 ms",
   "11:08:59  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 666 ms",
   "11:09:04  Diagnóstico exportado: osm-coach-diagnostico-2026-12-12_11-08.zip (64165 KB, 1056 imagens)",
-  "11:09:29  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "11:09:29  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11:10:10  Diagnóstico exportado: osm-coach-diagnostico-2026-12-12_11-09.zip (64165 KB, 1056 imagens)",
+  "11:10:29  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11:11:53  Diagnóstico exportado: osm-coach-diagnostico-2026-12-12_11-07.zip (64165 KB, 1056 imagens)",
+  "11:12:29  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11:19:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4427 ms",
+  "11:20:30  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11:29:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5179 ms"
  ],
  "live": [
-  "11\/12 12:39:01  Tática automática S2: faltam leituras: Análise do rival: falta formação, estilo de jogo; Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "11\/12 12:39:01  Pré-jogo → S2",
-  "11\/12 12:39:03  Tática automática S2: faltam leituras: Análise do rival: falta formação, estilo de jogo; Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "11\/12 12:39:03  Pré-jogo → S2",
-  "11\/12 12:39:05  Plantel: à venda neste quadro = [nenhum] (1 linha(s) cortada(s) sem leitura de venda)",
-  "11\/12 12:39:05  PARA FAZER: S1: tática=pronta leituras[pre=1h,ana=3h,rival=3h] | S2: tática=velha(reler rival) montada leituras[pre=0h,ana=3h,rival=3h] | S3: tática=pronta montada leituras[pre=2h,ana=2h,rival=2h] | S1 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Análise do rival(u1): veja a análise do rival antes do jogo",
-  "11\/12 12:39:08  PARA FAZER: S1: tática=pronta leituras[pre=1h,ana=3h,rival=3h] | S2: tática=velha(reler rival) montada rival-mudou leituras[pre=0h,ana=3h,rival=0h] | S3: tática=pronta montada leituras[pre=2h,ana=2h,rival=2h] | S1 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Análise do rival(u1): veja a análise do rival antes do jogo | S3 Estádio(u2): a obra terminou: conclua e comece a próxima | S3 Plantel(u1): última leitura há 26 h: forma e cartões antes do jogo | S3 Lista de transferências(u1): última leitura há 2 dias: vagas na",
   "11\/12 12:39:09  Tática automática S2: faltam leituras: Análise do rival: falta estilo de jogo",
   "11\/12 12:39:09  BOLHA S2: S2: Plantel do rival lido. Falta ler: Análise do rival (estilo de jogo). Veja o caminho em Hoje → Para fazer.",
   "11\/12 12:39:09  Elenco → S2 (+7 campos) [4 jogadores]",
@@ -150436,6 +150436,13 @@
   "12\/12 11:08:59  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 3339 ms",
   "12\/12 11:08:59  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 666 ms",
   "12\/12 11:09:04  Diagnóstico exportado: osm-coach-diagnostico-2026-12-12_11-08.zip (64165 KB, 1056 imagens)",
-  "12\/12 11:09:29  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "12\/12 11:09:29  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "12\/12 11:10:10  Diagnóstico exportado: osm-coach-diagnostico-2026-12-12_11-09.zip (64165 KB, 1056 imagens)",
+  "12\/12 11:10:29  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "12\/12 11:11:53  Diagnóstico exportado: osm-coach-diagnostico-2026-12-12_11-07.zip (64165 KB, 1056 imagens)",
+  "12\/12 11:12:29  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "12\/12 11:19:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4427 ms",
+  "12\/12 11:20:30  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "12\/12 11:29:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5179 ms"
  ]
 }
