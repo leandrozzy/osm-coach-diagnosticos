@@ -1,5 +1,5 @@
 {
- "at": 1797084480894,
+ "at": 1797084579090,
  "lastError": null,
  "app": {
   "version": "5.0.568",
@@ -97,7 +97,7 @@
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
   "diaggit_status": "Enviado 12\/12 08:29: diagnostico.json, diagnostico.zip",
-  "world_last_tick": "1797083885808",
+  "world_last_tick": "1797084528309",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -1332,7 +1332,7 @@
    "awaiting": "false"
   },
   "notifier": {
-   "alarm_2_pre": "1797175920000",
+   "alarm_2_pre": "1797175980000",
    "director_hash": "269864694",
    "timer_0_mission_week": "1797170081555",
    "timer_1_train_MEI": "1797111438982",
@@ -1341,19 +1341,19 @@
    "timer_1_doctor": "1797111415763",
    "timer_3_train_ATA": "1797112460992",
    "timer_3_train_MEI": "1797112465877",
-   "fire_log": "12\/12 11:07:47 monitor ativo iniciado\n12\/12 10:57:05 monitor ativo iniciado\n12\/12 10:54:35 notificação enviada: 🚨 S3: TIRE DO TREINO AGORA (limite over\n12\/12 10:26:56 monitor ativo iniciado\n12\/12 10:26:33 notificação enviada: 🏟 S3 • Obra do estádio terminou: Capaci\n12\/12 10:26:33 notificação enviada: 🏟 S2 • Obra do estádio terminou: Capaci",
+   "fire_log": "12\/12 11:09:29 monitor ativo iniciado\n12\/12 11:07:47 monitor ativo iniciado\n12\/12 10:57:05 monitor ativo iniciado\n12\/12 10:54:35 notificação enviada: 🚨 S3: TIRE DO TREINO AGORA (limite over\n12\/12 10:26:56 monitor ativo iniciado\n12\/12 10:26:33 notificação enviada: 🏟 S3 • Obra do estádio terminou: Capaci",
    "timer_3_train_DEF": "1797112469653",
    "timer_1_train_GOL": "1797111446538",
    "timer_4_doctor": "-2",
    "timer_3_doctor": "1797112444377",
    "alarm_1_tactic": "1797120720000",
    "timer_1_train_DEF": "1797111443198",
-   "alarm_2_tactic": "1797173040000",
+   "alarm_2_tactic": "1797173100000",
    "alarm_3_tactic": "1797115200000",
    "timer_1_train_ATA": "1797111433888",
    "alarm_3_pre": "1797118080000",
    "alarm_1_result": "1797126120000",
-   "alarm_2_result": "1797178440000",
+   "alarm_2_result": "1797178500000",
    "timer_2_train_MEI": "1797111836445",
    "timer_2_train_ATA": "1797111888706",
    "timer_1_stad_Relvado": "1797146889096",
@@ -1784,7 +1784,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797084467975
+     "at": 1797084572275
     },
     {
      "key": "L15",
@@ -147425,18 +147425,18 @@
   "1793717250683 S4 treino: Treinos (tela de Treinamento): DEF Zhelev, MEI Cerrillo, ATA Fábio Patrick Dos Reis Dos Santo..."
  ],
  "pipeline": [
-  "11:07:47  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "11:07:47  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11:08:50  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 2188 ms",
+  "11:08:52  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 721 ms",
+  "11:08:52  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 279 ms",
+  "11:08:53  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 1278 ms",
+  "11:08:55  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "11:08:59  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 3339 ms",
+  "11:08:59  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 666 ms",
+  "11:09:04  Diagnóstico exportado: osm-coach-diagnostico-2026-12-12_11-08.zip (64165 KB, 1056 imagens)",
+  "11:09:29  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": [
-  "11\/12 12:38:57  Releitura ampliada: Classificação, linha y=0,44: [4, 2, 2, 6] → [4, 2, 0, 2, 6]",
-  "11\/12 12:38:57  Classificação: linha de 'Dados Banco de prints.' descartada (gols 2×11 não combinam com 0V 4E 0D — releia a tabela parada)",
-  "11\/12 12:38:57  Clubes S2: removidos do cadastro (não são clubes da competição): Europa (nome cortado)",
-  "11\/12 12:38:57  Bolha: ● Classificação: 10 clubes lidos — role até o fim • ou toque ✅ Terminei",
-  "11\/12 12:38:57  Classificação: linha de 'Dados Banco de prints.' descartada (gols 2×11 não combinam com 0V 4E 0D — releia a tabela parada)",
-  "11\/12 12:38:57  Fim de temporada\/direção → S2 (NAME) (5º lugar)",
-  "11\/12 12:38:57  Outra tela do OSM → S2 [Classificaçāo | Clube | Lista de treinadores]",
-  "11\/12 12:38:58  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "11\/12 12:38:58  Releitura ampliada: Classificação, linha y=0,44: [4, 2, 2, 6] → [4, 2, 0, 2, 6]",
   "11\/12 12:39:01  Tática automática S2: faltam leituras: Análise do rival: falta formação, estilo de jogo; Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
   "11\/12 12:39:01  Pré-jogo → S2",
   "11\/12 12:39:03  Tática automática S2: faltam leituras: Análise do rival: falta formação, estilo de jogo; Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
@@ -150427,6 +150427,15 @@
   "12\/12 11:05:28  Elenco → S3 [8 jogadores, sem dono]",
   "12\/12 11:05:29  Dicas semanais: Ainda não é hora (próxima janela estimada).",
   "12\/12 11:07:47  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "12\/12 11:07:48  PARA FAZER: S1: tática=faltam leituras leituras[pre=0h,ana=-,rival=-] | S2: tática=faltam leituras leituras[pre=0h,ana=-,rival=-] | S3: tática=faltam leituras montada leituras[pre=0h,ana=-,rival=-]"
+  "12\/12 11:07:48  PARA FAZER: S1: tática=faltam leituras leituras[pre=0h,ana=-,rival=-] | S2: tática=faltam leituras leituras[pre=0h,ana=-,rival=-] | S3: tática=faltam leituras montada leituras[pre=0h,ana=-,rival=-]",
+  "12\/12 11:08:50  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 2188 ms",
+  "12\/12 11:08:52  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 721 ms",
+  "12\/12 11:08:52  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 279 ms",
+  "12\/12 11:08:53  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 1278 ms",
+  "12\/12 11:08:55  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "12\/12 11:08:59  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 3339 ms",
+  "12\/12 11:08:59  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 666 ms",
+  "12\/12 11:09:04  Diagnóstico exportado: osm-coach-diagnostico-2026-12-12_11-08.zip (64165 KB, 1056 imagens)",
+  "12\/12 11:09:29  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ]
 }
