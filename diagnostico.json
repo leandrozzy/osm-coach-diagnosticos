@@ -1,5 +1,5 @@
 {
- "at": 1797141884413,
+ "at": 1797152710666,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -58,8 +58,8 @@
    "8060bc71|search:gemini-3.5-flash": "20261212",
    "gemini-3.6-flash": "20261014",
    "55db6411|search:gemini-3.5-flash": "20261212",
-   "quotaDay": "20261212",
-   "resetAt": 1797148800000
+   "quotaDay": "20261213",
+   "resetAt": 1797235200000
   },
   "stage": ""
  },
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 13\/12 00:04: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviado 13\/12 03:05: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797112535052",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"f65400d800c6dc9dac01ee274e33a3c1abe15f3a\",\"diagnostico-motor.txt\":\"4ea642dbb2db0794a525696ea698b55ab2ef1e84\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"016d5a19104d14cb4ab14628b0259d91d9e07842\",\"diagnostico-motor.txt\":\"4ea642dbb2db0794a525696ea698b55ab2ef1e84\"}",
   "meta_try_at": "1797093069342",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1341,7 +1341,7 @@
    "timer_1_doctor": "1797141583298",
    "timer_3_train_ATA": "1797141728060",
    "timer_3_train_MEI": "1797141732625",
-   "fire_log": "13\/12 03:02:59 notificação enviada: 🏋 S3 • Treino terminou: Emerson (defesa\n13\/12 03:02:59 calendário avisou: 🏋 S3 • Treino terminou: Emerson (defesa\n13\/12 03:02:59 notificação enviada: 🏋 S2 • Treino terminou: Daniel Heuer Fe\n13\/12 03:02:59 calendário avisou: 🏋 S2 • Treino terminou: Daniel Heuer Fe\n13\/12 03:02:59 notificação enviada: 🏋 S2 • Treino terminou: Alexander Busch\n13\/12 03:02:59 calendário avisou: 🏋 S2 • Treino terminou: Alexander Busch",
+   "fire_log": "13\/12 04:53:02 notificação enviada: 🏟 S3 • Obra do estádio terminou: Relvad\n13\/12 04:53:02 calendário avisou: 🏟 S3 • Obra do estádio terminou: Relvad\n13\/12 04:41:03 notificação enviada: 🏟 S2 • Obra do estádio terminou: Capaci\n13\/12 04:41:03 calendário avisou: 🏟 S2 • Obra do estádio terminou: Capaci\n13\/12 04:30:09 notificação enviada: 🏋 S3 • Treino terminou: Berke Özer (gua\n13\/12 04:30:09 calendário avisou: 🏋 S3 • Treino terminou: Berke Özer (gua",
    "timer_3_train_DEF": "1797141676625",
    "timer_4_doctor": "-2",
    "alarm_1_tactic": "1797120720000",
@@ -1867,7 +1867,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797141641646
+     "at": 1797150982626
     },
     {
      "key": "L15",
@@ -150563,7 +150563,8 @@
  "pipeline": [
   "19:34:50  Dicas semanais (WorkManager): Jogo próximo: adiado.",
   "21:04:11  Diagnóstico no GitHub: Enviado 12\/12 21:04: diagnostico.json, diagnostico.zip",
-  "00:04:44  Diagnóstico no GitHub: Enviado 13\/12 00:04: diagnostico.json, diagnostico.zip"
+  "00:04:44  Diagnóstico no GitHub: Enviado 13\/12 00:04: diagnostico.json, diagnostico.zip",
+  "03:05:10  Diagnóstico no GitHub: Enviado 13\/12 03:05: diagnostico.json, diagnostico.zip"
  ],
  "live": []
 }
