@@ -1,5 +1,5 @@
 {
- "at": 1797152710666,
+ "at": 1797163537090,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 13\/12 03:05: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviado 13\/12 06:05: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797112535052",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"016d5a19104d14cb4ab14628b0259d91d9e07842\",\"diagnostico-motor.txt\":\"4ea642dbb2db0794a525696ea698b55ab2ef1e84\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"d69845f0cb5d8d721e0fd51b41d20c99d102bce4\",\"diagnostico-motor.txt\":\"4ea642dbb2db0794a525696ea698b55ab2ef1e84\"}",
   "meta_try_at": "1797093069342",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1867,7 +1867,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797150982626
+     "at": 1797161289708
     },
     {
      "key": "L15",
@@ -91065,33 +91065,33 @@
      "err": null
     }
    },
-   "at": 1797106887676
+   "at": 1797158100080
   },
   "tipsweekly": {
-   "lastTry": 1797106887676,
-   "lastOk": 1797106887676,
-   "nextAt": 1797110487676,
+   "lastTry": 1797158100080,
+   "lastOk": 1797158100080,
+   "nextAt": 1797762900080,
    "fails": 0,
    "newLast": 0,
    "newTotal": 0,
-   "cursor": 76,
+   "cursor": 12,
    "review": 0,
    "verifiedAny": true,
-   "swept": 64,
-   "sweeps": 1,
+   "swept": 0,
+   "sweeps": 2,
    "sources": [
     {
      "id": "oficial",
      "label": "Suporte oficial do OSM",
-     "tried": 1797106887676,
-     "ok": 1797106887676,
+     "tried": 1797158100080,
+     "ok": 1797158100080,
      "err": null,
      "found": 4
     },
     {
      "id": "forum",
      "label": "Fórum oficial",
-     "tried": 1797106887676,
+     "tried": 1797158100080,
      "ok": 1796499766457,
      "err": "sem rede",
      "found": 0
@@ -91099,7 +91099,7 @@
     {
      "id": "reddit",
      "label": "Reddit r\/onlinesoccermanager",
-     "tried": 1797106887676,
+     "tried": 1797158100080,
      "ok": null,
      "err": "limite de acesso (HTTP 429); tentarei depois",
      "found": 0
@@ -150564,7 +150564,9 @@
   "19:34:50  Dicas semanais (WorkManager): Jogo próximo: adiado.",
   "21:04:11  Diagnóstico no GitHub: Enviado 12\/12 21:04: diagnostico.json, diagnostico.zip",
   "00:04:44  Diagnóstico no GitHub: Enviado 13\/12 00:04: diagnostico.json, diagnostico.zip",
-  "03:05:10  Diagnóstico no GitHub: Enviado 13\/12 03:05: diagnostico.json, diagnostico.zip"
+  "03:05:10  Diagnóstico no GitHub: Enviado 13\/12 03:05: diagnostico.json, diagnostico.zip",
+  "06:05:36  Diagnóstico no GitHub: Enviado 13\/12 06:05: diagnostico.json, diagnostico.zip",
+  "07:36:10  Dicas semanais (WorkManager): Nenhuma novidade nas fontes que responderam; sem verificar: Fórum oficial (sem rede), Reddit r\/onlinesoccermanager (limite de acesso (HTTP 429); tentarei depois)."
  ],
  "live": []
 }
