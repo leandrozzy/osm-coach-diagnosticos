@@ -1,5 +1,5 @@
 {
- "at": 1797120224790,
+ "at": 1797131053819,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -33,7 +33,7 @@
    "compat",
    "openrouter"
   ],
-  "usedToday": 6,
+  "usedToday": 0,
   "blocks": {
    "gemini-3.8-flash": "20261010",
    "gemini-3.7-flash": "20261014",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 12\/12 18:03: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviado 12\/12 21:04: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797112535052",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"19e3dfd6d33552188bb880f4633a83422994f57d\",\"diagnostico-motor.txt\":\"4ea642dbb2db0794a525696ea698b55ab2ef1e84\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"90cedd4eec346976589330dd59874b771a23966b\",\"diagnostico-motor.txt\":\"4ea642dbb2db0794a525696ea698b55ab2ef1e84\"}",
   "meta_try_at": "1797093069342",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1341,7 +1341,7 @@
    "timer_1_doctor": "1797141583298",
    "timer_3_train_ATA": "1797141728060",
    "timer_3_train_MEI": "1797141732625",
-   "fire_log": "12\/12 20:30:00 notificação enviada: ⚽ Faltam 12 min: S3 • Red Bull Bragantin\n12\/12 20:30:00 calendário avisou: ⚽ Faltam 12 min: S3 • Red Bull Bragantin\n12\/12 18:56:58 monitor ativo iniciado\n12\/12 18:56:57 monitor ativo iniciado\n12\/12 18:56:55 monitor ativo iniciado\n12\/12 18:55:45 monitor ativo iniciado",
+   "fire_log": "12\/12 22:02:01 notificação enviada: ⚽ Faltam 12 min: S1 • Fortuna Düsseldorf\n12\/12 22:02:01 calendário avisou: ⚽ Faltam 12 min: S1 • Fortuna Düsseldorf\n12\/12 20:30:00 notificação enviada: ⚽ Faltam 12 min: S3 • Red Bull Bragantin\n12\/12 20:30:00 calendário avisou: ⚽ Faltam 12 min: S3 • Red Bull Bragantin\n12\/12 18:56:58 monitor ativo iniciado\n12\/12 18:56:57 monitor ativo iniciado",
    "timer_3_train_DEF": "1797141676625",
    "timer_4_doctor": "-2",
    "alarm_1_tactic": "1797120720000",
@@ -1867,7 +1867,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797114890515
+     "at": 1797130673846
     },
     {
      "key": "L15",
@@ -150561,7 +150561,8 @@
   "1793729841078 S4 rival: Apelido \"Bloom9\" não foi confirmado em outra tela (calendário, análise ou plantel do rival): rival humano desmarcado até confirmar."
  ],
  "pipeline": [
-  "19:34:50  Dicas semanais (WorkManager): Jogo próximo: adiado."
+  "19:34:50  Dicas semanais (WorkManager): Jogo próximo: adiado.",
+  "21:04:11  Diagnóstico no GitHub: Enviado 12\/12 21:04: diagnostico.json, diagnostico.zip"
  ],
  "live": []
 }
