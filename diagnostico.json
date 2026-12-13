@@ -1,5 +1,5 @@
 {
- "at": 1797185217372,
+ "at": 1797196124722,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 13\/12 12:06: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "diaggit_status": "Enviado 13\/12 15:07: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797169652870",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"80471935054d079b18d55ac6dfba1fa046d46661\",\"diagnostico-motor.txt\":\"de926e5047c7bed85f8be8770a9a3403c538aab2\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"25d93089db0bdae669b786b29d390a3f9114335a\",\"diagnostico-motor.txt\":\"de926e5047c7bed85f8be8770a9a3403c538aab2\"}",
   "meta_try_at": "1797093069342",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1795,7 +1795,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797185019898
+     "at": 1797191849835
     },
     {
      "key": "L15",
@@ -151693,7 +151693,8 @@
   "1793756230250 S2 elenco: Elenco conferido: Kaio não apareceu na leitura completa e saiu da lista."
  ],
  "pipeline": [
-  "12:06:54  Diagnóstico no GitHub: Enviado 13\/12 12:06: diagnostico.json, diagnostico-motor.txt, diagnostico.zip"
+  "12:06:54  Diagnóstico no GitHub: Enviado 13\/12 12:06: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "15:07:47  Diagnóstico no GitHub: Enviado 13\/12 15:07: diagnostico.json, diagnostico.zip"
  ],
  "live": []
 }
