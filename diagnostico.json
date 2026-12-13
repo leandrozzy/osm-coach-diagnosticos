@@ -1,5 +1,5 @@
 {
- "at": 1797174364838,
+ "at": 1797185217372,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 13\/12 09:06: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviado 13\/12 12:06: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
   "world_last_tick": "1797169652870",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"63f6ea3e939688da63b5b213228c917c561016c9\",\"diagnostico-motor.txt\":\"4ea642dbb2db0794a525696ea698b55ab2ef1e84\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"80471935054d079b18d55ac6dfba1fa046d46661\",\"diagnostico-motor.txt\":\"de926e5047c7bed85f8be8770a9a3403c538aab2\"}",
   "meta_try_at": "1797093069342",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1360,7 +1360,7 @@
    "tick_armed": "true",
    "timer_3_train_ATA": "1797198158343",
    "timer_3_train_MEI": "1797198161499",
-   "fire_log": "13\/12 11:54:01 notificação enviada: ⚽ Faltam 20 min: S1 • Fortuna Düsseldorf\n13\/12 11:54:01 calendário avisou: ⚽ Faltam 20 min: S1 • Fortuna Düsseldorf\n13\/12 11:14:00 notificação enviada: 🧠 Falta a tática: S1 • Fortuna Düsseldo\n13\/12 11:14:00 calendário avisou: 🧠 Falta a tática: S1 • Fortuna Düsseldo\n13\/12 10:56:41 notificação enviada: 🎯 A semana de missões reiniciou\n13\/12 10:56:41 calendário avisou: 🎯 A semana de missões reiniciou",
+   "fire_log": "13\/12 12:34:01 notificação enviada: ⚽ Faltam 12 min: S2 • Europa Point vs Ly\n13\/12 12:34:01 calendário avisou: ⚽ Faltam 12 min: S2 • Europa Point vs Ly\n13\/12 11:54:01 notificação enviada: ⚽ Faltam 20 min: S1 • Fortuna Düsseldorf\n13\/12 11:54:01 calendário avisou: ⚽ Faltam 20 min: S1 • Fortuna Düsseldorf\n13\/12 11:14:00 notificação enviada: 🧠 Falta a tática: S1 • Fortuna Düsseldo\n13\/12 11:14:00 calendário avisou: 🧠 Falta a tática: S1 • Fortuna Düsseldo",
    "timer_3_train_DEF": "1797198165236",
    "timer_1_train_GOL": "1797197418259",
    "alarm_2_tactic": "1797173100000",
@@ -1795,7 +1795,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797173837988
+     "at": 1797185019898
     },
     {
      "key": "L15",
@@ -151692,6 +151692,8 @@
   "1793792800426 S1 treino: Treinos (tela de Treinamento): GOL Silva (concluído, falta reclamar), DEF M. Llorente (concluído, falta reclamar), MEI Rodrigo Zalazar Martínez (concluído, falta reclamar), ATA M. Thuram (concluído, falta reclamar).",
   "1793756230250 S2 elenco: Elenco conferido: Kaio não apareceu na leitura completa e saiu da lista."
  ],
- "pipeline": [],
+ "pipeline": [
+  "12:06:54  Diagnóstico no GitHub: Enviado 13\/12 12:06: diagnostico.json, diagnostico-motor.txt, diagnostico.zip"
+ ],
  "live": []
 }
