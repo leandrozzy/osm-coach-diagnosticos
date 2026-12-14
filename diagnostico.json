@@ -1,5 +1,5 @@
 {
- "at": 1797273513875,
+ "at": 1797284388863,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 14\/12 12:38: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "diaggit_status": "Enviado 14\/12 15:39: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
   "world_last_tick": "1797263249863",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"3a80c719b1edf289146d44f138ce9335c8167e45\",\"diagnostico-motor.txt\":\"b62c49e0349672768738486e92c3171db46c7c9e\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"8f86b8cf02e957b5bda6ebe00f957a6a1aa9893d\",\"diagnostico-motor.txt\":\"41ef8829472f1cab94a5f03f57c38df15e26853d\"}",
   "meta_try_at": "1797201853964",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1810,7 +1810,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797271903442
+     "at": 1797282592945
     },
     {
      "key": "L15",
@@ -152713,6 +152713,8 @@
   "1793793346551 S4 elenco: Elenco de dono desconhecido ou de outro time (Melhor marcador:) ignorado.",
   "1793793345505 S4 elenco: Elenco de dono desconhecido ou de outro time (Melhor marcador:) ignorado."
  ],
- "pipeline": [],
+ "pipeline": [
+  "15:39:04  Diagnóstico no GitHub: Enviado 14\/12 15:39: diagnostico.json, diagnostico-motor.txt, diagnostico.zip"
+ ],
  "live": []
 }
