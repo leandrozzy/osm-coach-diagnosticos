@@ -1,5 +1,5 @@
 {
- "at": 1797196124722,
+ "at": 1797207001297,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -37,14 +37,14 @@
   "blocks": {
    "gemini-3.8-flash": "20261010",
    "gemini-3.7-flash": "20261014",
-   "55db6411|search:gemini-3.8-flash": "20261212",
+   "55db6411|search:gemini-3.8-flash": "20261213",
    "gone|gemini-2.0-flash": "1795891530350",
    "8060bc71|search:gemini-3.7-flash": "20261213",
-   "a44fab9c|search:gemini-3.8-flash": "20261212",
+   "a44fab9c|search:gemini-3.8-flash": "20261213",
    "ab7d712f|search:gemini-3.5-flash": "20261014",
    "55db6411|search:gemini-3.7-flash": "20261213",
    "gone|gemini-2.0-flash-lite": "1795891531129",
-   "8060bc71|search:gemini-3.8-flash": "20261212",
+   "8060bc71|search:gemini-3.8-flash": "20261213",
    "gone|gemini-2.5-flash-lite": "1795891530647",
    "ab7d712f|search:gemini-3.7-flash": "20261014",
    "gone|gemini-2.5-flash": "1795891530128",
@@ -54,10 +54,10 @@
    "a44fab9c|search:gemini-3.6-flash": "20261213",
    "55db6411|search:gemini-3.6-flash": "20261213",
    "ab7d712f|search:gemini-3.6-flash": "20261014",
-   "a44fab9c|search:gemini-3.5-flash": "20261212",
-   "8060bc71|search:gemini-3.5-flash": "20261212",
+   "a44fab9c|search:gemini-3.5-flash": "20261213",
+   "8060bc71|search:gemini-3.5-flash": "20261213",
    "gemini-3.6-flash": "20261014",
-   "55db6411|search:gemini-3.5-flash": "20261212",
+   "55db6411|search:gemini-3.5-flash": "20261213",
    "quotaDay": "20261213",
    "resetAt": 1797235200000
   },
@@ -96,8 +96,8 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 13\/12 15:07: diagnostico.json, diagnostico.zip",
-  "world_last_tick": "1797169652870",
+  "diaggit_status": "Enviado 13\/12 18:09: diagnostico.json, diagnostico.zip",
+  "world_last_tick": "1797206797701",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -106,8 +106,8 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"25d93089db0bdae669b786b29d390a3f9114335a\",\"diagnostico-motor.txt\":\"de926e5047c7bed85f8be8770a9a3403c538aab2\"}",
-  "meta_try_at": "1797093069342",
+  "diaggit_last": "{\"diagnostico.json\":\"0c9a0c1a75732136b25f0a2b282d793459b8127d\",\"diagnostico-motor.txt\":\"de926e5047c7bed85f8be8770a9a3403c538aab2\"}",
+  "meta_try_at": "1797201853964",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
   "compat_vision_resolved": "qwen\/qwen3.8-27b",
@@ -1281,14 +1281,14 @@
   "ai_block": {
    "gemini-3.8-flash": "20261010",
    "gemini-3.7-flash": "20261014",
-   "55db6411|search:gemini-3.8-flash": "20261212",
+   "55db6411|search:gemini-3.8-flash": "20261213",
    "gone|gemini-2.0-flash": "1795891530350",
    "8060bc71|search:gemini-3.7-flash": "20261213",
-   "a44fab9c|search:gemini-3.8-flash": "20261212",
+   "a44fab9c|search:gemini-3.8-flash": "20261213",
    "ab7d712f|search:gemini-3.5-flash": "20261014",
    "55db6411|search:gemini-3.7-flash": "20261213",
    "gone|gemini-2.0-flash-lite": "1795891531129",
-   "8060bc71|search:gemini-3.8-flash": "20261212",
+   "8060bc71|search:gemini-3.8-flash": "20261213",
    "gone|gemini-2.5-flash-lite": "1795891530647",
    "ab7d712f|search:gemini-3.7-flash": "20261014",
    "gone|gemini-2.5-flash": "1795891530128",
@@ -1298,10 +1298,10 @@
    "a44fab9c|search:gemini-3.6-flash": "20261213",
    "55db6411|search:gemini-3.6-flash": "20261213",
    "ab7d712f|search:gemini-3.6-flash": "20261014",
-   "a44fab9c|search:gemini-3.5-flash": "20261212",
-   "8060bc71|search:gemini-3.5-flash": "20261212",
+   "a44fab9c|search:gemini-3.5-flash": "20261213",
+   "8060bc71|search:gemini-3.5-flash": "20261213",
    "gemini-3.6-flash": "20261014",
-   "55db6411|search:gemini-3.5-flash": "20261212"
+   "55db6411|search:gemini-3.5-flash": "20261213"
   },
   "ai_learn": {
    "win_txt": "gemini",
@@ -1352,40 +1352,31 @@
    "awaiting": "false"
   },
   "notifier": {
-   "alarm_2_pre": "1797175980000",
    "director_hash": "269864694",
-   "timer_0_mission_week": "1797170081555",
-   "timer_1_train_MEI": "1797197414259",
+   "timer_0_mission_week": "-2",
+   "timer_1_train_MEI": "-2",
    "timer_2_stad_Capacidade": "1797233723843",
    "tick_armed": "true",
-   "timer_3_train_ATA": "1797198158343",
-   "timer_3_train_MEI": "1797198161499",
-   "fire_log": "13\/12 12:34:01 notificação enviada: ⚽ Faltam 12 min: S2 • Europa Point vs Ly\n13\/12 12:34:01 calendário avisou: ⚽ Faltam 12 min: S2 • Europa Point vs Ly\n13\/12 11:54:01 notificação enviada: ⚽ Faltam 20 min: S1 • Fortuna Düsseldorf\n13\/12 11:54:01 calendário avisou: ⚽ Faltam 20 min: S1 • Fortuna Düsseldorf\n13\/12 11:14:00 notificação enviada: 🧠 Falta a tática: S1 • Fortuna Düsseldo\n13\/12 11:14:00 calendário avisou: 🧠 Falta a tática: S1 • Fortuna Düsseldo",
-   "timer_3_train_DEF": "1797198165236",
-   "timer_1_train_GOL": "1797197418259",
-   "alarm_2_tactic": "1797173100000",
-   "alarm_1_tactic": "1797171120000",
-   "timer_1_train_DEF": "1797197416259",
+   "timer_3_train_ATA": "-2",
+   "timer_3_train_MEI": "-2",
+   "fire_log": "13\/12 20:46:00 alarme recebido: result S4\n13\/12 20:44:26 monitor ativo iniciado\n13\/12 20:40:54 monitor ativo iniciado\n13\/12 20:40:54 notificação enviada: 🏋 S3 • Treino terminou: Berke Özer (gua\n13\/12 20:40:54 notificação enviada: 🏋 S3 • Treino terminou: Emerson (defesa\n13\/12 20:40:54 notificação enviada: 🏋 S3 • Treino terminou: Mathias Jensen ",
+   "timer_3_train_DEF": "-2",
+   "timer_1_train_GOL": "-2",
+   "timer_1_train_DEF": "-2",
    "alarm_3_tactic": "1797288000000",
-   "alarm_4_tactic": "1797200160000",
-   "timer_3_train_GOL": "1797198167236",
-   "timer_1_train_ATA": "1797197354259",
+   "timer_3_train_GOL": "-2",
+   "timer_1_train_ATA": "-2",
    "timer_4_stad_Capacidade": "1797234406835",
    "alarm_3_pre": "1797290400000",
-   "alarm_1_result": "1797176520000",
-   "alarm_2_result": "1797178500000",
    "timer_3_stad_Capacidade": "1797234292283",
    "timer_1_stad_Relvado": "-2",
    "timer_4_train_MEI": "-2",
-   "alarm_4_result": "1797205560000",
    "alarm_3_result": "1797293400000",
    "timer_4_train_ATA": "-2",
-   "alarm_4_pre": "1797203040000",
    "timer_4_train_DEF": "-2",
    "timer_4_train_GOL": "-2",
    "fired_pre_2": "29950065",
    "fired_pre_1": "29941932",
-   "alarm_1_pre": "1797173520000",
    "fired_pre_4": "29941877",
    "fired_pre_3": "29949280"
   },
@@ -1795,7 +1786,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797191849835
+     "at": 1797206944922
     },
     {
      "key": "L15",
@@ -23284,19 +23275,23 @@
      },
      "train_ATA": {
       "at": 1797197354259,
-      "label": "treino: Luis Suárez (avançados)"
+      "label": "treino: Luis Suárez (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1797197414259,
-      "label": "treino: Neymar (médios)"
+      "label": "treino: Neymar (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1797197416259,
-      "label": "treino: Jarell Quansah (defesas)"
+      "label": "treino: Jarell Quansah (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1797197418259,
-      "label": "treino: Marco Carnesecchi (guarda-redes)"
+      "label": "treino: Marco Carnesecchi (guarda-redes)",
+      "fired": true
      }
     },
     "tlog_R15": {
@@ -70256,19 +70251,23 @@
     "timers": {
      "train_ATA": {
       "at": 1797198158343,
-      "label": "treino: Lucas Henrique Barbosa (avançados)"
+      "label": "treino: Lucas Henrique Barbosa (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1797198161499,
-      "label": "treino: Mathias Jensen (médios)"
+      "label": "treino: Mathias Jensen (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1797198165236,
-      "label": "treino: Emerson (defesas)"
+      "label": "treino: Emerson (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1797198167236,
-      "label": "treino: Berke Özer (guarda-redes)"
+      "label": "treino: Berke Özer (guarda-redes)",
+      "fired": true
      },
      "stad_Capacidade": {
       "at": 1797234292283,
@@ -92142,7 +92141,8 @@
   "timers": {
    "mission_week": {
     "at": 1797170081555,
-    "label": "missões: semana"
+    "label": "missões: semana",
+    "fired": true
    }
   },
   "tips": {
@@ -151693,8 +151693,99 @@
   "1793756230250 S2 elenco: Elenco conferido: Kaio não apareceu na leitura completa e saiu da lista."
  ],
  "pipeline": [
-  "12:06:54  Diagnóstico no GitHub: Enviado 13\/12 12:06: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
-  "15:07:47  Diagnóstico no GitHub: Enviado 13\/12 15:07: diagnostico.json, diagnostico.zip"
+  "20:40:54  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "20:40:55  Foto de Fofana: mais de um candidato, não escolhi (240 resultados)",
+  "20:41:02  Foto de Ariss ← Z. Ariss (France, 22)",
+  "20:41:09  Foto de Mocsi ← A. Mocsi (Hungary, 26)",
+  "20:41:16  Foto de Sagnan ← M. Sagnan (France, 27)",
+  "20:41:23  Foto de Alikulov: sem acerto seguro (2 resultados)",
+  "20:41:30  Foto de Görgen ← Z. Görgen (Türkiye, 26)",
+  "20:41:37  Foto de Sanuç ← T. Sanuç (Türkiye, 26)",
+  "20:41:44  Foto de U.. Erdem: mais de um candidato, não escolhi (67 resultados)",
+  "20:41:51  Foto de Doğan: mais de um candidato, não escolhi (150 resultados)",
+  "20:41:58  Foto de Ayan ← Y. Ayan (Turkey, 18)",
+  "20:42:05  Foto de Döne ← H. Done (null, 15)",
+  "20:42:12  Foto de Laci: mais de um candidato, não escolhi (22 resultados)",
+  "20:42:19  Foto de Pala: mais de um candidato, não escolhi (250 resultados)",
+  "20:42:26  Foto de Borrelli: mais de um candidato, não escolhi (8 resultados)",
+  "20:42:33  Foto de Kutucu ← A. Kutucu (Türkiye, 26)",
+  "20:42:40  Foto de Mihäilă ← V. Mihăilă (Romania, 26)",
+  "20:42:46  Foto de Şahin: mais de um candidato, não escolhi (209 resultados)",
+  "20:42:53  Foto de Bozdogan ← C. Bozdoğan (Germany, 25)",
+  "20:43:00  Foto de Olawoyin ← I. Olawoyin (Nigeria, 29)",
+  "20:43:07  Foto de Sowe ← A. Sowe (Gambia, 32)",
+  "20:43:14  Foto de Doicaru ← Iustin Doicaru (Romania, 19)",
+  "20:43:21  Foto de Mebude ← Adedire Emmanuel  Awokoya-Mebude (Scotland, 22)",
+  "20:43:28  Foto de Antalyalı ← T. Antalyalı (Türkiye, 31)",
+  "20:43:35  Foto de E. Bulut: mais de um candidato, não escolhi (78 resultados)",
+  "20:43:42  Foto de Varesanovic ← D. Varešanović (Bosnia and Herzegovina, 25)",
+  "20:43:49  Foto de Diakité: mais de um candidato, não escolhi (117 resultados)",
+  "20:43:56  Foto de Tosun ← Coskun Tosun Mustafa (Turkey, 17)",
+  "20:44:03  Foto de E. Yilmaz: mais de um candidato, não escolhi (153 resultados)",
+  "20:44:12  Foto web de Fofana: mais de um jogador possível, não escolhi",
+  "20:44:14  Foto web de Laci: nenhum jogador nascido em 1996 no Wikidata",
+  "20:44:17  Foto web de Pala: sem foto no Wikidata",
+  "20:44:19  Foto web de Borrelli: nenhum jogador nascido em 2000 no Wikidata",
+  "20:44:22  Foto web de Şahin: mais de um jogador possível, não escolhi",
+  "20:44:24  Foto web de Alikulov: nenhum jogador nascido em 1999 no Wikidata",
+  "20:44:26  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "20:44:31  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 4559 ms",
+  "20:44:32  Base\/Supabase GET \/rest\/v1\/wf_competitions → HTTP 200 em 881 ms",
+  "20:44:33  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 821 ms",
+  "20:44:33  Base\/Supabase GET \/rest\/v1\/wf_competitions → HTTP 200 em 247 ms",
+  "20:44:33  Base\/Supabase GET \/rest\/v1\/wf_competitions → HTTP 200 em 284 ms",
+  "20:44:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 498 ms",
+  "20:44:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 271 ms",
+  "20:44:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 325 ms",
+  "20:44:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 281 ms",
+  "20:44:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 603 ms",
+  "20:44:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 637 ms",
+  "20:44:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 263 ms",
+  "20:44:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 326 ms",
+  "20:44:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 320 ms",
+  "20:44:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 270 ms",
+  "20:44:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 263 ms",
+  "20:44:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 295 ms",
+  "20:44:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 455 ms",
+  "20:44:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 324 ms",
+  "20:44:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 326 ms",
+  "20:44:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 268 ms",
+  "20:44:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 270 ms",
+  "20:44:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 262 ms",
+  "20:44:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 264 ms",
+  "20:44:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 249 ms",
+  "20:44:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 261 ms",
+  "20:44:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 270 ms",
+  "20:44:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 283 ms",
+  "20:44:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 299 ms",
+  "20:44:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 248 ms",
+  "20:44:43  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 242 ms",
+  "20:44:43  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 269 ms",
+  "20:44:43  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 278 ms",
+  "20:44:43  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 263 ms",
+  "20:44:51  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 3391 ms",
+  "20:44:51  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 947 ms",
+  "20:44:52  Foto de borrelli ← cadastro real (API-Football #31499)",
+  "20:44:53  Foto de diakite ← cadastro real (API-Football #353463)",
+  "20:44:53  Foto de ebulut ← cadastro real (API-Football #383860)",
+  "20:44:54  Foto de fofana ← cadastro real (API-Football #64190)",
+  "20:44:54  Foto de laci ← cadastro real (API-Football #20953)",
+  "20:45:27  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "20:45:27  Foto de Alikulov: sem acerto seguro (2 resultados)",
+  "20:45:34  Foto de U.. Erdem: mais de um candidato, não escolhi (67 resultados)",
+  "20:45:41  Foto de E. Yilmaz: mais de um candidato, não escolhi (153 resultados)",
+  "20:45:48  Foto web: sem resposta do Wikidata, tento depois",
+  "20:46:48  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "20:46:49  Foto web: sem resposta do Wikidata, tento depois",
+  "20:47:49  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "20:47:52  Foto web de U.. Erdem: sem foto no Wikidata",
+  "20:47:55  Foto web de Doğan: sem foto no Wikidata",
+  "20:47:57  Foto web de E. Yilmaz: nenhum jogador nascido em 2004 no Wikidata",
+  "20:48:58  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "20:55:27  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4931 ms",
+  "20:56:23  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "21:06:44  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5335 ms",
+  "21:07:45  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": []
 }
