@@ -1,5 +1,5 @@
 {
- "at": 1797207001297,
+ "at": 1797218115280,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -33,7 +33,7 @@
    "compat",
    "openrouter"
   ],
-  "usedToday": 2,
+  "usedToday": 0,
   "blocks": {
    "gemini-3.8-flash": "20261010",
    "gemini-3.7-flash": "20261014",
@@ -75,7 +75,7 @@
    "labels": []
   },
   "world_clean_v1": "1",
-  "events_ok_at": "1797169029990",
+  "events_ok_at": "1797212215042",
   "news_evo1": "1",
   "gemini_model": "auto",
   "engine_tree": "content:\/\/com.android.externalstorage.documents\/tree\/primary%3ADownload%2FOSM%2FDiagn%C3%B3stico%20Motor",
@@ -96,8 +96,8 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 13\/12 18:09: diagnostico.json, diagnostico.zip",
-  "world_last_tick": "1797206797701",
+  "diaggit_status": "Enviado 13\/12 21:10: diagnostico.json, diagnostico.zip",
+  "world_last_tick": "1797217384695",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"0c9a0c1a75732136b25f0a2b282d793459b8127d\",\"diagnostico-motor.txt\":\"de926e5047c7bed85f8be8770a9a3403c538aab2\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"efba9047dc96c30b755e5155b880800fd62bae51\",\"diagnostico-motor.txt\":\"de926e5047c7bed85f8be8770a9a3403c538aab2\"}",
   "meta_try_at": "1797201853964",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -159,7 +159,7 @@
    ]
   },
   "clock_on": "1",
-  "events_try_at": "1797169029989",
+  "events_try_at": "1797212215041",
   "coins_try_at": "1797168416330"
  },
  "tacticsByOpponent": {
@@ -1786,7 +1786,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797206944922
+     "at": 1797217981158
     },
     {
      "key": "L15",
@@ -151785,7 +151785,46 @@
   "20:55:27  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4931 ms",
   "20:56:23  Dicas semanais: Ainda não é hora (próxima janela estimada).",
   "21:06:44  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5335 ms",
-  "21:07:45  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "21:07:45  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "21:10:29  Diagnóstico no GitHub: Enviado 13\/12 21:10: diagnostico.json, diagnostico.zip",
+  "21:10:37  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "21:17:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4529 ms",
+  "21:18:48  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "21:28:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5017 ms",
+  "21:29:58  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "21:39:32  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4873 ms",
+  "21:40:26  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "21:49:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4886 ms",
+  "21:49:35  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 913 ms",
+  "21:50:27  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "21:59:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4860 ms",
+  "22:00:29  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "22:09:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4722 ms",
+  "22:10:51  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "22:19:59  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4880 ms",
+  "22:20:53  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "22:30:01  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4871 ms",
+  "22:30:55  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "22:36:56  Eventos do OSM (calendário): nenhum hoje",
+  "22:36:56  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "22:40:02  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4662 ms",
+  "22:40:56  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "22:51:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4847 ms",
+  "22:51:40  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 1014 ms",
+  "22:53:27  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "23:04:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats FALHOU em 15104 ms: SocketTimeoutException timeout",
+  "23:07:20  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "23:15:03  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5002 ms",
+  "23:18:04  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "23:28:55  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5004 ms",
+  "23:30:56  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "23:42:06  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5189 ms",
+  "23:44:52  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "23:51:59  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5076 ms",
+  "23:52:00  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 621 ms",
+  "23:52:53  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "00:03:32  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 9849 ms",
+  "00:05:01  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": []
 }
