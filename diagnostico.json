@@ -1,5 +1,5 @@
 {
- "at": 1797229910054,
+ "at": 1797241005623,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -58,8 +58,8 @@
    "8060bc71|search:gemini-3.5-flash": "20261213",
    "gemini-3.6-flash": "20261014",
    "55db6411|search:gemini-3.5-flash": "20261213",
-   "quotaDay": "20261213",
-   "resetAt": 1797235200000
+   "quotaDay": "20261214",
+   "resetAt": 1797321600000
   },
   "stage": ""
  },
@@ -75,7 +75,7 @@
    "labels": []
   },
   "world_clean_v1": "1",
-  "events_ok_at": "1797212215042",
+  "events_ok_at": "1797233854425",
   "news_evo1": "1",
   "gemini_model": "auto",
   "engine_tree": "content:\/\/com.android.externalstorage.documents\/tree\/primary%3ADownload%2FOSM%2FDiagn%C3%B3stico%20Motor",
@@ -96,8 +96,8 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 14\/12 00:15: diagnostico.json, diagnostico.zip",
-  "world_last_tick": "1797229590215",
+  "diaggit_status": "Enviado 14\/12 03:32: diagnostico.json, diagnostico.zip",
+  "world_last_tick": "1797240480936",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"bacfad91cfb09b1f91fdee1ec7283e343adc7af2\",\"diagnostico-motor.txt\":\"de926e5047c7bed85f8be8770a9a3403c538aab2\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"340395f26620188e52eb405676628e350a20c684\",\"diagnostico-motor.txt\":\"de926e5047c7bed85f8be8770a9a3403c538aab2\"}",
   "meta_try_at": "1797201853964",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -159,7 +159,7 @@
    ]
   },
   "clock_on": "1",
-  "events_try_at": "1797212215041",
+  "events_try_at": "1797233854424",
   "coins_try_at": "1797168416330"
  },
  "tacticsByOpponent": {
@@ -1355,20 +1355,20 @@
    "director_hash": "269864694",
    "timer_0_mission_week": "-2",
    "timer_1_train_MEI": "-2",
-   "timer_2_stad_Capacidade": "1797233723843",
+   "timer_2_stad_Capacidade": "-2",
    "tick_armed": "true",
    "timer_3_train_ATA": "-2",
    "timer_3_train_MEI": "-2",
-   "fire_log": "13\/12 20:46:00 alarme recebido: result S4\n13\/12 20:44:26 monitor ativo iniciado\n13\/12 20:40:54 monitor ativo iniciado\n13\/12 20:40:54 notificação enviada: 🏋 S3 • Treino terminou: Berke Özer (gua\n13\/12 20:40:54 notificação enviada: 🏋 S3 • Treino terminou: Emerson (defesa\n13\/12 20:40:54 notificação enviada: 🏋 S3 • Treino terminou: Mathias Jensen ",
+   "fire_log": "14\/12 04:46:46 notificação enviada: 🏟 S4 • Obra do estádio terminou: Capaci\n14\/12 04:46:46 alarme recebido: timer S4\n14\/12 04:44:52 notificação enviada: 🏟 S3 • Obra do estádio terminou: Capaci\n14\/12 04:44:52 alarme recebido: timer S3\n14\/12 04:35:23 notificação enviada: 🏟 S2 • Obra do estádio terminou: Capaci\n14\/12 04:35:23 alarme recebido: timer S2",
    "timer_3_train_DEF": "-2",
    "timer_1_train_GOL": "-2",
    "timer_1_train_DEF": "-2",
    "alarm_3_tactic": "1797288000000",
    "timer_3_train_GOL": "-2",
    "timer_1_train_ATA": "-2",
-   "timer_4_stad_Capacidade": "1797234406835",
+   "timer_4_stad_Capacidade": "-2",
    "alarm_3_pre": "1797290400000",
-   "timer_3_stad_Capacidade": "1797234292283",
+   "timer_3_stad_Capacidade": "-2",
    "timer_1_stad_Relvado": "-2",
    "timer_4_train_MEI": "-2",
    "alarm_3_result": "1797293400000",
@@ -1786,7 +1786,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797229831551
+     "at": 1797240952006
     },
     {
      "key": "L15",
@@ -46399,7 +46399,8 @@
     "timers": {
      "stad_Capacidade": {
       "at": 1797233723843,
-      "label": "obra: Capacidade"
+      "label": "obra: Capacidade",
+      "fired": true
      }
     },
     "tlog_R7": {
@@ -70271,7 +70272,8 @@
      },
      "stad_Capacidade": {
       "at": 1797234292283,
-      "label": "obra: Capacidade"
+      "label": "obra: Capacidade",
+      "fired": true
      }
     },
     "tlog_R27": {
@@ -84679,7 +84681,8 @@
      },
      "stad_Capacidade": {
       "at": 1797234406835,
-      "label": "obra: Capacidade"
+      "label": "obra: Capacidade",
+      "fired": true
      }
     },
     "tlog_X1792069650_R10": {
@@ -151864,7 +151867,44 @@
   "03:15:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5460 ms",
   "03:19:02  Dicas semanais: Ainda não é hora (próxima janela estimada).",
   "03:26:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4954 ms",
-  "03:30:00  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "03:30:00  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:32:07  Diagnóstico no GitHub: Enviado 14\/12 03:32: diagnostico.json, diagnostico.zip",
+  "03:33:35  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:37:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4835 ms",
+  "03:40:46  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:48:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5002 ms",
+  "03:53:02  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:01:57  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4717 ms",
+  "04:01:58  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 765 ms",
+  "04:04:49  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:13:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats FALHOU em 61480 ms: SocketTimeoutException timeout",
+  "04:16:35  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:24:07  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5105 ms",
+  "04:27:00  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:35:06  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4727 ms",
+  "04:37:35  Eventos do OSM (calendário): nenhum hoje",
+  "04:37:43  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:46:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5029 ms",
+  "04:48:53  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:59:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5316 ms",
+  "05:00:45  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:02:37  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 2530 ms",
+  "05:02:40  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:14:58  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats FALHOU em 56929 ms: SocketTimeoutException timeout",
+  "05:18:34  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:26:49  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5450 ms",
+  "05:30:54  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:39:51  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5106 ms",
+  "05:42:57  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:52:10  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4743 ms",
+  "05:55:52  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "06:03:55  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5392 ms",
+  "06:03:56  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 1009 ms",
+  "06:07:30  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "06:17:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats FALHOU em 62445 ms: SocketTimeoutException timeout",
+  "06:19:34  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "06:28:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5272 ms",
+  "06:31:49  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": []
 }
