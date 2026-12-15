@@ -1,5 +1,5 @@
 {
- "at": 1797317041982,
+ "at": 1797328040547,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -58,8 +58,8 @@
    "8060bc71|search:gemini-3.5-flash": "20261214",
    "gemini-3.6-flash": "20261014",
    "55db6411|search:gemini-3.5-flash": "20261214",
-   "quotaDay": "20261214",
-   "resetAt": 1797321600000
+   "quotaDay": "20261215",
+   "resetAt": 1797408000000
   },
   "stage": ""
  },
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 15\/12 00:44: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviou o JSON e o texto, mas não o zip: sem permissão (token)",
   "world_last_tick": "1797263249863",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"b90899a16351f9a8d1520758c27728e1d2945051\",\"diagnostico-motor.txt\":\"41ef8829472f1cab94a5f03f57c38df15e26853d\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"b63c6517ec180dcdda73f2b19e2d6798d9f8b20e\",\"diagnostico-motor.txt\":\"41ef8829472f1cab94a5f03f57c38df15e26853d\"}",
   "meta_try_at": "1797288338487",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1360,7 +1360,7 @@
    "tick_armed": "true",
    "timer_3_train_ATA": "1797291582409",
    "timer_3_train_MEI": "1797266443735",
-   "fire_log": "15\/12 00:14:26 notificação enviada: 🎯 Novas missões disponíveis\n15\/12 00:14:26 calendário avisou: 🎯 Novas missões disponíveis\n14\/12 22:02:01 notificação enviada: ⚽ Faltam 12 min: S1 • Fortuna Düsseldorf\n14\/12 22:02:01 calendário avisou: ⚽ Faltam 12 min: S1 • Fortuna Düsseldorf\n14\/12 21:15:22 notificação enviada: 🧠 Falta a tática: S1 • Fortuna Düsseldo\n14\/12 21:15:22 calendário avisou: 🧠 Falta a tática: S1 • Fortuna Düsseldo",
+   "fire_log": "15\/12 06:44:56 notificação enviada: 🏟 S3 • Obra do estádio terminou: Capaci\n15\/12 06:44:56 calendário avisou: 🏟 S3 • Obra do estádio terminou: Capaci\n15\/12 06:36:05 notificação enviada: 🏟 S2 • Obra do estádio terminou: Capaci\n15\/12 06:36:05 calendário avisou: 🏟 S2 • Obra do estádio terminou: Capaci\n15\/12 00:14:26 notificação enviada: 🎯 Novas missões disponíveis\n15\/12 00:14:26 calendário avisou: 🎯 Novas missões disponíveis",
    "timer_3_train_DEF": "1797291646735",
    "timer_1_train_GOL": "1797289934233",
    "alarm_3_tactic": "1797288000000",
@@ -1810,7 +1810,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797316837149
+     "at": 1797327695606
     },
     {
      "key": "L15",
