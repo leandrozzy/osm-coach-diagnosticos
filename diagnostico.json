@@ -1,5 +1,5 @@
 {
- "at": 1797295380134,
+ "at": 1797306215739,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -33,7 +33,7 @@
    "compat",
    "openrouter"
   ],
-  "usedToday": 4,
+  "usedToday": 0,
   "blocks": {
    "gemini-3.8-flash": "20261010",
    "gemini-3.7-flash": "20261014",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviou o JSON e o texto, mas não o zip: sem permissão (token)",
+  "diaggit_status": "Enviado 14\/12 21:43: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797263249863",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"944a14e0cddd09ddb4018b2044030d755bc50d88\",\"diagnostico-motor.txt\":\"41ef8829472f1cab94a5f03f57c38df15e26853d\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"b686a353069edcdc7314f2eb3c04b2a59a706ab8\",\"diagnostico-motor.txt\":\"41ef8829472f1cab94a5f03f57c38df15e26853d\"}",
   "meta_try_at": "1797288338487",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1360,7 +1360,7 @@
    "tick_armed": "true",
    "timer_3_train_ATA": "1797291582409",
    "timer_3_train_MEI": "1797266443735",
-   "fire_log": "14\/12 21:15:22 notificação enviada: 🧠 Falta a tática: S1 • Fortuna Düsseldo\n14\/12 21:15:22 calendário avisou: 🧠 Falta a tática: S1 • Fortuna Düsseldo\n14\/12 20:48:18 notificação enviada: 🏋 S4 • Treino terminou: Zafer Görgen (g\n14\/12 20:48:18 calendário avisou: 🏋 S4 • Treino terminou: Zafer Görgen (g\n14\/12 20:48:18 notificação enviada: 🏋 S4 • Treino terminou: Siaka Bakayoko \n14\/12 20:48:18 calendário avisou: 🏋 S4 • Treino terminou: Siaka Bakayoko ",
+   "fire_log": "15\/12 00:14:26 notificação enviada: 🎯 Novas missões disponíveis\n15\/12 00:14:26 calendário avisou: 🎯 Novas missões disponíveis\n14\/12 22:02:01 notificação enviada: ⚽ Faltam 12 min: S1 • Fortuna Düsseldorf\n14\/12 22:02:01 calendário avisou: ⚽ Faltam 12 min: S1 • Fortuna Düsseldorf\n14\/12 21:15:22 notificação enviada: 🧠 Falta a tática: S1 • Fortuna Düsseldo\n14\/12 21:15:22 calendário avisou: 🧠 Falta a tática: S1 • Fortuna Düsseldo",
    "timer_3_train_DEF": "1797291646735",
    "timer_1_train_GOL": "1797289934233",
    "alarm_3_tactic": "1797288000000",
@@ -1810,7 +1810,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797288125831
+     "at": 1797305964715
     },
     {
      "key": "L15",
@@ -152716,7 +152716,8 @@
  "pipeline": [
   "15:39:04  Diagnóstico no GitHub: Enviado 14\/12 15:39: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
   "19:45:38  Dicas semanais (WorkManager): Ainda não é hora (próxima janela estimada).",
-  "19:47:18  Modelo da comunidade: a IA respondeu sem o JSON das regras; tente de novo mais tarde"
+  "19:47:18  Modelo da comunidade: a IA respondeu sem o JSON das regras; tente de novo mais tarde",
+  "21:43:28  Diagnóstico no GitHub: Enviado 14\/12 21:43: diagnostico.json, diagnostico.zip"
  ],
  "live": []
 }
