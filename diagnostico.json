@@ -1,5 +1,5 @@
 {
- "at": 1797306215739,
+ "at": 1797317041982,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 14\/12 21:43: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviado 15\/12 00:44: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797263249863",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"b686a353069edcdc7314f2eb3c04b2a59a706ab8\",\"diagnostico-motor.txt\":\"41ef8829472f1cab94a5f03f57c38df15e26853d\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"b90899a16351f9a8d1520758c27728e1d2945051\",\"diagnostico-motor.txt\":\"41ef8829472f1cab94a5f03f57c38df15e26853d\"}",
   "meta_try_at": "1797288338487",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1810,7 +1810,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797305964715
+     "at": 1797316837149
     },
     {
      "key": "L15",
@@ -152717,7 +152717,8 @@
   "15:39:04  Diagnóstico no GitHub: Enviado 14\/12 15:39: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
   "19:45:38  Dicas semanais (WorkManager): Ainda não é hora (próxima janela estimada).",
   "19:47:18  Modelo da comunidade: a IA respondeu sem o JSON das regras; tente de novo mais tarde",
-  "21:43:28  Diagnóstico no GitHub: Enviado 14\/12 21:43: diagnostico.json, diagnostico.zip"
+  "21:43:28  Diagnóstico no GitHub: Enviado 14\/12 21:43: diagnostico.json, diagnostico.zip",
+  "00:44:01  Diagnóstico no GitHub: Enviado 15\/12 00:44: diagnostico.json, diagnostico.zip"
  ],
  "live": []
 }
