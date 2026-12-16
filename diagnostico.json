@@ -1,5 +1,5 @@
 {
- "at": 1797394916304,
+ "at": 1797405589242,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -75,7 +75,7 @@
    "labels": []
   },
   "world_clean_v1": "1",
-  "events_ok_at": "1797338980522",
+  "events_ok_at": "1797398925237",
   "news_evo1": "1",
   "gemini_model": "auto",
   "engine_tree": "content:\/\/com.android.externalstorage.documents\/tree\/primary%3ADownload%2FOSM%2FDiagn%C3%B3stico%20Motor",
@@ -96,8 +96,8 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 16\/12 01:19: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
-  "world_last_tick": "1797394766813",
+  "diaggit_status": "Enviou o JSON e o texto, mas não o zip: sem permissão (token)",
+  "world_last_tick": "1797405042570",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"65d9326c2077ac7399ce5667d1b3af33e508cefe\",\"diagnostico-motor.txt\":\"10775eb42e170f4b95f6794b81d65fad3f9cbcfc\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"13a61b6a714f126892fa54c804d617db688fb0f1\",\"diagnostico-motor.txt\":\"10775eb42e170f4b95f6794b81d65fad3f9cbcfc\"}",
   "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -159,7 +159,7 @@
    ]
   },
   "clock_on": "1",
-  "events_try_at": "1797338980520",
+  "events_try_at": "1797398925230",
   "coins_try_at": "1797350347924"
  },
  "tacticsByOpponent": {
@@ -1385,38 +1385,38 @@
    "alarm_2_pre": "1797434640000",
    "director_hash": "269864694",
    "timer_0_mission_week": "1797796275941",
-   "timer_4_stad_Treino": "1797401359019",
+   "timer_4_stad_Treino": "-2",
    "timer_1_train_MEI": "1797422397284",
    "timer_0_mission_new": "-2",
    "tick_armed": "true",
-   "timer_3_train_ATA": "1797396678312",
-   "timer_3_train_MEI": "1797396682343",
-   "fire_log": "16\/12 01:20:03 monitor ativo iniciado\n16\/12 01:19:26 monitor ativo iniciado\n16\/12 01:05:55 monitor ativo iniciado\n16\/12 00:55:33 notificação enviada: 🩹 S1 • O tratamento do médico terminou\n16\/12 00:55:33 alarme recebido: timer S1\n16\/12 00:55:20 notificação enviada: 🏋 S1 • Treino terminou: Marco Carnesecc",
-   "timer_3_train_DEF": "1797396686312",
+   "timer_3_train_ATA": "-2",
+   "timer_3_train_MEI": "-2",
+   "fire_log": "16\/12 03:09:19 notificação enviada: 🏟 S4 • Obra do estádio terminou: Treino\n16\/12 03:09:19 alarme recebido: timer S4\n16\/12 03:04:24 notificação enviada: 🏟 S3 • Obra do estádio terminou: Capaci\n16\/12 03:04:24 alarme recebido: timer S3\n16\/12 02:57:32 notificação enviada: 🏟 S2 • Obra do estádio terminou: Relvad\n16\/12 02:57:32 alarme recebido: timer S2",
+   "timer_3_train_DEF": "-2",
    "alarm_2_tactic": "1797432240000",
    "alarm_1_tactic": "1797466320000",
    "alarm_3_tactic": "1797460740000",
    "alarm_4_tactic": "1797459360000",
    "timer_1_train_DEF": "1797422401284",
-   "timer_3_train_GOL": "1797396689343",
+   "timer_3_train_GOL": "-2",
    "timer_1_train_ATA": "1797422394149",
    "alarm_3_pre": "1797463620000",
    "alarm_1_result": "1797471720000",
-   "timer_2_stad_Relvado": "1797400652076",
+   "timer_2_stad_Relvado": "-2",
    "alarm_2_result": "1797437640000",
-   "timer_3_stad_Capacidade": "1797401064160",
-   "timer_2_train_MEI": "1797399825015",
-   "timer_2_train_ATA": "1797399822063",
-   "timer_1_stad_Relvado": "1797400307042",
-   "timer_4_train_MEI": "1797396870685",
+   "timer_3_stad_Capacidade": "-2",
+   "timer_2_train_MEI": "-2",
+   "timer_2_train_ATA": "-2",
+   "timer_1_stad_Relvado": "-2",
+   "timer_4_train_MEI": "-2",
    "alarm_4_result": "1797464760000",
    "alarm_3_result": "1797466140000",
-   "timer_4_train_ATA": "1797396865604",
+   "timer_4_train_ATA": "-2",
    "alarm_4_pre": "1797462240000",
-   "timer_2_train_GOL": "1797399833112",
-   "timer_2_train_DEF": "1797399829015",
-   "timer_4_train_DEF": "1797396874669",
-   "timer_4_train_GOL": "1797396876064",
+   "timer_2_train_GOL": "-2",
+   "timer_2_train_DEF": "-2",
+   "timer_4_train_DEF": "-2",
+   "timer_4_train_GOL": "-2",
    "fired_pre_2": "29954385",
    "fired_pre_1": "29941932",
    "alarm_1_pre": "1797468720000",
@@ -1907,7 +1907,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797394867309
+     "at": 1797405587757
     },
     {
      "key": "L15",
@@ -25041,7 +25041,8 @@
     "timers": {
      "stad_Relvado": {
       "at": 1797400307042,
-      "label": "obra: Relvado"
+      "label": "obra: Relvado",
+      "fired": true
      },
      "train_ATA": {
       "at": 1797422394149,
@@ -49679,23 +49680,28 @@
     "timers": {
      "stad_Relvado": {
       "at": 1797400652076,
-      "label": "obra: Relvado"
+      "label": "obra: Relvado",
+      "fired": true
      },
      "train_ATA": {
       "at": 1797399822063,
-      "label": "treino: Pablo Felipe Pereira De Jesus (avançados)"
+      "label": "treino: Pablo Felipe Pereira De Jesus (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1797399825015,
-      "label": "treino: Nahitan Nández (médios)"
+      "label": "treino: Nahitan Nández (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1797399829015,
-      "label": "treino: Alexander Busch (defesas)"
+      "label": "treino: Alexander Busch (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1797399833112,
-      "label": "treino: Anatoli Gospodinov (guarda-redes)"
+      "label": "treino: Anatoli Gospodinov (guarda-redes)",
+      "fired": true
      }
     },
     "tlog_R7": {
@@ -73963,23 +73969,28 @@
     "timers": {
      "stad_Capacidade": {
       "at": 1797401064160,
-      "label": "obra: Capacidade"
+      "label": "obra: Capacidade",
+      "fired": true
      },
      "train_ATA": {
       "at": 1797396678312,
-      "label": "treino: Dominic Calvert-lewin (avançados)"
+      "label": "treino: Dominic Calvert-lewin (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1797396682343,
-      "label": "treino: Luis Milla (médios)"
+      "label": "treino: Luis Milla (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1797396686312,
-      "label": "treino: Emerson (defesas)"
+      "label": "treino: Emerson (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1797396689343,
-      "label": "treino: Berke Özer (guarda-redes)"
+      "label": "treino: Berke Özer (guarda-redes)",
+      "fired": true
      }
     },
     "tlog_R27": {
@@ -90806,23 +90817,28 @@
     "timers": {
      "stad_Treino": {
       "at": 1797401359019,
-      "label": "obra: Treino"
+      "label": "obra: Treino",
+      "fired": true
      },
      "train_ATA": {
       "at": 1797396865604,
-      "label": "treino: Gennaro Borrelli (avançados)"
+      "label": "treino: Gennaro Borrelli (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1797396870685,
-      "label": "treino: Can Bozdogan (médios)"
+      "label": "treino: Can Bozdogan (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1797396874669,
-      "label": "treino: Modibo Sagnan (defesas)"
+      "label": "treino: Modibo Sagnan (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1797396876064,
-      "label": "treino: Yahia Fofana (guarda-redes)"
+      "label": "treino: Yahia Fofana (guarda-redes)",
+      "fired": true
      }
     },
     "tlog_R3": {
@@ -158817,58 +158833,51 @@
   "01:19:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 3447 ms",
   "01:19:36  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 595 ms",
   "01:19:49  Diagnóstico no GitHub: Enviado 16\/12 01:19: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
-  "01:20:03  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "01:20:03  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:22:07  Diagnóstico exportado: osm-coach-diagnostico-2026-12-16_01-21.zip (62097 KB, 1027 imagens)",
+  "01:23:04  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:23:47  Diagnóstico exportado: osm-coach-diagnostico-2026-12-16_01-20.zip (62097 KB, 1027 imagens)",
+  "01:24:04  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:30:12  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5038 ms",
+  "01:31:06  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:40:15  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5081 ms",
+  "01:41:08  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:50:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4725 ms",
+  "01:51:10  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:00:19  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4971 ms",
+  "02:01:12  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:10:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5003 ms",
+  "02:11:15  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:20:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5151 ms",
+  "02:20:24  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 926 ms",
+  "02:21:17  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:28:45  Eventos do OSM (calendário): Superfast Trainer",
+  "02:29:19  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:30:26  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5078 ms",
+  "02:31:20  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:40:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4948 ms",
+  "02:41:22  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:50:30  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4667 ms",
+  "02:51:24  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:00:32  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4533 ms",
+  "03:01:26  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:10:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4879 ms",
+  "03:11:28  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:20:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4951 ms",
+  "03:20:38  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 720 ms",
+  "03:21:31  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:30:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5202 ms",
+  "03:31:33  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:40:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4972 ms",
+  "03:41:35  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:50:44  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5070 ms",
+  "03:51:37  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:00:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4788 ms",
+  "04:01:40  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:10:48  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4876 ms",
+  "04:11:42  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": [
-  "15\/12 09:14:40  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:14:42  Elenco → S4 (+5 campos) [8 jogadores]",
-  "15\/12 09:14:44  Descartada: sem barra do OSM",
-  "15\/12 09:14:45  Bolhas do Plantel relidas por recorte: gol=77, mid=72",
-  "15\/12 09:14:46  Plantel: à venda neste quadro = [nenhum] (1 linha(s) cortada(s) sem leitura de venda)",
-  "15\/12 09:14:48  Elenco → S4 [4 jogadores]",
-  "15\/12 09:14:49  Força relida por recorte: 1 jogador(es)",
-  "15\/12 09:14:49  Plantel: à venda neste quadro = [Sanuç, U. Erdem] (1 linha(s) cortada(s) sem leitura de venda)",
-  "15\/12 09:14:50  Elenco → S4 (+5 campos) [8 jogadores]",
-  "15\/12 09:14:51  Plantel: à venda neste quadro = [Sanuç, U. Erdem]",
-  "15\/12 09:14:51  Elenco S4: Sowe (ATA 70) saiu na conferência: não apareceu em passadas completas seguidas",
-  "15\/12 09:14:51  Elenco S4: 1 jogador(es) que não estão mais no plantel saíram da lista",
-  "15\/12 09:14:51  BOLHA S4: S4: elenco conferido: 1 jogador(es) que já não estão no plantel saíram da lista.",
-  "15\/12 09:14:51  Elenco → S4 (+3 campos) [8 jogadores]",
-  "15\/12 09:14:54  Tática automática S4: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:14:54  Pré-jogo → S4 (+1 campos)",
-  "15\/12 09:14:57  Resumo da tela → ✅ S4: Plantel: li 23 jogadores (do goleiro ao ataque, até o fim da lista).",
-  "15\/12 09:14:57  BOLHA S4: ✅ S4: Plantel: li 23 jogadores (do goleiro ao ataque, até o fim da lista).",
-  "15\/12 09:14:58  Tática automática S4: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:14:58  Pré-jogo → S4 (+2 campos)",
-  "15\/12 09:15:01  S4 bolinhas: meu 'VD' rival 'VE' • guardado: meu 'VD' rival 'VE' • rodada 3, rival 'Genclerbirligi'",
-  "15\/12 09:15:01  Tática automática S4: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:15:01  Pré-jogo → S4 (+1 campos)",
-  "15\/12 09:15:05  S4: contagem do Pré-jogo diferente das outras leituras; mantenho o horário mais votado",
-  "15\/12 09:15:05  S4 bolinhas: meu 'E' rival 'não lido' • guardado: meu 'VD' rival 'VE' • rodada 3, rival 'Gençlerbirligi'",
-  "15\/12 09:15:05  Tática automática S4: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:15:05  Pré-jogo → S4 (+1 campos)",
-  "15\/12 09:15:08  S4 Pré-jogo: bolinhas NÃO lidas nesta passada (nem as minhas nem as do rival)",
-  "15\/12 09:15:08  Escudo de Caukur Rizest: não gravado (sem moldura)",
-  "15\/12 09:15:08  Tática automática S4: faltam leituras: Análise do rival: falta formação, estilo de jogo; Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:15:08  Pré-jogo → S4 (+4 campos)",
-  "15\/12 09:15:09  Escudo real de Caukur Rizest: não encontrado na web (uso o recorte do jogo)",
-  "15\/12 09:15:10  S4: cadeado no círculo do rival (treino secreto): força guardada do rival descartada (escondida no OSM)",
-  "15\/12 09:15:10  S4 bolinhas: meu 'E' rival 'não lido' • guardado: meu 'VD' rival 'VE' • rodada 3, rival 'Gençlerbirligi'",
-  "15\/12 09:15:10  Tática automática S4: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:15:10  Pré-jogo → S4 (+3 campos)",
-  "15\/12 09:15:12  S4: contagem do Pré-jogo diferente das outras leituras; mantenho o horário mais votado",
-  "15\/12 09:15:12  S4 Pré-jogo: bolinhas NÃO lidas nesta passada (nem as minhas nem as do rival)",
-  "15\/12 09:15:12  Tática automática S4: faltam leituras: Análise do rival: falta formação, estilo de jogo; Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:15:12  Pré-jogo → S4 (+5 campos)",
-  "15\/12 09:15:13  Escudo real de Caykur Rizester ← Çaykur Rizespor (football-logos)",
-  "15\/12 09:15:14  Plantel: à venda neste quadro = [Sowe]",
-  "15\/12 09:15:14  Elenco → S4 [8 jogadores, sem dono]",
-  "15\/12 09:15:16  S4: cadeado no círculo do rival (treino secreto): força guardada do rival descartada (escondida no OSM)",
-  "15\/12 09:15:16  S4 bolinhas: meu 'E' rival 'não lido' • guardado: meu 'VD' rival 'VE' • rodada 3, rival 'Gençlerbirligi'",
-  "15\/12 09:15:16  Tática automática S4: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:15:16  Pré-jogo → S4 (+4 campos)",
-  "15\/12 09:15:17  Mercado → S4 (+7 campos) [6 jogadores à venda]",
-  "15\/12 09:15:19  Mercado → S4 (+4 campos) [7 jogadores à venda]",
   "15\/12 09:15:20  Mercado → S4 (+6 campos) [7 jogadores à venda]",
   "15\/12 09:15:21  Mercado → S4 (+7 campos) [7 jogadores à venda]",
   "15\/12 09:15:23  Mercado → S4 (+8 campos) [8 jogadores à venda]",
@@ -161819,6 +161828,55 @@
   "16\/12 01:19:49  Diagnóstico no GitHub: Enviado 16\/12 01:19: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
   "16\/12 01:20:03  Dicas semanais: Ainda não é hora (próxima janela estimada).",
   "16\/12 01:20:04  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S2: tática=sem tática leituras[pre=0h,ana=8h,rival=8h] | S3: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S4: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h]",
-  "16\/12 01:20:07  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S2: tática=sem tática leituras[pre=0h,ana=8h,rival=8h] | S3: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S4: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S3 Plantel(u1): última leitura há 12 h: forma e cartões antes do jogo | S0 Missões(u1): novas missões já devem estar disponíveis"
+  "16\/12 01:20:07  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S2: tática=sem tática leituras[pre=0h,ana=8h,rival=8h] | S3: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S4: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S3 Plantel(u1): última leitura há 12 h: forma e cartões antes do jogo | S0 Missões(u1): novas missões já devem estar disponíveis",
+  "16\/12 01:22:07  Diagnóstico exportado: osm-coach-diagnostico-2026-12-16_01-21.zip (62097 KB, 1027 imagens)",
+  "16\/12 01:23:04  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 01:23:47  Diagnóstico exportado: osm-coach-diagnostico-2026-12-16_01-20.zip (62097 KB, 1027 imagens)",
+  "16\/12 01:24:04  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 01:30:12  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5038 ms",
+  "16\/12 01:31:06  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 01:40:15  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5081 ms",
+  "16\/12 01:41:08  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 01:50:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4725 ms",
+  "16\/12 01:51:10  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 01:52:13  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=1h,rival=1h] | S2: tática=sem tática leituras[pre=0h,ana=8h,rival=8h] | S3: tática=sem tática montada leituras[pre=1h,ana=1h,rival=1h] | S4: tática=sem tática montada leituras[pre=1h,ana=1h,rival=1h] | S3 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Plantel(u1): última leitura há 12 h: forma e cartões antes do jogo | S0 Missões(u1): novas missões já devem estar disponíveis",
+  "16\/12 01:55:15  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=1h,rival=1h] | S2: tática=sem tática leituras[pre=0h,ana=8h,rival=8h] | S3: tática=sem tática montada leituras[pre=1h,ana=1h,rival=1h] | S4: tática=sem tática montada leituras[pre=1h,ana=1h,rival=1h] | S3 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Plantel(u1): última leitura há 12 h: forma e cartões antes do jogo | S4 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S0 Missões(u1): novas missões já devem estar disponíveis",
+  "16\/12 02:00:19  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4971 ms",
+  "16\/12 02:01:12  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 02:10:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5003 ms",
+  "16\/12 02:11:15  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 02:20:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5151 ms",
+  "16\/12 02:20:24  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 926 ms",
+  "16\/12 02:21:17  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 02:28:45  Eventos do OSM (calendário): Superfast Trainer",
+  "16\/12 02:29:19  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 02:30:26  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5078 ms",
+  "16\/12 02:31:20  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 02:40:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4948 ms",
+  "16\/12 02:41:22  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 02:43:59  PARA FAZER: S1: tática=sem tática montada leituras[pre=1h,ana=1h,rival=1h] | S2: tática=sem tática leituras[pre=1h,ana=9h,rival=9h] | S3: tática=sem tática montada leituras[pre=1h,ana=1h,rival=1h] | S4: tática=sem tática montada leituras[pre=1h,ana=1h,rival=1h] | S2 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Plantel(u1): última leitura há 13 h: forma e cartões antes do jogo | S4 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S0 Missões(u1): novas missões já dev",
+  "16\/12 02:50:30  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4667 ms",
+  "16\/12 02:51:24  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 02:52:26  PARA FAZER: S1: tática=sem tática montada leituras[pre=1h,ana=2h,rival=2h] | S2: tática=sem tática leituras[pre=1h,ana=9h,rival=9h] | S3: tática=sem tática montada leituras[pre=2h,ana=2h,rival=2h] | S4: tática=sem tática montada leituras[pre=2h,ana=2h,rival=2h] | S1 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Plantel(u1): última leitura há 13 h: forma e cartões antes do jogo | S4 Treinamento(u2): 4 treino(s) terminou: reclame ",
+  "16\/12 02:58:31  PARA FAZER: S1: tática=sem tática montada leituras[pre=1h,ana=2h,rival=2h] | S2: tática=sem tática leituras[pre=1h,ana=10h,rival=10h] | S3: tática=sem tática montada leituras[pre=2h,ana=2h,rival=2h] | S4: tática=sem tática montada leituras[pre=2h,ana=2h,rival=2h] | S1 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S2 Estádio(u2): a obra terminou: conclua e comece a próxima | S3 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Plantel(u1): última leitura há 13 h: forma e cartões an",
+  "16\/12 03:00:32  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4533 ms",
+  "16\/12 03:01:26  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 03:04:31  PARA FAZER: S1: tática=sem tática montada leituras[pre=2h,ana=2h,rival=2h] | S2: tática=sem tática leituras[pre=1h,ana=10h,rival=10h] | S3: tática=sem tática montada leituras[pre=2h,ana=2h,rival=2h] | S4: tática=sem tática montada leituras[pre=2h,ana=2h,rival=2h] | S1 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S2 Estádio(u2): a obra terminou: conclua e comece a próxima | S3 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Estádio(u2): a obra terminou: conclua e comece a próxim",
+  "16\/12 03:09:25  PARA FAZER: S1: tática=sem tática montada leituras[pre=2h,ana=2h,rival=2h] | S2: tática=sem tática leituras[pre=2h,ana=10h,rival=10h] | S3: tática=sem tática montada leituras[pre=2h,ana=2h,rival=2h] | S4: tática=sem tática montada leituras[pre=2h,ana=2h,rival=2h] | S1 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S2 Estádio(u2): a obra terminou: conclua e comece a próxima | S3 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Estádio(u2): a obra terminou: conclua e comece a próxim",
+  "16\/12 03:10:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4879 ms",
+  "16\/12 03:11:28  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 03:20:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4951 ms",
+  "16\/12 03:20:38  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 720 ms",
+  "16\/12 03:21:31  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 03:30:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5202 ms",
+  "16\/12 03:31:33  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 03:40:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4972 ms",
+  "16\/12 03:41:35  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 03:50:44  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5070 ms",
+  "16\/12 03:51:37  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 04:00:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4788 ms",
+  "16\/12 04:01:40  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 04:10:48  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4876 ms",
+  "16\/12 04:11:42  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ]
 }
