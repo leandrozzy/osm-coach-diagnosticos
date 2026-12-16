@@ -1,5 +1,5 @@
 {
- "at": 1797394766707,
+ "at": 1797394821146,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -96,8 +96,8 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 15\/12 22:15: diagnostico.json, diagnostico.zip",
-  "world_last_tick": "1797393910321",
+  "diaggit_status": "Enviado 16\/12 01:19: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "world_last_tick": "1797394766813",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"c65f653ffc4ecaf562ecd8b7a3adb90aff52690a\",\"diagnostico-motor.txt\":\"642cbdcd61db8d25352bc28280a87a159b4a97b7\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"65d9326c2077ac7399ce5667d1b3af33e508cefe\",\"diagnostico-motor.txt\":\"10775eb42e170f4b95f6794b81d65fad3f9cbcfc\"}",
   "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1391,7 +1391,7 @@
    "tick_armed": "true",
    "timer_3_train_ATA": "1797396678312",
    "timer_3_train_MEI": "1797396682343",
-   "fire_log": "16\/12 01:19:26 monitor ativo iniciado\n16\/12 01:05:55 monitor ativo iniciado\n16\/12 00:55:33 notificação enviada: 🩹 S1 • O tratamento do médico terminou\n16\/12 00:55:33 alarme recebido: timer S1\n16\/12 00:55:20 notificação enviada: 🏋 S1 • Treino terminou: Marco Carnesecc\n16\/12 00:55:20 alarme recebido: timer S1",
+   "fire_log": "16\/12 01:20:03 monitor ativo iniciado\n16\/12 01:19:26 monitor ativo iniciado\n16\/12 01:05:55 monitor ativo iniciado\n16\/12 00:55:33 notificação enviada: 🩹 S1 • O tratamento do médico terminou\n16\/12 00:55:33 alarme recebido: timer S1\n16\/12 00:55:20 notificação enviada: 🏋 S1 • Treino terminou: Marco Carnesecc",
    "timer_3_train_DEF": "1797396686312",
    "alarm_2_tactic": "1797432240000",
    "alarm_1_tactic": "1797466320000",
@@ -1428,7 +1428,7 @@
    "sent": "{}"
   },
   "ui": {
-   "tab": "0",
+   "tab": "6",
    "slotTab": "0",
    "slot": "0"
   }
@@ -1907,7 +1907,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797394186478
+     "at": 1797394804116
     },
     {
      "key": "L15",
@@ -158809,19 +158809,17 @@
   "1793880134654 S2 licao: Lição da IA depois da J19: Mantenha a formação 4-3-3 e jogue pelas alas, que apresentam melhor pontuação histórica. Evite 5-2-3 e Remate à vista, que têm gerado perdas."
  ],
  "pipeline": [
-  "01:19:26  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "01:19:26  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "01:19:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 2006 ms",
+  "01:19:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 390 ms",
+  "01:19:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 268 ms",
+  "01:19:30  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 267 ms",
+  "01:19:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 3447 ms",
+  "01:19:36  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 595 ms",
+  "01:19:49  Diagnóstico no GitHub: Enviado 16\/12 01:19: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "01:20:03  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": [
-  "15\/12 09:14:30  Elenco → S4 (+2 campos) [4 jogadores]",
-  "15\/12 09:14:31  Plantel: à venda neste quadro = [Diakité] (1 linha(s) cortada(s) sem leitura de venda)",
-  "15\/12 09:14:33  Elenco → S4 (+3 campos) [8 jogadores]",
-  "15\/12 09:14:35  Plantel: à venda neste quadro = [Sanuç, U. Erdem]",
-  "15\/12 09:14:35  Etapas (60 s): capturou 15 quadro(s) • leu por OCR 17 • extraiu 15 • sem slot 0",
-  "15\/12 09:14:35  Elenco → S4 (+6 campos) [8 jogadores]",
-  "15\/12 09:14:37  Descartada: sem barra do OSM",
-  "15\/12 09:14:38  JOGOS de Doğan: 0 (recorte ampliado: '0', quadro: —)",
-  "15\/12 09:14:38  Cartão grande de Doğan: o OSM mostra SILHUETA (sem foto)",
-  "15\/12 09:14:38  Descartada: sem barra do OSM",
   "15\/12 09:14:40  Dicas semanais: Ainda não é hora (próxima janela estimada).",
   "15\/12 09:14:42  Elenco → S4 (+5 campos) [8 jogadores]",
   "15\/12 09:14:44  Descartada: sem barra do OSM",
@@ -161811,6 +161809,16 @@
   "16\/12 01:09:31  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 473 ms",
   "16\/12 01:09:36  Foto de Dvorsak ← M. Dvoršak (Slovenia, 21)",
   "16\/12 01:19:26  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "16\/12 01:19:27  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S2: tática=sem tática leituras[pre=0h,ana=8h,rival=8h] | S3: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S4: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S3 Plantel(u1): última leitura há 12 h: forma e cartões antes do jogo | S0 Missões(u1): novas missões já devem estar disponíveis"
+  "16\/12 01:19:27  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S2: tática=sem tática leituras[pre=0h,ana=8h,rival=8h] | S3: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S4: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S3 Plantel(u1): última leitura há 12 h: forma e cartões antes do jogo | S0 Missões(u1): novas missões já devem estar disponíveis",
+  "16\/12 01:19:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 2006 ms",
+  "16\/12 01:19:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 390 ms",
+  "16\/12 01:19:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 268 ms",
+  "16\/12 01:19:30  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 267 ms",
+  "16\/12 01:19:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 3447 ms",
+  "16\/12 01:19:36  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 595 ms",
+  "16\/12 01:19:49  Diagnóstico no GitHub: Enviado 16\/12 01:19: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "16\/12 01:20:03  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 01:20:04  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S2: tática=sem tática leituras[pre=0h,ana=8h,rival=8h] | S3: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S4: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h]",
+  "16\/12 01:20:07  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S2: tática=sem tática leituras[pre=0h,ana=8h,rival=8h] | S3: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S4: tática=sem tática montada leituras[pre=0h,ana=0h,rival=0h] | S3 Plantel(u1): última leitura há 12 h: forma e cartões antes do jogo | S0 Missões(u1): novas missões já devem estar disponíveis"
  ]
 }
