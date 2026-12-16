@@ -1,5 +1,5 @@
 {
- "at": 1797372579757,
+ "at": 1797383659567,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -15,7 +15,7 @@
   "parsed": 0,
   "extracted": 0,
   "unassigned": 0,
-  "aiCalls": 0,
+  "aiCalls": 7,
   "serviceConnected": false,
   "currentType": "—",
   "currentSlot": 0
@@ -37,14 +37,14 @@
   "blocks": {
    "gemini-3.8-flash": "20261010",
    "gemini-3.7-flash": "20261014",
-   "55db6411|search:gemini-3.8-flash": "20261214",
+   "55db6411|search:gemini-3.8-flash": "20261215",
    "gone|gemini-2.0-flash": "1795891530350",
    "8060bc71|search:gemini-3.7-flash": "20261215",
-   "a44fab9c|search:gemini-3.8-flash": "20261214",
+   "a44fab9c|search:gemini-3.8-flash": "20261215",
    "ab7d712f|search:gemini-3.5-flash": "20261014",
    "55db6411|search:gemini-3.7-flash": "20261215",
    "gone|gemini-2.0-flash-lite": "1795891531129",
-   "8060bc71|search:gemini-3.8-flash": "20261214",
+   "8060bc71|search:gemini-3.8-flash": "20261215",
    "gone|gemini-2.5-flash-lite": "1795891530647",
    "ab7d712f|search:gemini-3.7-flash": "20261014",
    "gone|gemini-2.5-flash": "1795891530128",
@@ -54,10 +54,10 @@
    "a44fab9c|search:gemini-3.6-flash": "20261215",
    "55db6411|search:gemini-3.6-flash": "20261215",
    "ab7d712f|search:gemini-3.6-flash": "20261014",
-   "a44fab9c|search:gemini-3.5-flash": "20261214",
-   "8060bc71|search:gemini-3.5-flash": "20261214",
+   "a44fab9c|search:gemini-3.5-flash": "20261215",
+   "8060bc71|search:gemini-3.5-flash": "20261215",
    "gemini-3.6-flash": "20261014",
-   "55db6411|search:gemini-3.5-flash": "20261214",
+   "55db6411|search:gemini-3.5-flash": "20261215",
    "quotaDay": "20261215",
    "resetAt": 1797408000000
   },
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviado 15\/12 15:56: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "diaggit_status": "Enviado 15\/12 19:11: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797370960669",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,8 +106,8 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"eac36e212340151eabe4b0d33d1d14afbc3b3396\",\"diagnostico-motor.txt\":\"642cbdcd61db8d25352bc28280a87a159b4a97b7\"}",
-  "meta_try_at": "1797288338487",
+  "diaggit_last": "{\"diagnostico.json\":\"3002d545e2cca1b13f7cba36ae25dc343a6e5530\",\"diagnostico-motor.txt\":\"642cbdcd61db8d25352bc28280a87a159b4a97b7\"}",
+  "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
   "compat_vision_resolved": "qwen\/qwen3.8-27b",
@@ -1291,14 +1291,14 @@
   "ai_block": {
    "gemini-3.8-flash": "20261010",
    "gemini-3.7-flash": "20261014",
-   "55db6411|search:gemini-3.8-flash": "20261214",
+   "55db6411|search:gemini-3.8-flash": "20261215",
    "gone|gemini-2.0-flash": "1795891530350",
    "8060bc71|search:gemini-3.7-flash": "20261215",
-   "a44fab9c|search:gemini-3.8-flash": "20261214",
+   "a44fab9c|search:gemini-3.8-flash": "20261215",
    "ab7d712f|search:gemini-3.5-flash": "20261014",
    "55db6411|search:gemini-3.7-flash": "20261215",
    "gone|gemini-2.0-flash-lite": "1795891531129",
-   "8060bc71|search:gemini-3.8-flash": "20261214",
+   "8060bc71|search:gemini-3.8-flash": "20261215",
    "gone|gemini-2.5-flash-lite": "1795891530647",
    "ab7d712f|search:gemini-3.7-flash": "20261014",
    "gone|gemini-2.5-flash": "1795891530128",
@@ -1308,10 +1308,10 @@
    "a44fab9c|search:gemini-3.6-flash": "20261215",
    "55db6411|search:gemini-3.6-flash": "20261215",
    "ab7d712f|search:gemini-3.6-flash": "20261014",
-   "a44fab9c|search:gemini-3.5-flash": "20261214",
-   "8060bc71|search:gemini-3.5-flash": "20261214",
+   "a44fab9c|search:gemini-3.5-flash": "20261215",
+   "8060bc71|search:gemini-3.5-flash": "20261215",
    "gemini-3.6-flash": "20261014",
-   "55db6411|search:gemini-3.5-flash": "20261214"
+   "55db6411|search:gemini-3.5-flash": "20261215"
   },
   "ai_learn": {
    "win_txt": "openrouter",
@@ -1372,7 +1372,7 @@
    "timer_1_doctor": "1797393333373",
    "timer_3_train_ATA": "1797396678312",
    "timer_3_train_MEI": "1797396682343",
-   "fire_log": "15\/12 18:42:49 monitor ativo iniciado\n15\/12 18:42:40 notificação enviada: 🏋 S2 • Treino terminou: Anatoli Gospodi\n15\/12 18:42:40 notificação enviada: 🏋 S2 • Treino terminou: Alexander Busch\n15\/12 18:42:40 notificação enviada: 🏋 S2 • Treino terminou: Éric Ebimbe (mé\n15\/12 18:42:40 notificação enviada: 🏋 S2 • Treino terminou: Bil Nsongo (ava\n15\/12 18:42:40 notificação enviada: 🏋 S2 • Treino terminou: Bil Nsongo (ava",
+   "fire_log": "15\/12 21:54:02 notificação enviada: ⚽ Faltam 20 min: S1 • Fortuna Düsseldorf\n15\/12 21:54:02 calendário avisou: ⚽ Faltam 20 min: S1 • Fortuna Düsseldorf\n15\/12 20:22:00 notificação enviada: ⚽ Faltam 20 min: S3 • Red Bull Bragantin\n15\/12 20:22:00 calendário avisou: ⚽ Faltam 20 min: S3 • Red Bull Bragantin\n15\/12 20:06:01 notificação enviada: ⚽ Faltam 12 min: S4 • Çaykur Rizespor vs\n15\/12 20:06:01 calendário avisou: ⚽ Faltam 12 min: S4 • Çaykur Rizespor vs",
    "timer_3_train_DEF": "1797396686312",
    "timer_1_train_GOL": "1797393320221",
    "alarm_1_tactic": "1797379920000",
@@ -1889,7 +1889,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797371044441
+     "at": 1797381570150
     },
     {
      "key": "L15",
@@ -97198,7 +97198,7 @@
    "kukharevych": "{\"hair\":\"short\",\"beard\":\"short\"}"
   },
   "metaremote": {
-   "at": 1796302202183,
+   "at": 1797374855681,
    "rules": {
     "U|?": {
      "formation": "5-4-1 A",
@@ -97227,121 +97227,112 @@
      "source": "osmnextlevel.com • sem busca"
     },
     "F|4-4-2": {
-     "formation": "4-3-3 A",
-     "style": "Jogar pelas alas",
-     "pressure": 70,
-     "mentality": 73,
-     "tempo": 58,
-     "attack": "Atacar apenas",
-     "mid": "Manter posições",
-     "def": "Defender atrás",
-     "marking": "À zona",
-     "offside": "Não",
-     "source": "osmnextlevel.com"
-    },
-    "E|4-4-2": {
-     "formation": "4-3-3 A",
+     "formation": "4-3-3 B",
      "style": "Jogar pelas alas",
      "pressure": 60,
-     "mentality": 65,
-     "tempo": 60,
+     "tempo": 57,
      "attack": "Atacar apenas",
      "mid": "Manter posições",
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "source": "osmnextlevel.com"
+     "source": "osmcoach.com"
     },
-    "U|4-4-2": {
-     "formation": "4-3-3 B",
-     "style": "Jogar pelas alas",
-     "pressure": 56,
-     "mentality": 61,
-     "tempo": 52,
-     "attack": "Atacar apenas",
-     "mid": "Manter posições",
-     "def": "Defender atrás",
-     "marking": "À zona",
-     "offside": "Não",
-     "source": "osmnextlevel.com"
-    },
-    "F|4-2-3-1": {
-     "formation": "4-3-3 B",
-     "style": "Jogar pelas alas",
-     "pressure": 65,
-     "mentality": 65,
-     "tempo": 56,
-     "attack": "Atacar apenas",
-     "mid": "Manter posições",
-     "def": "Defender atrás",
-     "marking": "À zona",
-     "offside": "Não",
-     "source": "https:\/\/www.osmnextlevel.com\/pt\/formacoes\/4231\/"
-    },
-    "E|4-2-3-1": {
-     "formation": "4-3-3 A",
-     "style": "Jogar pelas alas",
-     "pressure": 65,
-     "mentality": 65,
+    "E|4-4-2": {
+     "formation": "4-5-1",
+     "style": "Remate à vista",
+     "pressure": 42,
      "tempo": 55,
      "attack": "Atacar apenas",
      "mid": "Manter posições",
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "source": "https:\/\/www.osmnextlevel.com\/pt\/formacoes\/4231\/"
+     "source": "osmcoach.com"
+    },
+    "U|4-4-2": {
+     "formation": "4-5-1",
+     "style": "Remate à vista",
+     "pressure": 42,
+     "tempo": 55,
+     "attack": "Atacar apenas",
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "source": "osmcoach.com"
+    },
+    "F|4-2-3-1": {
+     "formation": "4-3-3 A",
+     "style": "Jogar pelas alas",
+     "pressure": 70,
+     "tempo": 67,
+     "attack": "Atacar apenas",
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "source": "osmcoach.com"
+    },
+    "E|4-2-3-1": {
+     "formation": "4-3-3 A",
+     "style": "Jogar pelas alas",
+     "pressure": 70,
+     "tempo": 67,
+     "attack": "Atacar apenas",
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "source": "osmcoach.com"
     },
     "U|4-2-3-1": {
-     "formation": "4-3-3 A",
-     "style": "Jogar pelas alas",
-     "pressure": 73,
-     "mentality": 73,
-     "tempo": 47,
+     "formation": "4-5-1",
+     "style": "Remate à vista",
+     "pressure": 42,
+     "tempo": 55,
      "attack": "Atacar apenas",
      "mid": "Manter posições",
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "source": "https:\/\/www.osmnextlevel.com\/pt\/formacoes\/4231\/"
+     "source": "osmcoach.com"
     },
     "F|4-3-3": {
-     "formation": "4-3-3 A",
-     "style": "Jogo de passe",
-     "pressure": 70,
-     "mentality": 70,
-     "tempo": 62,
+     "formation": "4-3-3 B",
+     "style": "Jogar pelas alas",
+     "pressure": 60,
+     "tempo": 57,
      "attack": "Atacar apenas",
      "mid": "Manter posições",
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "source": "https:\/\/www.osmnextlevel.com\/pt\/formacoes\/433a\/"
+     "source": "osmcoach.com"
     },
     "E|4-3-3": {
-     "formation": "4-3-3 B",
-     "style": "Jogar pelas alas",
-     "pressure": 67,
-     "mentality": 67,
-     "tempo": 54,
+     "formation": "4-5-1",
+     "style": "Remate à vista",
+     "pressure": 42,
+     "tempo": 55,
      "attack": "Atacar apenas",
      "mid": "Manter posições",
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "source": "https:\/\/www.osmnextlevel.com\/pt\/formacoes\/433a\/"
+     "source": "osmcoach.com"
     },
     "U|4-3-3": {
-     "formation": "4-3-3 B",
-     "style": "Jogar pelas alas",
-     "pressure": 48,
-     "mentality": 48,
-     "tempo": 65,
+     "formation": "5-2-3 A",
+     "style": "Contra-ataque",
+     "pressure": 35,
+     "tempo": 60,
      "attack": "Atacar apenas",
-     "mid": "Manter posições",
+     "mid": "Ajudar a defesa",
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "source": "https:\/\/www.osmnextlevel.com\/pt\/formacoes\/433a\/"
+     "source": "osmcoach.com"
     },
     "F|?": {
      "formation": "4-3-3 A",
@@ -97357,82 +97348,76 @@
      "source": "osmcoach.com • sem busca"
     },
     "U|4-5-1": {
-     "formation": "5-4-1 A",
+     "formation": "5-2-3 A",
      "style": "Contra-ataque",
-     "pressure": 30,
-     "mentality": 30,
-     "tempo": 45,
-     "attack": "Ajudar a defender",
+     "pressure": 35,
+     "tempo": 60,
+     "attack": "Atacar apenas",
      "mid": "Ajudar a defesa",
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "source": "osmguide.com • sem busca"
+     "source": "osmcoach.com"
     },
     "E|4-5-1": {
-     "formation": "4-2-3-1",
+     "formation": "4-4-2 B",
      "style": "Jogo de passe",
      "pressure": 55,
-     "mentality": 55,
      "tempo": 55,
-     "attack": "Apoiar meio-campo",
-     "mid": "Manter posições",
-     "def": "Apoiar meio-campo",
-     "marking": "À zona",
-     "offside": "Não",
-     "source": "osmnextlevel.com • sem busca"
-    },
-    "F|4-5-1": {
-     "formation": "3-4-3 A",
-     "style": "Remate à vista",
-     "pressure": 80,
-     "mentality": 80,
-     "tempo": 65,
      "attack": "Atacar apenas",
-     "mid": "Pressionar na frente",
-     "def": "Defesas atacantes",
-     "marking": "Homem-a-homem",
-     "offside": "Sim",
-     "source": "osmtacticsassistant.com • sem busca"
-    },
-    "U|5-4-1": {
-     "formation": "5-3-2",
-     "style": "Contra-ataque",
-     "pressure": 30,
-     "mentality": 30,
-     "tempo": 45,
-     "attack": "Ajudar a defender",
-     "mid": "Ajudar a defesa",
+     "mid": "Manter posições",
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "source": "Reddit r\/OnlineSoccerManager • sem busca"
+     "source": "osmcoach.com"
     },
-    "E|5-4-1": {
-     "formation": "4-2-3-1",
+    "F|4-5-1": {
+     "formation": "4-4-2 B",
      "style": "Jogo de passe",
      "pressure": 55,
-     "mentality": 55,
      "tempo": 55,
-     "attack": "Apoiar meio-campo",
+     "attack": "Atacar apenas",
      "mid": "Manter posições",
-     "def": "Apoiar meio-campo",
+     "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "source": "osmnextlevel.com • sem busca"
+     "source": "osmcoach.com"
+    },
+    "U|5-4-1": {
+     "formation": "4-5-1",
+     "style": "Remate à vista",
+     "pressure": 42,
+     "tempo": 55,
+     "attack": "Atacar apenas",
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "source": "osmcoach.com"
+    },
+    "E|5-4-1": {
+     "formation": "4-4-2 B",
+     "style": "Jogo de passe",
+     "pressure": 55,
+     "tempo": 55,
+     "attack": "Atacar apenas",
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "source": "osmcoach.com"
     },
     "F|5-4-1": {
-     "formation": "3-4-3 A",
-     "style": "Remate à vista",
-     "pressure": 80,
-     "mentality": 80,
-     "tempo": 65,
+     "formation": "4-3-3 B",
+     "style": "Jogo de passe",
+     "pressure": 60,
+     "tempo": 57,
      "attack": "Atacar apenas",
-     "mid": "Pressionar na frente",
-     "def": "Defesas atacantes",
-     "marking": "Homem-a-homem",
-     "offside": "Sim",
-     "source": "osmtacticsassistant.com • sem busca"
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "source": "osmcoach.com"
     },
     "U|5-3-2": {
      "formation": "5-4-1 A",
@@ -97593,9 +97578,10 @@
    }
   },
   "metaremote_last": {
-   "at": 1797288338487,
-   "searchError": "Gemini: cota da busca esgotada (gemini-3.5-flash, chave …zEnw) | Groq openai\/gpt-oss-120b (busca): timeout | Groq openai\/gpt-oss-20b (busca): timeout | Groq groq\/compound: HTTP 404 The model `groq\/compound` does not exist or you do not have access to it. | Groq groq\/compound-mini: HTTP 404 The model `groq\/compound-mini` does not exist or you do not have access to it.",
-   "raw": "{\n  \"rules\": {\n    \"U|?\": {\n      \"formation\": \"5-4-1 B\",\n      \"style\": \"Contra-ataque\",\n      \"pressure\": 35,\n      \"mentality\": 30,\n      \"tempo\": 35,\n      \"attack\": \"Ajudar a defender\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmnextlevel.com\"\n    },\n    \"E|?\": {\n      \"formation\": \"4-4-2 A\",\n      \"style\": \"Jogo de passe\",\n      \"pressure\": 55,\n      \"mentality\": 50,\n      \"tempo\": 55,\n      \"attack\": \"Apoiar meio-campo\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"F|?\": {\n      \"formation\": \"4-3-3 A\",\n      \"style\": \"Jogar pelas alas\",\n      \"pressure\": 75,\n      \"mentality\": 75,\n      \"tempo\": 75,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"reddit r\/OnlineSoccerManager\"\n    },\n    \"U|4-3-3\": {\n      \"formation\": \"5-3-2\",\n      \"style\": \"Contra-ataque\",\n      \"pressure\": 25,\n      \"mentality\": 25,\n      \"tempo\": 30,\n      \"attack\": \"Ajudar a defender\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"Homem-a-homem\",\n      \"offside\": \"Não\",\n      \"source\": \"osmnextlevel.com\"\n    },\n    \"E|4-3-3\": {\n      \"formation\": \"4-5-1\",\n      \"style\": \"Remate à vista\",\n      \"pressure\": 45,\n      \"mentality\": 45,\n      \"tempo\": 55,\n      \"attack\": \"Ajudar a defender\",\n      \"mid\": \"Ajudar a defesa\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmguide.com\"\n    },\n    \"F|4-3-3\": {\n      \"formation\": \"4-3-3 B\",\n      \"style\": \"Jogar pelas alas\",\n      \"pressure\": 78,\n      \"mentality\": 78,\n      \"tempo\": 75,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmtacticsassistant.com\"\n    },\n    \"U|4-4-2\": {\n      \"formation\": \"5-4-1 A\",\n      \"style\": \"Contra-ataque\",\n      \"pressure\": 30,\n      \"mentality\": 30,\n      \"tempo\": 35,\n      \"attack\": \"Ajudar a defender\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmnextlevel.com\"\n    },\n    \"E|4-4-2\": {\n      \"formation\": \"4-2-3-1\",\n      \"style\": \"Jogo de passe\",\n      \"pressure\": 55,\n      \"mentality\": 50,\n      \"tempo\": 55,\n      \"attack\": \"Apoiar meio-campo\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"F|4-4-2\": {\n      \"formation\": \"4-3-3 A\",\n      \"style\": \"Jogar pelas alas\",\n      \"pressure\": 70,\n      \"mentality\": 74,\n      \"tempo\": 65,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmnextlevel.com\"\n    },\n    \"U|4-2-3-1\": {\n      \"formation\": \"5-3-1-1\",\n      \"style\": \"Contra-ataque\",\n      \"pressure\": 35,\n      \"mentality\": 30,\n      \"tempo\": 35,\n      \"attack\": \"Ajudar a defender\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmguide.com\"\n    },\n    \"E|4-2-3-1\": {\n      \"formation\": \"4-5-1\",\n      \"style\": \"Remate à vista\",\n      \"pressure\": 50,\n      \"mentality\": 50,\n      \"tempo\": 50,\n      \"attack\": \"Ajudar a defender\",\n      \"mid\": \"Ajudar a defesa\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"F|4-2-3-1\": {\n      \"formation\": \"4-3-3 A\",\n      \"style\": \"Jogar pelas alas\",\n      \"pressure\": 75,\n      \"mentality\": 75,\n      \"tempo\": 70,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"reddit r\/OnlineSoccerManager\"\n    },\n    \"U|4-5-1\": {\n      \"formation\": \"5-2-3 B\",\n      \"style\": \"Contra-ataque\",\n      \"pressure\": 30,\n      \"mentality\": 30,\n      \"tempo\": 40,\n      \"attack\": \"Ajudar a defender\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmnextlevel.com\"\n    },\n    \"E|4-5-1\": {\n      \"formation\": \"4-2-3-1\",\n      \"style\": \"Jogo de passe\",\n      \"pressure\": 55,\n      \"mentality\": 55,\n      \"tempo\": 55,\n      \"attack\": \"Apoiar meio-campo\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"F|4-5-1\": {\n      \"formation\": \"4-3-3 B\",\n      \"style\": \"Jogar pelas alas\",\n      \"pressure\": 80,\n      \"mentality\": 80,\n      \"tempo\": 75,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmtacticsassistant.com\"\n    },\n    \"U|5-4-1\": {\n      \"formation\": \"4-2-3-1\",\n      \"style\": \"Remate à vista\",\n      \"pressure\": 40,\n      \"mentality\": 40,\n      \"tempo\": 50,\n      \"attack\": \"Apoiar meio-campo\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona"
+   "at": 1797374855681,
+   "searchError": "",
+   "raw": "{\n  \"rules\": {\n    \"U|4-4-2\": {\n      \"formation\": \"4-5-1\",\n      \"style\": \"Remate à vista\",\n      \"pressure\": 42,\n      \"mentalidade\": 45,\n      \"tempo\": 55,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"E|4-4-2\": {\n      \"formation\": \"4-5-1\",\n      \"style\": \"Remate à vista\",\n      \"pressure\": 42,\n      \"mentalidade\": 45,\n      \"tempo\": 55,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"F|4-4-2\": {\n      \"formation\": \"4-3-3 B\",\n      \"style\": \"Jogar pelas alas\",\n      \"pressure\": 60,\n      \"mentalidade\": 60,\n      \"tempo\": 57,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"U|4-3-3\": {\n      \"formation\": \"5-2-3 A\",\n      \"style\": \"Contra-ataque\",\n      \"pressure\": 35,\n      \"mentalidade\": 20,\n      \"tempo\": 60,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Ajudar a defender\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"E|4-3-3\": {\n      \"formation\": \"4-5-1\",\n      \"style\": \"Remate à vista\",\n      \"pressure\": 42,\n      \"mentalidade\": 45,\n      \"tempo\": 55,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"F|4-3-3\": {\n      \"formation\": \"4-3-3 B\",\n      \"style\": \"Jogar pelas alas\",\n      \"pressure\": 60,\n      \"mentalidade\": 60,\n      \"tempo\": 57,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"U|4-2-3-1\": {\n      \"formation\": \"4-5-1\",\n      \"style\": \"Remate à vista\",\n      \"pressure\": 42,\n      \"mentalidade\": 45,\n      \"tempo\": 55,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"E|4-2-3-1\": {\n      \"formation\": \"4-3-3 A\",\n      \"style\": \"Jogar pelas alas\",\n      \"pressure\": 70,\n      \"mentalidade\": 70,\n      \"tempo\": 67,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"F|4-2-3-1\": {\n      \"formation\": \"4-3-3 A\",\n      \"style\": \"Jogar pelas alas\",\n      \"pressure\": 70,\n      \"mentalidade\": 70,\n      \"tempo\": 67,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"U|4-5-1\": {\n      \"formation\": \"5-2-3 A\",\n      \"style\": \"Contra-ataque\",\n      \"pressure\": 35,\n      \"mentalidade\": 20,\n      \"tempo\": 60,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Ajudar a defender\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"E|4-5-1\": {\n      \"formation\": \"4-4-2 B\",\n      \"style\": \"Jogo de passe\",\n      \"pressure\": 55,\n      \"mentalidade\": 59,\n      \"tempo\": 55,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"F|4-5-1\": {\n      \"formation\": \"4-4-2 B\",\n      \"style\": \"Jogo de passe\",\n      \"pressure\": 55,\n      \"mentalidade\": 59,\n      \"tempo\": 55,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"U|5-4-1\": {\n      \"formation\": \"4-5-1\",\n      \"style\": \"Remate à vista\",\n      \"pressure\": 42,\n      \"mentalidade\": 45,\n      \"tempo\": 55,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"E|5-4-1\": {\n      \"formation\": \"4-4-2 B\",\n      \"style\": \"Jogo de passe\",\n      \"pressure\": 55,\n      \"mentalidade\": 59,\n      \"tempo\": 55,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    },\n    \"F|5-4-1\": {\n      \"formation\": \"4-3-3 B\",\n      \"style\": \"Jogo de passe\",\n      \"pressure\": 60,\n      \"mentalidade\": 60,\n      \"tempo\": 57,\n      \"attack\": \"Atacar apenas\",\n      \"mid\": \"Manter posições\",\n      \"def\": \"Defender atrás\",\n      \"marking\": \"À zona\",\n      \"offside\": \"Não\",\n      \"source\": \"osmcoach.com\"\n    }\n  }\n}",
+   "valid": 15
   },
   "natbank": {
    "br": "q:311|UklGRuoFAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCsAwAAcBYAnQEqMAAgAD4pEIZCIaEMBqoADAFCWwAnTKEcDeRfjH+wHwCU1+v\/a39ktwRIF0ufd\/5L+QG8If0L+AfsN2nfMB\/Dv49\/xv8B7Gf6gdgB\/YP8z1inoAeUh+4nwMfsN+5HwGfqNS8Hw+\/jZbfk+FveAfyP+8fkPkwv8\/nAHOEwVfTT\/zPJ980f9v3Av5L\/Xv83wGX7PMBfaMhFU5ayvNV5lH85MD8mKsdMpMaaJswu1pbDebC11fhHtWAA\/v5HP7QTdtfNd4sb0A74y3oq0jWYiroXXvTcgy\/Wf5639ppnpj4cNzap4I+zl2ul\/4eodOwPxZNDeczCvsyZfpj5Cw\/Gvzd4Bcib1goHkTa+CdX\/91MJW9gw6kxta0DjGA\/ScoxCql+L8XI5pTb5yC5wEMDVuXE0ivboWmvS0CdPvoejaqVDJ6WPQLNmISISdl+GL1NdCq8ChkXHa1YULNMB2YoeWEbP3iO9l68ixs9+Pmu0aryh\/7NMVnKGdfu0rG8jtkENAyhTQI+MyRJT5OvyP5E73ywcfexX8+DrDHSRxs4Lw+Bo\/HSrvKNOPXWuqQd8N1BWtYxCI\/xLdsW5Oud1hHAL\/n9\/tMv2crXzy536CFdODjPXdJZlzaIVC2ria0WUVXO2hm8DERYoYrYNmomq5VXZ2672iZU4FwVjs1fVkZIHNtEAkNCVn+os8pvDah1X2GDBbBoxPmcgxYYlHvxI6U+UAVS2OTrWdXhf3fBmLbojQ0Vlg9gtxtguK6CRN3RliGRZsw4j3c6GEM3CLbOZBCb2Sv7YRzEv\/V42fE\/hr8uTzDRLnyI+D3zuMbPosUUtDc0AhlmHvOjyBz1BM+fgy77SSvYavsmegsmR6ky\/nScKxoOYzWCP6KJxSKoLSzBrodEbjq3+FqCMCLLirH4ssr7wTCCvK\/alnPzjaaUYMvj\/TuBOac9FeUsXA5eDCF4T1uk+6gK6AYQ2mNAdt9K3NjwN0uymMGGDUGLCYwQfHxGnbJhO5Y\/C3IiajvzfTTOz9N5Xt83DXto7qo6N\/4VAdW1hQosVYxv3DFoCdWGnxucbmjFqh0XCRaQPFKWEczkK7R6hVlAWV2TpQkk27zyLd4TASpy89ffqQofmlDqJNTF+OL9pXxgtJSwp6fGeCDagAZ\/m+QPDaRQuY5sPypKjSD3EYjuz4sKKOGM\/qbuellKjZCIyb84aSq1qkQRFnHYGf+p83neOaY78\/3\/P8BGtmOjAR4cAHp5SwgAAAA==",
@@ -157426,6 +157412,10 @@
   "1793839087977 S2 treino: Treinos (tela de Treinamento): GOL Safonov, DEF Estève, MEI Šunjić, ATA Suárez, UNI Alajbegovic.",
   "1793839085841 S2 treino: Treinos (tela de Treinamento): DEF Estève, MEI Šunjić, ATA Suárez, UNI Alajbegovic."
  ],
- "pipeline": [],
+ "pipeline": [
+  "19:11:18  Diagnóstico no GitHub: Enviado 15\/12 19:11: diagnostico.json, diagnostico.zip",
+  "19:47:35  Dicas semanais (WorkManager): Ainda não é hora (próxima janela estimada).",
+  "19:53:50  Modelo da comunidade: modelo da comunidade atualizado: 15 situação(ões) da pesquisa, 30 no total (pesquisa na internet)"
+ ],
  "live": []
 }
