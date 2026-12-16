@@ -1,5 +1,5 @@
 {
- "at": 1797405589242,
+ "at": 1797416405083,
  "lastError": null,
  "app": {
   "version": "5.0.571",
@@ -58,8 +58,8 @@
    "8060bc71|search:gemini-3.5-flash": "20261215",
    "gemini-3.6-flash": "20261014",
    "55db6411|search:gemini-3.5-flash": "20261215",
-   "quotaDay": "20261215",
-   "resetAt": 1797408000000
+   "quotaDay": "20261216",
+   "resetAt": 1797494400000
   },
   "stage": ""
  },
@@ -80,7 +80,7 @@
   "gemini_model": "auto",
   "engine_tree": "content:\/\/com.android.externalstorage.documents\/tree\/primary%3ADownload%2FOSM%2FDiagn%C3%B3stico%20Motor",
   "crest_wrong_v2": "1",
-  "world_cloud_msg": "Nuvem atualizada: clubes 0 • jogadores 0 • API-Football 0 nomes",
+  "world_cloud_msg": "Nuvem atualizada: clubes 1 • jogadores 0 • API-Football 0 nomes",
   "crest_wrong_v1": "1",
   "world_algo": "id-v7",
   "apifootball_key": {
@@ -95,9 +95,9 @@
   "natiso_reset_v3": "1",
   "world_slim_v1": "1",
   "daily_cap": "80",
-  "kb_try_at": "1796810540386",
-  "diaggit_status": "Enviou o JSON e o texto, mas não o zip: sem permissão (token)",
-  "world_last_tick": "1797405042570",
+  "kb_try_at": "1797415399706",
+  "diaggit_status": "Enviado 16\/12 04:20: diagnostico.json, diagnostico.zip",
+  "world_last_tick": "1797415881513",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"13a61b6a714f126892fa54c804d617db688fb0f1\",\"diagnostico-motor.txt\":\"10775eb42e170f4b95f6794b81d65fad3f9cbcfc\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"58741c5056d13472dfa6bf9dd4258a0835031ead\",\"diagnostico-motor.txt\":\"10775eb42e170f4b95f6794b81d65fad3f9cbcfc\"}",
   "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -128,7 +128,7 @@
   "compat_model_resolved": "openai\/gpt-oss-120b",
   "diaggit_repo": "leandrozzy\/osm-coach-diagnosticos",
   "world_sb_cursor": "1797350406456",
-  "world_cloud_at": "1797335169984",
+  "world_cloud_at": "1797414719434",
   "settings_v3": "1",
   "form_reset_v2": "1",
   "settings_v2": "1",
@@ -1907,7 +1907,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797405587757
+     "at": 1797416366288
     },
     {
      "key": "L15",
@@ -95157,27 +95157,27 @@
   },
   "events": "[{\"k\":\"SCOUT\",\"n\":\"Bargain Scout\",\"s\":1796158800000,\"e\":1796245200000,\"src\":\"calendario\"},{\"k\":\"OLDIES\",\"n\":\"Golden Oldies X Legends\",\"s\":1796418000000,\"e\":1796590800000,\"src\":\"calendario\"},{\"k\":\"FACILITIES\",\"n\":\"Top Facilities\",\"s\":1796763600000,\"e\":1796850000000,\"src\":\"calendario\"},{\"k\":\"CAMP\",\"n\":\"Training Camp Mania\",\"s\":1797022800000,\"e\":1797195600000,\"src\":\"calendario\"},{\"k\":\"OTHER\",\"n\":\"Superfast Trainer\",\"s\":1797368400000,\"e\":1797454800000,\"src\":\"calendario\"},{\"k\":\"LEGENDS\",\"n\":\"Legends\",\"s\":1797627600000,\"e\":1797800400000,\"src\":\"calendario\"},{\"k\":\"OTHER\",\"n\":\"Extreme Progression\",\"s\":1797627600000,\"e\":1797800400000,\"src\":\"calendario\"},{\"k\":\"FRIENDLY\",\"n\":\"Friendly Frenzy\",\"s\":1797973200000,\"e\":1798059600000,\"src\":\"calendario\"},{\"k\":\"TRANSFER\",\"n\":\"Transfer Madness\",\"s\":1798146000000,\"e\":1798318800000,\"src\":\"calendario\"},{\"k\":\"BLITZ\",\"n\":\"Stadium Blitz\",\"s\":1798578000000,\"e\":1798664400000,\"src\":\"calendario\"}]",
   "kb_bands": {
-   "at": 1796810540386,
+   "at": 1797415399706,
    "bands": {
-    "4-5-1": {
-     "plan": "Remate à vista",
+    "4-3-3 A": {
+     "plan": "Jogar pelas alas",
      "src": "osmcoach.com",
      "pressure": [
-      40,
-      55
+      65,
+      75
      ],
      "mentality": [
-      30,
-      50
+      65,
+      75
      ],
      "tempo": [
-      55,
-      70
+      60,
+      75
      ],
      "ref": [
-      42,
-      45,
-      55
+      70,
+      70,
+      67
      ]
     },
     "4-3-3 B": {
@@ -95201,46 +95201,25 @@
       57
      ]
     },
-    "4-3-3 A": {
-     "plan": "Jogar pelas alas",
+    "5-2-3 A": {
+     "plan": "Contra-ataque",
      "src": "osmcoach.com",
      "pressure": [
-      65,
-      75
+      35,
+      52
      ],
      "mentality": [
-      65,
-      75
+      20,
+      40
      ],
      "tempo": [
       60,
       75
      ],
      "ref": [
-      70,
-      70,
-      67
-     ]
-    },
-    "4-2-3-1": {
-     "plan": "Jogo de passe",
-     "src": "osmcoach.com",
-     "pressure": [
-      45,
-      60
-     ],
-     "mentality": [
       40,
-      55
-     ],
-     "tempo": [
-      50,
-      65
-     ],
-     "ref": [
-      53,
-      49,
-      58
+      31,
+      70
      ]
     },
     "4-4-2 B": {
@@ -95264,25 +95243,46 @@
       55
      ]
     },
-    "5-2-3 A": {
-     "plan": "Contra-ataque",
+    "4-5-1": {
+     "plan": "Remate à vista",
      "src": "osmcoach.com",
      "pressure": [
-      35,
-      52
+      40,
+      55
      ],
      "mentality": [
-      20,
-      40
+      30,
+      50
      ],
      "tempo": [
-      60,
-      75
+      55,
+      70
      ],
      "ref": [
+      42,
+      45,
+      55
+     ]
+    },
+    "4-2-3-1": {
+     "plan": "Jogo de passe",
+     "src": "osmcoach.com",
+     "pressure": [
+      45,
+      60
+     ],
+     "mentality": [
       40,
-      31,
-      70
+      55
+     ],
+     "tempo": [
+      50,
+      65
+     ],
+     "ref": [
+      53,
+      49,
+      58
      ]
     },
     "4-4-2 A": {
@@ -95300,19 +95300,19 @@
       65
      ]
     },
-    "3-2-5": {
+    "3-2-3-2": {
      "src": "osmtacticsapp.com",
      "pressure": [
       46,
       60
      ],
      "mentality": [
-      55,
-      70
+      45,
+      60
      ],
      "tempo": [
-      50,
-      70
+      45,
+      65
      ]
     },
     "3-3-4 A": {
@@ -95330,22 +95330,7 @@
       70
      ]
     },
-    "3-2-3-2": {
-     "src": "osmtacticsapp.com",
-     "pressure": [
-      46,
-      60
-     ],
-     "mentality": [
-      45,
-      60
-     ],
-     "tempo": [
-      45,
-      65
-     ]
-    },
-    "3-3-4 B": {
+    "3-2-5": {
      "src": "osmtacticsapp.com",
      "pressure": [
       46,
@@ -95375,7 +95360,7 @@
       70
      ]
     },
-    "3-4-3 B": {
+    "3-3-4 B": {
      "src": "osmtacticsapp.com",
      "pressure": [
       46,
@@ -95390,19 +95375,19 @@
       70
      ]
     },
-    "3-5-2": {
+    "3-4-3 B": {
      "src": "osmtacticsapp.com",
      "pressure": [
       46,
       60
      ],
      "mentality": [
-      45,
-      60
+      55,
+      70
      ],
      "tempo": [
-      45,
-      65
+      50,
+      70
      ]
     },
     "3-3-2-2": {
@@ -95420,7 +95405,22 @@
       65
      ]
     },
-    "4-2-4 B": {
+    "3-5-2": {
+     "src": "osmtacticsapp.com",
+     "pressure": [
+      46,
+      60
+     ],
+     "mentality": [
+      45,
+      60
+     ],
+     "tempo": [
+      45,
+      65
+     ]
+    },
+    "4-2-4 A": {
      "src": "osmtacticsapp.com",
      "pressure": [
       46,
@@ -95435,37 +95435,7 @@
       70
      ]
     },
-    "5-2-3 B": {
-     "src": "osmtacticsapp.com",
-     "pressure": [
-      46,
-      60
-     ],
-     "mentality": [
-      30,
-      45
-     ],
-     "tempo": [
-      65,
-      80
-     ]
-    },
-    "5-4-1 A": {
-     "src": "osmtacticsapp.com",
-     "pressure": [
-      46,
-      60
-     ],
-     "mentality": [
-      30,
-      45
-     ],
-     "tempo": [
-      65,
-      80
-     ]
-    },
-    "4-2-4 A": {
+    "4-2-4 B": {
      "src": "osmtacticsapp.com",
      "pressure": [
       46,
@@ -95495,7 +95465,7 @@
       80
      ]
     },
-    "5-4-1 B": {
+    "5-2-3 B": {
      "src": "osmtacticsapp.com",
      "pressure": [
       46,
@@ -95540,6 +95510,36 @@
       80
      ]
     },
+    "5-4-1 A": {
+     "src": "osmtacticsapp.com",
+     "pressure": [
+      46,
+      60
+     ],
+     "mentality": [
+      30,
+      45
+     ],
+     "tempo": [
+      65,
+      80
+     ]
+    },
+    "5-4-1 B": {
+     "src": "osmtacticsapp.com",
+     "pressure": [
+      46,
+      60
+     ],
+     "mentality": [
+      30,
+      45
+     ],
+     "tempo": [
+      65,
+      80
+     ]
+    },
     "6-3-1 B": {
      "src": "osmtacticsapp.com",
      "pressure": [
@@ -95558,7 +95558,7 @@
    }
   },
   "kb_rules": {
-   "at": 1796810540386,
+   "at": 1797415399706,
    "rules": {
     "F|?": {
      "formation": "4-3-3 A",
@@ -95683,25 +95683,25 @@
      ]
     },
     "E|4-3-3": {
-     "formation": "4-5-1",
-     "style": "Remate à vista",
-     "pressure": 47,
-     "mentality": 40,
-     "tempo": 62,
+     "formation": "4-2-3-1",
+     "style": "Jogo de passe",
+     "pressure": 52,
+     "mentality": 47,
+     "tempo": 57,
      "source": "web:osmcoach.com\/contra-4-3-3",
      "conf": "média",
      "range": {
       "pressure": [
+       45,
+       60
+      ],
+      "mentality": [
        40,
        55
       ],
-      "mentality": [
-       30,
-       50
-      ],
       "tempo": [
-       55,
-       70
+       50,
+       65
       ]
      },
      "attack": "Atacar apenas",
@@ -95709,35 +95709,35 @@
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "risk": "possession and shots can remain sterile if the striker and attacking midfield quality are weak",
      "alts": [
       {
-       "formation": "4-2-3-1",
-       "style": "Jogo de passe",
-       "pressure": 52,
-       "mentality": 47,
-       "tempo": 57,
+       "formation": "4-5-1",
+       "style": "Remate à vista",
+       "pressure": 47,
+       "mentality": 40,
+       "tempo": 62,
        "source": "web:osmcoach.com\/contra-4-3-3",
        "conf": "média",
        "range": {
         "pressure": [
-         45,
-         60
-        ],
-        "mentality": [
          40,
          55
         ],
+        "mentality": [
+         30,
+         50
+        ],
         "tempo": [
-         50,
-         65
+         55,
+         70
         ]
        },
        "attack": "Atacar apenas",
        "mid": "Manter posições",
        "def": "Defender atrás",
        "marking": "À zona",
-       "offside": "Não"
+       "offside": "Não",
+       "risk": "possession and shots can remain sterile if the striker and attacking midfield quality are weak"
       },
       {
        "formation": "4-3-3 B",
@@ -95764,61 +95764,61 @@
      ]
     },
     "U|4-3-3": {
-     "formation": "5-2-3 A",
-     "style": "Contra-ataque",
-     "pressure": 43,
-     "mentality": 30,
-     "tempo": 67,
+     "formation": "4-5-1",
+     "style": "Remate à vista",
+     "pressure": 47,
+     "mentality": 40,
+     "tempo": 62,
      "source": "web:osmcoach.com\/contra-4-3-3",
-     "conf": "média",
+     "conf": "alta",
      "range": {
       "pressure": [
-       35,
-       52
+       40,
+       55
       ],
       "mentality": [
-       20,
-       40
+       30,
+       50
       ],
       "tempo": [
-       60,
-       75
+       55,
+       70
       ]
      },
      "attack": "Atacar apenas",
-     "mid": "Ajudar a defesa",
+     "mid": "Manter posições",
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
+     "risk": "possession and shots can remain sterile if the striker and attacking midfield quality are weak",
      "alts": [
       {
-       "formation": "4-5-1",
-       "style": "Remate à vista",
-       "pressure": 47,
-       "mentality": 40,
-       "tempo": 62,
+       "formation": "5-2-3 A",
+       "style": "Contra-ataque",
+       "pressure": 43,
+       "mentality": 30,
+       "tempo": 67,
        "source": "web:osmcoach.com\/contra-4-3-3",
-       "conf": "alta",
+       "conf": "média",
        "range": {
         "pressure": [
-         40,
-         55
+         35,
+         52
         ],
         "mentality": [
-         30,
-         50
+         20,
+         40
         ],
         "tempo": [
-         55,
-         70
+         60,
+         75
         ]
        },
        "attack": "Atacar apenas",
-       "mid": "Manter posições",
+       "mid": "Ajudar a defesa",
        "def": "Defender atrás",
        "marking": "À zona",
-       "offside": "Não",
-       "risk": "possession and shots can remain sterile if the striker and attacking midfield quality are weak"
+       "offside": "Não"
       },
       {
        "formation": "4-3-3 B",
@@ -96108,25 +96108,25 @@
      ]
     },
     "F|4-3-3": {
-     "formation": "4-3-3 B",
-     "style": "Jogo de passe",
-     "pressure": 60,
-     "mentality": 60,
-     "tempo": 57,
+     "formation": "4-3-3 A",
+     "style": "Jogar pelas alas",
+     "pressure": 70,
+     "mentality": 70,
+     "tempo": 67,
      "source": "web:osmcoach.com\/contra-4-3-3",
      "conf": "média",
      "range": {
       "pressure": [
-       55,
-       65
+       65,
+       75
       ],
       "mentality": [
-       55,
-       65
+       65,
+       75
       ],
       "tempo": [
-       50,
-       65
+       60,
+       75
       ]
      },
      "attack": "Atacar apenas",
@@ -96134,28 +96134,28 @@
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "risk": "less raw shot pressure than 4-3-3 A",
+     "risk": "feeding a counterattack by pushing both full-backs and Style too high",
      "alts": [
       {
-       "formation": "4-3-3 A",
-       "style": "Jogar pelas alas",
-       "pressure": 70,
-       "mentality": 70,
-       "tempo": 67,
+       "formation": "4-3-3 B",
+       "style": "Jogo de passe",
+       "pressure": 60,
+       "mentality": 60,
+       "tempo": 57,
        "source": "web:osmcoach.com\/contra-4-3-3",
        "conf": "média",
        "range": {
         "pressure": [
-         65,
-         75
+         55,
+         65
         ],
         "mentality": [
-         65,
-         75
+         55,
+         65
         ],
         "tempo": [
-         60,
-         75
+         50,
+         65
         ]
        },
        "attack": "Atacar apenas",
@@ -96163,7 +96163,7 @@
        "def": "Defender atrás",
        "marking": "À zona",
        "offside": "Não",
-       "risk": "feeding a counterattack by pushing both full-backs and Style too high"
+       "risk": "less raw shot pressure than 4-3-3 A"
       },
       {
        "formation": "4-3-3 A",
@@ -96328,159 +96328,6 @@
      "marking": "À zona",
      "offside": "Não"
     },
-    "F|4-2-3-1": {
-     "formation": "4-3-3 A",
-     "style": "Jogar pelas alas",
-     "pressure": 70,
-     "mentality": 70,
-     "tempo": 67,
-     "source": "web:osmcoach.com\/contra-4-2-3-1",
-     "conf": "média",
-     "range": {
-      "pressure": [
-       65,
-       75
-      ],
-      "mentality": [
-       65,
-       75
-      ],
-      "tempo": [
-       60,
-       75
-      ]
-     },
-     "attack": "Atacar apenas",
-     "mid": "Manter posições",
-     "def": "Defender atrás",
-     "marking": "À zona",
-     "offside": "Não",
-     "risk": "feeding a counterattack by pushing both full-backs and Style too high",
-     "alts": [
-      {
-       "formation": "4-3-3 B",
-       "style": "Jogar pelas alas",
-       "pressure": 65,
-       "mentality": 69,
-       "tempo": 56,
-       "source": "web:osmnextlevel.com\/contra-4-2-3-1",
-       "conf": "baixa",
-       "attack": "Atacar apenas",
-       "mid": "Manter posições",
-       "def": "Defender atrás",
-       "marking": "À zona",
-       "offside": "Não",
-       "risk": "less raw shot pressure than 4-3-3 A",
-       "away": {
-        "formation": "4-3-3 B",
-        "style": "Jogar pelas alas",
-        "pressure": 70,
-        "mentality": 74,
-        "tempo": 59
-       }
-      }
-     ]
-    },
-    "E|4-2-3-1": {
-     "formation": "4-4-2 A",
-     "style": "Jogar pelas alas",
-     "pressure": 57,
-     "mentality": 62,
-     "tempo": 67,
-     "source": "web:osmcoach.com\/contra-4-2-3-1",
-     "conf": "média",
-     "range": {
-      "pressure": [
-       50,
-       65
-      ],
-      "mentality": [
-       55,
-       70
-      ],
-      "tempo": [
-       60,
-       75
-      ]
-     },
-     "alts": [
-      {
-       "formation": "4-3-3 A",
-       "style": "Jogar pelas alas",
-       "pressure": 65,
-       "mentality": 60,
-       "tempo": 55,
-       "source": "web:osmnextlevel.com\/contra-4-2-3-1",
-       "conf": "baixa",
-       "attack": "Atacar apenas",
-       "mid": "Manter posições",
-       "def": "Defender atrás",
-       "marking": "À zona",
-       "offside": "Não",
-       "risk": "feeding a counterattack by pushing both full-backs and Style too high",
-       "away": {
-        "formation": "4-3-3 B",
-        "style": "Jogar pelas alas",
-        "pressure": 64,
-        "mentality": 70,
-        "tempo": 54
-       }
-      }
-     ]
-    },
-    "U|4-2-3-1": {
-     "formation": "4-5-1",
-     "style": "Remate à vista",
-     "pressure": 47,
-     "mentality": 40,
-     "tempo": 62,
-     "source": "web:osmcoach.com\/contra-4-2-3-1",
-     "conf": "média",
-     "range": {
-      "pressure": [
-       40,
-       55
-      ],
-      "mentality": [
-       30,
-       50
-      ],
-      "tempo": [
-       55,
-       70
-      ]
-     },
-     "attack": "Atacar apenas",
-     "mid": "Manter posições",
-     "def": "Defender atrás",
-     "marking": "À zona",
-     "offside": "Não",
-     "risk": "possession and shots can remain sterile if the striker and attacking midfield quality are weak",
-     "alts": [
-      {
-       "formation": "4-3-3 A",
-       "style": "Jogar pelas alas",
-       "pressure": 73,
-       "mentality": 62,
-       "tempo": 47,
-       "source": "web:osmnextlevel.com\/contra-4-2-3-1",
-       "conf": "baixa",
-       "attack": "Atacar apenas",
-       "mid": "Manter posições",
-       "def": "Defender atrás",
-       "marking": "À zona",
-       "offside": "Não",
-       "risk": "feeding a counterattack by pushing both full-backs and Style too high",
-       "away": {
-        "formation": "4-3-3 B",
-        "style": "Jogar pelas alas",
-        "pressure": 60,
-        "mentality": 60,
-        "tempo": 51
-       }
-      }
-     ]
-    },
     "F|4-5-1": {
      "formation": "4-4-2 B",
      "style": "Jogo de passe",
@@ -96633,164 +96480,6 @@
         "pressure": 60,
         "mentality": 60,
         "tempo": 51
-       }
-      }
-     ]
-    },
-    "F|5-2-3": {
-     "formation": "4-3-3 B",
-     "style": "Jogo de passe",
-     "pressure": 60,
-     "mentality": 60,
-     "tempo": 57,
-     "source": "web:osmcoach.com\/contra-5-2-3",
-     "conf": "média",
-     "range": {
-      "pressure": [
-       55,
-       65
-      ],
-      "mentality": [
-       55,
-       65
-      ],
-      "tempo": [
-       50,
-       65
-      ]
-     },
-     "attack": "Atacar apenas",
-     "mid": "Manter posições",
-     "def": "Defender atrás",
-     "marking": "À zona",
-     "offside": "Não",
-     "risk": "less raw shot pressure than 4-3-3 A",
-     "alts": [
-      {
-       "formation": "4-3-3 A",
-       "style": "Jogar pelas alas",
-       "pressure": 67,
-       "mentality": 73,
-       "tempo": 67,
-       "source": "web:osmnextlevel.com\/contra-5-2-3",
-       "conf": "baixa",
-       "attack": "Atacar apenas",
-       "mid": "Manter posições",
-       "def": "Defender atrás",
-       "marking": "À zona",
-       "offside": "Não",
-       "risk": "feeding a counterattack by pushing both full-backs and Style too high",
-       "away": {
-        "formation": "4-3-3 A",
-        "style": "Jogar pelas alas",
-        "pressure": 58,
-        "mentality": 73,
-        "tempo": 65
-       }
-      }
-     ]
-    },
-    "E|5-2-3": {
-     "formation": "4-4-2 B",
-     "style": "Jogo de passe",
-     "pressure": 55,
-     "mentality": 55,
-     "tempo": 55,
-     "source": "web:osmcoach.com\/contra-5-2-3",
-     "conf": "média",
-     "range": {
-      "pressure": [
-       50,
-       60
-      ],
-      "mentality": [
-       50,
-       60
-      ],
-      "tempo": [
-       50,
-       60
-      ]
-     },
-     "attack": "Atacar apenas",
-     "mid": "Manter posições",
-     "def": "Defender atrás",
-     "marking": "À zona",
-     "offside": "Não",
-     "alts": [
-      {
-       "formation": "4-3-3 B",
-       "style": "Jogar pelas alas",
-       "pressure": 64,
-       "mentality": 72,
-       "tempo": 60,
-       "source": "web:osmnextlevel.com\/contra-5-2-3",
-       "conf": "baixa",
-       "attack": "Atacar apenas",
-       "mid": "Manter posições",
-       "def": "Defender atrás",
-       "marking": "À zona",
-       "offside": "Não",
-       "risk": "less raw shot pressure than 4-3-3 A",
-       "away": {
-        "formation": "4-3-3 B",
-        "style": "Jogar pelas alas",
-        "pressure": 57,
-        "mentality": 60,
-        "tempo": 47
-       }
-      }
-     ]
-    },
-    "U|5-2-3": {
-     "formation": "5-4-1 A",
-     "style": "Contra-ataque",
-     "pressure": 35,
-     "mentality": 22,
-     "tempo": 62,
-     "source": "web:osmcoach.com\/contra-5-2-3",
-     "conf": "média",
-     "range": {
-      "pressure": [
-       30,
-       40
-      ],
-      "mentality": [
-       15,
-       30
-      ],
-      "tempo": [
-       55,
-       70
-      ]
-     },
-     "attack": "Apoiar meio-campo",
-     "mid": "Ajudar a defesa",
-     "def": "Defender atrás",
-     "marking": "À zona",
-     "offside": "Não",
-     "risk": "very limited attacking volume and poor recovery if you concede first",
-     "alts": [
-      {
-       "formation": "4-3-3 B",
-       "style": "Jogar pelas alas",
-       "pressure": 56,
-       "mentality": 66,
-       "tempo": 61,
-       "source": "web:osmnextlevel.com\/contra-5-2-3",
-       "conf": "baixa",
-       "attack": "Atacar apenas",
-       "mid": "Manter posições",
-       "def": "Defender atrás",
-       "marking": "À zona",
-       "offside": "Não",
-       "risk": "less raw shot pressure than 4-3-3 A",
-       "away": {
-        "formation": "4-3-3 A",
-        "style": "Jogar pelas alas",
-        "pressure": 60,
-        "mentality": 65,
-        "tempo": 75
        }
       }
      ]
@@ -96949,6 +96638,317 @@
         "pressure": 51,
         "mentality": 51,
         "tempo": 59
+       }
+      }
+     ]
+    },
+    "F|5-3-2": {
+     "formation": "4-3-3 B",
+     "style": "Jogo de passe",
+     "pressure": 60,
+     "mentality": 60,
+     "tempo": 57,
+     "source": "web:osmcoach.com\/contra-5-3-2",
+     "conf": "média",
+     "range": {
+      "pressure": [
+       55,
+       65
+      ],
+      "mentality": [
+       55,
+       65
+      ],
+      "tempo": [
+       50,
+       65
+      ]
+     },
+     "attack": "Atacar apenas",
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "risk": "less raw shot pressure than 4-3-3 A",
+     "alts": [
+      {
+       "formation": "4-3-3 B",
+       "style": "Jogar pelas alas",
+       "pressure": 69,
+       "mentality": 73,
+       "tempo": 66,
+       "source": "web:osmnextlevel.com\/contra-5-3-2",
+       "conf": "baixa",
+       "attack": "Atacar apenas",
+       "mid": "Manter posições",
+       "def": "Defender atrás",
+       "marking": "À zona",
+       "offside": "Não",
+       "risk": "less raw shot pressure than 4-3-3 A",
+       "away": {
+        "formation": "4-3-3 B",
+        "style": "Jogar pelas alas",
+        "pressure": 70,
+        "mentality": 61,
+        "tempo": 66
+       }
+      }
+     ]
+    },
+    "E|5-3-2": {
+     "formation": "4-4-2 B",
+     "style": "Jogo de passe",
+     "pressure": 55,
+     "mentality": 55,
+     "tempo": 55,
+     "source": "web:osmcoach.com\/contra-5-3-2",
+     "conf": "média",
+     "range": {
+      "pressure": [
+       50,
+       60
+      ],
+      "mentality": [
+       50,
+       60
+      ],
+      "tempo": [
+       50,
+       60
+      ]
+     },
+     "attack": "Atacar apenas",
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "alts": [
+      {
+       "formation": "4-3-3 B",
+       "style": "Jogar pelas alas",
+       "pressure": 60,
+       "mentality": 69,
+       "tempo": 60,
+       "source": "web:osmnextlevel.com\/contra-5-3-2",
+       "conf": "baixa",
+       "attack": "Atacar apenas",
+       "mid": "Manter posições",
+       "def": "Defender atrás",
+       "marking": "À zona",
+       "offside": "Não",
+       "risk": "less raw shot pressure than 4-3-3 A",
+       "away": {
+        "formation": "4-3-3 B",
+        "style": "Jogar pelas alas",
+        "pressure": 55,
+        "mentality": 62,
+        "tempo": 65
+       }
+      }
+     ]
+    },
+    "U|5-3-2": {
+     "formation": "4-5-1",
+     "style": "Remate à vista",
+     "pressure": 47,
+     "mentality": 40,
+     "tempo": 62,
+     "source": "web:osmcoach.com\/contra-5-3-2",
+     "conf": "média",
+     "range": {
+      "pressure": [
+       40,
+       55
+      ],
+      "mentality": [
+       30,
+       50
+      ],
+      "tempo": [
+       55,
+       70
+      ]
+     },
+     "attack": "Atacar apenas",
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "risk": "possession and shots can remain sterile if the striker and attacking midfield quality are weak",
+     "alts": [
+      {
+       "formation": "4-3-3 B",
+       "style": "Jogar pelas alas",
+       "pressure": 60,
+       "mentality": 65,
+       "tempo": 65,
+       "source": "web:osmnextlevel.com\/contra-5-3-2",
+       "conf": "baixa",
+       "attack": "Atacar apenas",
+       "mid": "Manter posições",
+       "def": "Defender atrás",
+       "marking": "À zona",
+       "offside": "Não",
+       "risk": "less raw shot pressure than 4-3-3 A",
+       "away": {
+        "formation": "4-3-3 B",
+        "style": "Jogar pelas alas",
+        "pressure": 60,
+        "mentality": 65,
+        "tempo": 60
+       }
+      }
+     ]
+    },
+    "F|4-2-3-1": {
+     "formation": "4-3-3 A",
+     "style": "Jogar pelas alas",
+     "pressure": 70,
+     "mentality": 70,
+     "tempo": 67,
+     "source": "web:osmcoach.com\/contra-4-2-3-1",
+     "conf": "média",
+     "range": {
+      "pressure": [
+       65,
+       75
+      ],
+      "mentality": [
+       65,
+       75
+      ],
+      "tempo": [
+       60,
+       75
+      ]
+     },
+     "attack": "Atacar apenas",
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "risk": "feeding a counterattack by pushing both full-backs and Style too high",
+     "alts": [
+      {
+       "formation": "4-3-3 B",
+       "style": "Jogar pelas alas",
+       "pressure": 65,
+       "mentality": 69,
+       "tempo": 56,
+       "source": "web:osmnextlevel.com\/contra-4-2-3-1",
+       "conf": "baixa",
+       "attack": "Atacar apenas",
+       "mid": "Manter posições",
+       "def": "Defender atrás",
+       "marking": "À zona",
+       "offside": "Não",
+       "risk": "less raw shot pressure than 4-3-3 A",
+       "away": {
+        "formation": "4-3-3 B",
+        "style": "Jogar pelas alas",
+        "pressure": 70,
+        "mentality": 74,
+        "tempo": 59
+       }
+      }
+     ]
+    },
+    "E|4-2-3-1": {
+     "formation": "4-4-2 A",
+     "style": "Jogar pelas alas",
+     "pressure": 57,
+     "mentality": 62,
+     "tempo": 67,
+     "source": "web:osmcoach.com\/contra-4-2-3-1",
+     "conf": "média",
+     "range": {
+      "pressure": [
+       50,
+       65
+      ],
+      "mentality": [
+       55,
+       70
+      ],
+      "tempo": [
+       60,
+       75
+      ]
+     },
+     "alts": [
+      {
+       "formation": "4-3-3 A",
+       "style": "Jogar pelas alas",
+       "pressure": 65,
+       "mentality": 60,
+       "tempo": 55,
+       "source": "web:osmnextlevel.com\/contra-4-2-3-1",
+       "conf": "baixa",
+       "attack": "Atacar apenas",
+       "mid": "Manter posições",
+       "def": "Defender atrás",
+       "marking": "À zona",
+       "offside": "Não",
+       "risk": "feeding a counterattack by pushing both full-backs and Style too high",
+       "away": {
+        "formation": "4-3-3 B",
+        "style": "Jogar pelas alas",
+        "pressure": 64,
+        "mentality": 70,
+        "tempo": 54
+       }
+      }
+     ]
+    },
+    "U|4-2-3-1": {
+     "formation": "4-5-1",
+     "style": "Remate à vista",
+     "pressure": 47,
+     "mentality": 40,
+     "tempo": 62,
+     "source": "web:osmcoach.com\/contra-4-2-3-1",
+     "conf": "média",
+     "range": {
+      "pressure": [
+       40,
+       55
+      ],
+      "mentality": [
+       30,
+       50
+      ],
+      "tempo": [
+       55,
+       70
+      ]
+     },
+     "attack": "Atacar apenas",
+     "mid": "Manter posições",
+     "def": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "risk": "possession and shots can remain sterile if the striker and attacking midfield quality are weak",
+     "alts": [
+      {
+       "formation": "4-3-3 A",
+       "style": "Jogar pelas alas",
+       "pressure": 73,
+       "mentality": 62,
+       "tempo": 47,
+       "source": "web:osmnextlevel.com\/contra-4-2-3-1",
+       "conf": "baixa",
+       "attack": "Atacar apenas",
+       "mid": "Manter posições",
+       "def": "Defender atrás",
+       "marking": "À zona",
+       "offside": "Não",
+       "risk": "feeding a counterattack by pushing both full-backs and Style too high",
+       "away": {
+        "formation": "4-3-3 B",
+        "style": "Jogar pelas alas",
+        "pressure": 60,
+        "mentality": 60,
+        "tempo": 51
        }
       }
      ]
@@ -97413,13 +97413,13 @@
      "offside": "Não",
      "risk": "possession and shots can remain sterile if the striker and attacking midfield quality are weak"
     },
-    "F|5-3-2": {
+    "F|5-2-3": {
      "formation": "4-3-3 B",
      "style": "Jogo de passe",
      "pressure": 60,
      "mentality": 60,
      "tempo": 57,
-     "source": "web:osmcoach.com\/contra-5-3-2",
+     "source": "web:osmcoach.com\/contra-5-2-3",
      "conf": "média",
      "range": {
       "pressure": [
@@ -97443,36 +97443,36 @@
      "risk": "less raw shot pressure than 4-3-3 A",
      "alts": [
       {
-       "formation": "4-3-3 B",
+       "formation": "4-3-3 A",
        "style": "Jogar pelas alas",
-       "pressure": 69,
+       "pressure": 67,
        "mentality": 73,
-       "tempo": 66,
-       "source": "web:osmnextlevel.com\/contra-5-3-2",
+       "tempo": 67,
+       "source": "web:osmnextlevel.com\/contra-5-2-3",
        "conf": "baixa",
        "attack": "Atacar apenas",
        "mid": "Manter posições",
        "def": "Defender atrás",
        "marking": "À zona",
        "offside": "Não",
-       "risk": "less raw shot pressure than 4-3-3 A",
+       "risk": "feeding a counterattack by pushing both full-backs and Style too high",
        "away": {
-        "formation": "4-3-3 B",
+        "formation": "4-3-3 A",
         "style": "Jogar pelas alas",
-        "pressure": 70,
-        "mentality": 61,
-        "tempo": 66
+        "pressure": 58,
+        "mentality": 73,
+        "tempo": 65
        }
       }
      ]
     },
-    "E|5-3-2": {
+    "E|5-2-3": {
      "formation": "4-4-2 B",
      "style": "Jogo de passe",
      "pressure": 55,
      "mentality": 55,
      "tempo": 55,
-     "source": "web:osmcoach.com\/contra-5-3-2",
+     "source": "web:osmcoach.com\/contra-5-2-3",
      "conf": "média",
      "range": {
       "pressure": [
@@ -97497,10 +97497,10 @@
       {
        "formation": "4-3-3 B",
        "style": "Jogar pelas alas",
-       "pressure": 60,
-       "mentality": 69,
+       "pressure": 64,
+       "mentality": 72,
        "tempo": 60,
-       "source": "web:osmnextlevel.com\/contra-5-3-2",
+       "source": "web:osmnextlevel.com\/contra-5-2-3",
        "conf": "baixa",
        "attack": "Atacar apenas",
        "mid": "Manter posições",
@@ -97511,49 +97511,49 @@
        "away": {
         "formation": "4-3-3 B",
         "style": "Jogar pelas alas",
-        "pressure": 55,
-        "mentality": 62,
-        "tempo": 65
+        "pressure": 57,
+        "mentality": 60,
+        "tempo": 47
        }
       }
      ]
     },
-    "U|5-3-2": {
-     "formation": "4-5-1",
-     "style": "Remate à vista",
-     "pressure": 47,
-     "mentality": 40,
+    "U|5-2-3": {
+     "formation": "5-4-1 A",
+     "style": "Contra-ataque",
+     "pressure": 35,
+     "mentality": 22,
      "tempo": 62,
-     "source": "web:osmcoach.com\/contra-5-3-2",
+     "source": "web:osmcoach.com\/contra-5-2-3",
      "conf": "média",
      "range": {
       "pressure": [
-       40,
-       55
+       30,
+       40
       ],
       "mentality": [
-       30,
-       50
+       15,
+       30
       ],
       "tempo": [
        55,
        70
       ]
      },
-     "attack": "Atacar apenas",
-     "mid": "Manter posições",
+     "attack": "Apoiar meio-campo",
+     "mid": "Ajudar a defesa",
      "def": "Defender atrás",
      "marking": "À zona",
      "offside": "Não",
-     "risk": "possession and shots can remain sterile if the striker and attacking midfield quality are weak",
+     "risk": "very limited attacking volume and poor recovery if you concede first",
      "alts": [
       {
        "formation": "4-3-3 B",
        "style": "Jogar pelas alas",
-       "pressure": 60,
-       "mentality": 65,
-       "tempo": 65,
-       "source": "web:osmnextlevel.com\/contra-5-3-2",
+       "pressure": 56,
+       "mentality": 66,
+       "tempo": 61,
+       "source": "web:osmnextlevel.com\/contra-5-2-3",
        "conf": "baixa",
        "attack": "Atacar apenas",
        "mid": "Manter posições",
@@ -97562,11 +97562,11 @@
        "offside": "Não",
        "risk": "less raw shot pressure than 4-3-3 A",
        "away": {
-        "formation": "4-3-3 B",
+        "formation": "4-3-3 A",
         "style": "Jogar pelas alas",
         "pressure": 60,
         "mentality": 65,
-        "tempo": 60
+        "tempo": 75
        }
       }
      ]
@@ -97574,7 +97574,7 @@
    }
   },
   "kb_status": {
-   "at": 1796810540386,
+   "at": 1797415399706,
    "rules": 39,
    "bands": 24,
    "pages": [
@@ -97908,501 +97908,501 @@
      "chars": 5421,
      "parsed": 0,
      "hash": "f76275ad5c9c",
-     "changed": true,
+     "changed": false,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn",
      "http": 200,
-     "chars": 7266,
+     "chars": 7578,
      "parsed": 0,
-     "hash": "99c082690c1f",
-     "changed": false,
+     "hash": "ea7b5be15579",
+     "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/beat-stronger-teams-osm",
      "http": 200,
-     "chars": 2853,
+     "chars": 3335,
      "parsed": 0,
-     "hash": "669bc993c408",
+     "hash": "1cda53b91742",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-3-2-3-2-tactic-osm",
      "http": 200,
-     "chars": 2638,
+     "chars": 3047,
      "parsed": 1,
-     "hash": "4887e710a914",
+     "hash": "a085cb7258cc",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-3-2-5-tactic-osm",
      "http": 200,
-     "chars": 2699,
+     "chars": 3108,
      "parsed": 1,
-     "hash": "175d5d1ca3b6",
+     "hash": "00145d42af09",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-3-3-2-2-tactic-osm",
      "http": 200,
-     "chars": 2638,
+     "chars": 3047,
      "parsed": 1,
-     "hash": "bcaa9ec578fa",
+     "hash": "4bebf1bb0baa",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-3-3-4-a-tactic-osm",
      "http": 200,
-     "chars": 2738,
+     "chars": 3118,
      "parsed": 1,
-     "hash": "d0436f7ff496",
+     "hash": "7f048e8757dc",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-3-3-4-b-tactic-osm",
      "http": 200,
-     "chars": 2747,
+     "chars": 3118,
      "parsed": 1,
-     "hash": "5ddc57645abb",
+     "hash": "9f2e113fb776",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-3-4-3-a-tactic-osm",
      "http": 200,
-     "chars": 2684,
+     "chars": 3064,
      "parsed": 1,
-     "hash": "0e5c89001282",
+     "hash": "60c5d3f5c526",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-3-4-3-b-tactic-osm",
      "http": 200,
-     "chars": 2693,
+     "chars": 3064,
      "parsed": 1,
-     "hash": "c741c4edd491",
+     "hash": "84a3668fbd2f",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-3-5-2-tactic-osm",
      "http": 200,
-     "chars": 2628,
+     "chars": 3037,
      "parsed": 1,
-     "hash": "96721e2cc686",
+     "hash": "7d84a9c097c1",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-4-2-3-1-tactic-osm",
      "http": 200,
-     "chars": 2579,
+     "chars": 3034,
      "parsed": 1,
-     "hash": "fffd44f6da40",
+     "hash": "6a5922041adb",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-4-2-4-a-tactic-osm",
      "http": 200,
-     "chars": 2679,
+     "chars": 3059,
      "parsed": 1,
-     "hash": "e41248bae957",
+     "hash": "7dfb9efd3b3e",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-4-2-4-b-tactic-osm",
      "http": 200,
-     "chars": 2688,
+     "chars": 3059,
      "parsed": 1,
-     "hash": "1e4a948899e2",
+     "hash": "ac4972f2c0ae",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-4-3-3-a-tactic-osm",
      "http": 200,
-     "chars": 2679,
+     "chars": 3108,
      "parsed": 1,
-     "hash": "fa2f53562b69",
+     "hash": "971615e762f3",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-4-3-3-b-tactic-osm",
      "http": 200,
-     "chars": 2688,
+     "chars": 3156,
      "parsed": 1,
-     "hash": "b4cbfef9043e",
+     "hash": "39a00477a2f6",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-4-4-2-a-tactic-osm",
      "http": 200,
-     "chars": 2549,
+     "chars": 2921,
      "parsed": 1,
-     "hash": "5eb255665acf",
+     "hash": "ed6c5a358441",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-4-4-2-b-tactic-osm",
      "http": 200,
-     "chars": 2558,
+     "chars": 2962,
      "parsed": 1,
-     "hash": "a1c0a86c0e86",
+     "hash": "da1af7ce9c5d",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-4-5-1-tactic-osm",
      "http": 200,
-     "chars": 2569,
+     "chars": 3000,
      "parsed": 1,
-     "hash": "09d36da2bc50",
+     "hash": "707b23b2735f",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-5-2-3-a-tactic-osm",
      "http": 200,
-     "chars": 2790,
+     "chars": 3170,
      "parsed": 1,
-     "hash": "7a95caff2766",
+     "hash": "9d2ba9b333ec",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-5-2-3-b-tactic-osm",
      "http": 200,
-     "chars": 2799,
+     "chars": 3170,
      "parsed": 1,
-     "hash": "e1031b9f104a",
+     "hash": "62506d4aecab",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-5-3-1-1-tactic-osm",
      "http": 200,
-     "chars": 2603,
+     "chars": 2996,
      "parsed": 1,
-     "hash": "7552b9429b21",
+     "hash": "b3836b9a25eb",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-5-3-2-tactic-osm",
      "http": 200,
-     "chars": 2647,
+     "chars": 3040,
      "parsed": 1,
-     "hash": "15bb82a233d2",
+     "hash": "b194db65997b",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-5-4-1-a-tactic-osm",
      "http": 200,
-     "chars": 2632,
+     "chars": 2974,
      "parsed": 1,
-     "hash": "57116cf5ecf0",
+     "hash": "6019fcea4c08",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-5-4-1-b-tactic-osm",
      "http": 200,
-     "chars": 2641,
+     "chars": 3021,
      "parsed": 1,
-     "hash": "034dc9c4b701",
+     "hash": "204517901f25",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-6-3-1-a-tactic-osm",
      "http": 200,
-     "chars": 2686,
+     "chars": 3050,
      "parsed": 1,
-     "hash": "98b1a7a8e904",
+     "hash": "4f891f1a5ad8",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-6-3-1-b-tactic-osm",
      "http": 200,
-     "chars": 2695,
+     "chars": 3050,
      "parsed": 1,
-     "hash": "4efb21a11c77",
+     "hash": "a433d31b6106",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/best-osm-formations",
      "http": 200,
-     "chars": 2869,
+     "chars": 3351,
      "parsed": 0,
-     "hash": "1e03043dafa2",
+     "hash": "1a88b26366a2",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/choosing-osm-club-and-league",
      "http": 200,
-     "chars": 5713,
+     "chars": 6195,
      "parsed": 0,
-     "hash": "f75206daf5fb",
+     "hash": "607f3d21764d",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/how-to-counter-4-3-3-osm",
      "http": 200,
-     "chars": 3473,
+     "chars": 3964,
      "parsed": 0,
-     "hash": "c89cb5d035c6",
+     "hash": "69588b3bc60f",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/how-to-counter-any-formation-osm",
      "http": 200,
-     "chars": 4748,
+     "chars": 5230,
      "parsed": 0,
-     "hash": "918449c1873b",
+     "hash": "359f9c3eca0c",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/is-there-a-best-tactic-osm",
      "http": 200,
-     "chars": 6567,
+     "chars": 3626,
      "parsed": 0,
-     "hash": "b353e5456d34",
+     "hash": "6123f932428e",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-beginner-tactics-roadmap",
      "http": 200,
-     "chars": 2756,
+     "chars": 3238,
      "parsed": 0,
-     "hash": "9df1a4943329",
+     "hash": "8b6dac512f48",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-big-match-preparation-guide",
      "http": 200,
-     "chars": 5400,
+     "chars": 5882,
      "parsed": 0,
-     "hash": "d2a156f85001",
+     "hash": "d96694eee92d",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-crews-battle-leagues-guide",
      "http": 200,
-     "chars": 5652,
+     "chars": 6134,
      "parsed": 0,
-     "hash": "b1cd6a6cde09",
+     "hash": "7d6d43f72d4f",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-defensive-formations",
      "http": 200,
-     "chars": 2746,
+     "chars": 3228,
      "parsed": 0,
-     "hash": "f1eeb219913a",
+     "hash": "96f0881efbf5",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-events-planning-guide",
      "http": 200,
-     "chars": 5521,
+     "chars": 6003,
      "parsed": 0,
-     "hash": "87ba5d90cce5",
+     "hash": "12feada1a35d",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-first-season-roadmap",
      "http": 200,
-     "chars": 5592,
+     "chars": 6074,
      "parsed": 0,
-     "hash": "04e7e3a8efac",
+     "hash": "f0f60fd9dcfe",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-formation-families-guide",
      "http": 200,
-     "chars": 5636,
+     "chars": 6118,
      "parsed": 0,
-     "hash": "ec09fbd4ebb9",
+     "hash": "df68544e0472",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-friendlies-player-development-guide",
      "http": 200,
-     "chars": 5443,
+     "chars": 5925,
      "parsed": 0,
-     "hash": "71e94f42248a",
+     "hash": "c2f186cd9a35",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-game-plan-guide",
      "http": 200,
-     "chars": 2717,
+     "chars": 3199,
      "parsed": 0,
-     "hash": "962cee55403f",
+     "hash": "4d14a11c18a6",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-line-tactics-guide",
      "http": 200,
-     "chars": 2954,
+     "chars": 3436,
      "parsed": 0,
-     "hash": "9c26439781ce",
+     "hash": "fc18d3c1b2f2",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-marking-guide",
      "http": 200,
-     "chars": 2511,
+     "chars": 2993,
      "parsed": 0,
-     "hash": "823b322125a8",
+     "hash": "fa7b5af119f5",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-morale-fitness-rotation-guide",
      "http": 200,
-     "chars": 5804,
+     "chars": 6286,
      "parsed": 0,
-     "hash": "c8d97e01da77",
+     "hash": "c3b67fb6a369",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-offside-trap-guide",
      "http": 200,
-     "chars": 2689,
+     "chars": 3171,
      "parsed": 0,
-     "hash": "7675f541829c",
+     "hash": "2caee307f4d3",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-pressing-guide",
      "http": 200,
-     "chars": 2575,
+     "chars": 3057,
      "parsed": 0,
-     "hash": "a981a7452fff",
+     "hash": "e5a87caf7260",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-scouting-players-guide",
      "http": 200,
-     "chars": 2702,
+     "chars": 3184,
      "parsed": 0,
-     "hash": "6798ea4e3092",
+     "hash": "035825f0eed1",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-sliders-explained",
      "http": 200,
-     "chars": 3141,
+     "chars": 3623,
      "parsed": 0,
-     "hash": "7762c4345a2c",
+     "hash": "3c0cfd906bda",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-staff-specialists-facilities-guide",
      "http": 200,
-     "chars": 5628,
+     "chars": 6110,
      "parsed": 0,
-     "hash": "3a7b434c0537",
+     "hash": "74ac55261839",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-style-guide",
      "http": 200,
-     "chars": 2420,
+     "chars": 2902,
      "parsed": 0,
-     "hash": "31b717f94290",
+     "hash": "9a1d69449c24",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-tackling-guide",
      "http": 200,
-     "chars": 2632,
+     "chars": 3114,
      "parsed": 0,
-     "hash": "e6688af7791d",
+     "hash": "88b11e25c3de",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-tempo-guide",
      "http": 200,
-     "chars": 2577,
+     "chars": 3059,
      "parsed": 0,
-     "hash": "0fe88486cc78",
+     "hash": "faafaa2ee49e",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-training-match-preparation",
      "http": 200,
-     "chars": 2697,
+     "chars": 3179,
      "parsed": 0,
-     "hash": "fc0ac4ef8317",
+     "hash": "1bbc3f022728",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-transfers-stadium-upgrades",
      "http": 200,
-     "chars": 2481,
+     "chars": 2963,
      "parsed": 0,
-     "hash": "0a41158cccf3",
+     "hash": "ad7a1e72545b",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/osm-wing-play-guide",
      "http": 200,
-     "chars": 2631,
+     "chars": 3113,
      "parsed": 0,
-     "hash": "4f541dccff8d",
+     "hash": "e2ab85d6ea24",
      "changed": true,
      "note": ""
     },
     {
      "url": "https:\/\/osmtacticsapp.com\/learn\/why-stronger-team-loses-osm",
      "http": 200,
-     "chars": 4840,
+     "chars": 5322,
      "parsed": 0,
-     "hash": "6f771a76af85",
+     "hash": "b6125f0be5b5",
      "changed": true,
      "note": ""
     },
@@ -158875,152 +158875,149 @@
   "04:00:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4788 ms",
   "04:01:40  Dicas semanais: Ainda não é hora (próxima janela estimada).",
   "04:10:48  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4876 ms",
-  "04:11:42  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "04:11:42  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:20:04  Diagnóstico no GitHub: Enviado 16\/12 04:20: diagnostico.json, diagnostico.zip",
+  "04:20:44  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:20:51  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5114 ms",
+  "04:20:52  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 1015 ms",
+  "04:21:44  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:30:53  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4875 ms",
+  "04:31:47  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:40:54  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4454 ms",
+  "04:41:49  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:50:57  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4815 ms",
+  "04:51:51  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:00:59  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4734 ms",
+  "05:01:53  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:11:01  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4766 ms",
+  "05:11:55  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:21:03  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4884 ms",
+  "05:21:04  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 808 ms",
+  "05:21:57  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:31:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4834 ms",
+  "05:31:59  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:41:07  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4469 ms",
+  "05:42:01  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "05:51:10  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5019 ms",
+  "05:52:04  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "06:01:12  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4738 ms",
+  "06:02:06  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "06:11:14  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4841 ms",
+  "06:12:08  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "06:21:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4615 ms",
+  "06:21:16  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 604 ms",
+  "06:22:10  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "06:31:18  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4705 ms",
+  "06:32:12  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "06:41:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4905 ms",
+  "06:42:15  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "06:51:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4888 ms",
+  "06:51:59  Base\/Supabase world-sync: Nuvem atualizada: clubes 1 • jogadores 0 • API-Football 0 nomes",
+  "06:52:01  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 1802 ms",
+  "06:52:01  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 469 ms",
+  "06:52:02  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 623 ms",
+  "06:52:03  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 463 ms",
+  "06:52:03  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 434 ms",
+  "06:52:04  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 523 ms",
+  "06:52:04  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 478 ms",
+  "06:52:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 455 ms",
+  "06:52:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 483 ms",
+  "06:52:06  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 691 ms",
+  "06:52:06  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 493 ms",
+  "06:52:07  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 487 ms",
+  "06:52:07  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 477 ms",
+  "06:52:08  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 454 ms",
+  "06:52:08  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 484 ms",
+  "06:52:09  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 797 ms",
+  "06:52:10  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 479 ms",
+  "06:52:10  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 452 ms",
+  "06:52:11  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 494 ms",
+  "06:52:11  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 420 ms",
+  "06:52:12  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 458 ms",
+  "06:52:12  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 421 ms",
+  "06:52:13  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 398 ms",
+  "06:52:13  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 483 ms",
+  "06:52:14  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 472 ms",
+  "06:52:14  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 484 ms",
+  "06:52:15  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 465 ms",
+  "06:52:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 435 ms",
+  "06:52:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 464 ms",
+  "06:52:17  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "06:52:17  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 483 ms",
+  "06:52:17  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 502 ms",
+  "06:52:18  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 561 ms",
+  "06:52:19  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 657 ms",
+  "06:52:19  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 404 ms",
+  "06:52:20  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 493 ms",
+  "06:52:20  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 282 ms",
+  "06:52:20  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 341 ms",
+  "06:52:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 357 ms",
+  "06:52:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 299 ms",
+  "06:52:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 294 ms",
+  "06:52:22  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 288 ms",
+  "06:52:22  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 401 ms",
+  "06:52:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 392 ms",
+  "06:52:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 244 ms",
+  "06:52:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 207 ms",
+  "06:52:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 267 ms",
+  "06:52:24  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 245 ms",
+  "06:52:24  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 390 ms",
+  "06:52:25  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 396 ms",
+  "06:52:25  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 357 ms",
+  "06:52:25  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 394 ms",
+  "06:52:26  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 222 ms",
+  "06:52:26  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 285 ms",
+  "06:52:26  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 389 ms",
+  "06:52:27  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 394 ms",
+  "06:52:27  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 229 ms",
+  "06:52:27  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 293 ms",
+  "06:52:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 375 ms",
+  "06:52:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 267 ms",
+  "06:52:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 318 ms",
+  "06:52:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 301 ms",
+  "06:52:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 290 ms",
+  "06:52:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 291 ms",
+  "06:52:30  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 332 ms",
+  "06:52:30  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 270 ms",
+  "06:52:31  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 497 ms",
+  "06:52:31  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 295 ms",
+  "06:52:31  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 391 ms",
+  "06:52:32  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 318 ms",
+  "06:52:32  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 393 ms",
+  "06:52:33  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 300 ms",
+  "06:52:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 810 ms",
+  "06:52:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 371 ms",
+  "06:52:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 402 ms",
+  "06:52:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 267 ms",
+  "06:52:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 320 ms",
+  "06:52:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 567 ms",
+  "06:52:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 382 ms",
+  "06:52:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 229 ms",
+  "06:52:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 245 ms",
+  "06:52:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 254 ms",
+  "06:52:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 223 ms",
+  "06:52:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 262 ms",
+  "06:52:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 297 ms",
+  "06:52:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 299 ms",
+  "06:52:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 304 ms",
+  "06:52:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 221 ms",
+  "06:52:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 403 ms",
+  "06:52:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 381 ms",
+  "06:52:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 345 ms",
+  "06:52:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 406 ms",
+  "06:52:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 303 ms",
+  "06:52:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 285 ms",
+  "06:52:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 284 ms",
+  "06:52:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 285 ms",
+  "06:53:17  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "07:01:25  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4868 ms",
+  "07:02:19  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "07:03:45  Base da web: base da web atualizada: 106 de 106 páginas lidas, 39 situações, 24 faixas, 55 página(s) mudaram",
+  "07:04:19  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "07:11:27  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4890 ms",
+  "07:12:21  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": [
-  "15\/12 09:15:20  Mercado → S4 (+6 campos) [7 jogadores à venda]",
-  "15\/12 09:15:21  Mercado → S4 (+7 campos) [7 jogadores à venda]",
-  "15\/12 09:15:23  Mercado → S4 (+8 campos) [8 jogadores à venda]",
-  "15\/12 09:15:24  Mercado → S4 (+7 campos) [7 jogadores à venda]",
-  "15\/12 09:15:28  Mercado → S4 (+2 campos) [7 jogadores à venda]",
-  "15\/12 09:15:29  Mercado → S4 (+6 campos) [6 jogadores à venda]",
-  "15\/12 09:15:32  Linha IDADE vista (0.20;0.31) 'IDADE: 25'; linhas acima: Guerra@0.03|1 ANATOLII TRUBIN@0.20|60@0.85|19M@0.94 — sem jogador casado",
-  "15\/12 09:15:32  Descartada: sem barra do OSM",
-  "15\/12 09:15:34  Descartada: transição\/tela vazia",
-  "15\/12 09:15:37  Etapas (60 s): capturou 22 quadro(s) • leu por OCR 29 • extraiu 22 • sem slot 0",
-  "15\/12 09:15:37  Descartada: sem barra do OSM",
-  "15\/12 09:15:40  Mercado → S4 (+3 campos) [7 jogadores à venda]",
-  "15\/12 09:15:40  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:15:42  Mercado → S4 (+5 campos) [7 jogadores à venda]",
-  "15\/12 09:15:44  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 4329 ms",
-  "15\/12 09:15:45  Base\/Supabase GET \/rest\/v1\/wf_competitions → HTTP 200 em 611 ms",
-  "15\/12 09:15:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 677 ms",
-  "15\/12 09:15:46  Mercado → S4 (+8 campos) [8 jogadores à venda]",
-  "15\/12 09:15:46  Base\/Supabase GET \/rest\/v1\/wf_competitions → HTTP 200 em 224 ms",
-  "15\/12 09:15:47  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 864 ms",
-  "15\/12 09:15:48  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 460 ms",
-  "15\/12 09:15:48  Mercado → S4 (+6 campos) [7 jogadores à venda]",
-  "15\/12 09:15:49  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 507 ms",
-  "15\/12 09:15:49  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 781 ms",
-  "15\/12 09:15:51  Mercado → S4 (+4 campos) [6 jogadores à venda]",
-  "15\/12 09:15:52  Mercado → S4 (+5 campos) [7 jogadores à venda]",
-  "15\/12 09:15:53  Mercado → S4 (+4 campos) [6 jogadores à venda]",
-  "15\/12 09:15:55  Descartada: sem barra do OSM",
-  "15\/12 09:15:56  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 3334 ms",
-  "15\/12 09:15:57  Bolhas do Plantel relidas por recorte: mid=72",
-  "15\/12 09:15:58  Plantel: à venda neste quadro = [nenhum] (1 linha(s) cortada(s) sem leitura de venda)",
-  "15\/12 09:15:59  Elenco → S4 (+3 campos) [4 jogadores]",
-  "15\/12 09:16:00  Força relida por recorte: 1 jogador(es)",
-  "15\/12 09:16:00  Plantel: à venda neste quadro = [Sanuç, U, Erdem]",
-  "15\/12 09:16:02  Elenco → S4 (+4 campos) [8 jogadores]",
-  "15\/12 09:16:03  Outra tela do OSM → S4 [Trubin | ldade: 25 | Atribuir número]",
-  "15\/12 09:16:06  Força relida por recorte: 1 jogador(es)",
-  "15\/12 09:16:08  Elenco → S4 [8 jogadores]",
-  "15\/12 09:16:12  JOGOS de Trubin: 0 (recorte ampliado: '0', quadro: 0)",
-  "15\/12 09:16:12  Cartão grande de Trubin: o OSM mostra SILHUETA (sem foto)",
-  "15\/12 09:16:12  Descartada: sem barra do OSM",
-  "15\/12 09:16:16  Força relida por recorte: 1 jogador(es)",
-  "15\/12 09:16:17  Elenco → S4 [8 jogadores]",
-  "15\/12 09:16:19  S4: contagem do Pré-jogo diferente das outras leituras; mantenho o horário mais votado",
-  "15\/12 09:16:19  Tática automática S4: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:16:19  Pré-jogo → S4 (+1 campos)",
-  "15\/12 09:16:21  Teste de acessibilidade: o OSM expõe texto: 48 de 80 nós têm texto",
-  "15\/12 09:16:22  Resumo da tela → ⚠ S4: Plantel: li 12 jogadores. Leitura INCOMPLETA: role até o fim para concluir (ou toque na bolha → ✅ Terminei).",
-  "15\/12 09:16:22  BOLHA S4: ⚠ S4: Plantel: li 12 jogadores. Leitura INCOMPLETA: role até o fim para concluir (ou toque na bolha → ✅ Terminei).",
-  "15\/12 09:16:23  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:16:23  S4: contagem do Pré-jogo diferente das outras leituras; mantenho o horário mais votado",
-  "15\/12 09:16:23  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:16:23  Tática automática S4: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:16:23  Pré-jogo → S4 (+1 campos)",
-  "15\/12 09:16:27  Elenco S1: Saint-Maximin (ATA 78) saiu na conferência: não apareceu em passadas completas seguidas",
-  "15\/12 09:17:23  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:17:25  Foto de Trubin ← A. Trubin (Ukraine, 25)",
-  "15\/12 09:18:31  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:26:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 2362 ms",
-  "15\/12 09:26:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 3415 ms",
-  "15\/12 09:27:32  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:37:08  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5237 ms",
-  "15\/12 09:38:26  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:47:48  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5010 ms",
-  "15\/12 09:47:49  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 896 ms",
-  "15\/12 09:48:45  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:49:41  Eventos do OSM (calendário): nenhum hoje",
-  "15\/12 09:49:45  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:53:23  Descartada: sem barra do OSM",
-  "15\/12 09:53:26  Descartada: não é tela do OSM (anúncio ou outro app)",
-  "15\/12 09:53:31  Central dos slots → central (+1 campos)",
-  "15\/12 09:53:33  Outra tela do OSM → sem slot [INSS: confira seu... A folha de dezembro começa no dia.]",
-  "15\/12 09:53:37  Tática automática S1: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:53:37  Pré-jogo → S1 (+1 campos)",
-  "15\/12 09:53:39  Tática automática S1: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:53:39  BOLHA S1: S1: Análise do rival, tela 1 lida (formação 4-4-2 A). Falta a 2ª tela (estilo e marcação). A tática só é gerada nas 8 h antes do jogo (faltam 12 h).",
-  "15\/12 09:53:39  Relatório → S1 (+4 campos) [5 campos do relatório] [SG Sonnenhof Großaspach | Pelo que pude ver, SG Sonnenhof Großaspach d]",
-  "15\/12 09:53:40  PARA FAZER: S1: tática=faltam leituras leituras[pre=0h,ana=0h,rival=-] | S2: tática=faltam leituras leituras[pre=0h,ana=-,rival=-] | S3: tática=faltam leituras leituras[pre=0h,ana=-,rival=-] | S4: tática=faltam leituras leituras[pre=0h,ana=-,rival=-]",
-  "15\/12 09:53:41  Tática automática S1: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:53:41  Relatório → S1 [5 campos do relatório] [SG Sonnenhof Großaspach | Pelo que pude ver, SG Sonnenhof Großaspach d]",
-  "15\/12 09:53:43  Tática automática S1: tática do rival lida (4-4-2 A • Remate à vista). Passe de novo perto do jogo para ver se ele muda.",
-  "15\/12 09:53:43  Tática automática S1: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:53:43  BOLHA S1: 👀 S1: tática do rival lida (4-4-2 A • Remate à vista). Passe de novo perto do jogo para ver se ele muda. A tática só é gerada nas 8 h antes do jogo (faltam 12 h).",
-  "15\/12 09:53:43  Relatório → S1 (+3 campos) [8 campos do relatório] [SG Sonnenhof Großaspach | Pelo que pude ver, SG Sonnenhof Großaspach d]",
-  "15\/12 09:53:44  Tática automática S1: tática do rival lida (4-4-2 A • Remate à vista). Passe de novo perto do jogo para ver se ele muda.",
-  "15\/12 09:53:44  Tática automática S1: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:53:44  Relatório → S1 [8 campos do relatório] [SG Sonnenhof Großaspach | Pelo que pude ver, SG Sonnenhof Großaspach d]",
-  "15\/12 09:53:45  Outra tela do OSM → S1 [FREE | Relatório do Analista de Dados | SG Sonnenhof Großaspach]",
-  "15\/12 09:53:47  Descartada: transição\/tela vazia",
-  "15\/12 09:53:49  Tática automática S1: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:53:49  Pré-jogo → S1 (+2 campos)",
-  "15\/12 09:53:53  Tática automática S1: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:53:53  Pré-jogo → S1",
-  "15\/12 09:53:55  S1 bolinhas: meu 'VDEVE' rival 'DVEDE' • guardado: meu 'VDEVE' rival 'DVEDE' • rodada 18, rival 'SG Sonnenhof Großaspach'",
-  "15\/12 09:53:55  Tática automática S1: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:53:55  Pré-jogo → S1",
-  "15\/12 09:53:58  Plantel: à venda neste quadro = [nenhum] (1 linha(s) cortada(s) sem leitura de venda)",
-  "15\/12 09:54:00  Elenco → S1 (+6 campos) [4 jogadores]",
-  "15\/12 09:54:00  PARA FAZER: S1: tática=sem tática leituras[pre=0h,ana=0h,rival=0h] | S2: tática=faltam leituras leituras[pre=0h,ana=-,rival=-] | S3: tática=faltam leituras leituras[pre=0h,ana=-,rival=-] | S4: tática=faltam leituras leituras[pre=0h,ana=-,rival=-]",
-  "15\/12 09:54:05  Descartada: transição\/tela vazia",
-  "15\/12 09:54:07  S1 bolinhas: meu 'E' rival 'não lido' • guardado: meu 'VDEVE' rival 'DVEDE' • rodada 18, rival 'SG Sonnenhof Großaspach'",
-  "15\/12 09:54:07  Pré-jogo → S1",
-  "15\/12 09:54:10  Descartada: sem barra do OSM",
-  "15\/12 09:54:11  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15\/12 09:54:11  Teste de acessibilidade: o OSM expõe texto: 52 de 84 nós têm texto",
-  "15\/12 09:54:12  S1 bolinhas: meu 'VDEVE' rival 'DVEDE' • guardado: meu 'VDEVE' rival 'DVEDE' • rodada 18, rival 'SG Sonnenhof Großaspach'",
-  "15\/12 09:54:12  Pré-jogo → S1",
-  "15\/12 09:54:13  Teste de acessibilidade: o OSM expõe texto: 52 de 84 nós têm texto",
-  "15\/12 09:54:15  Central dos slots → central (+2 campos)",
-  "15\/12 09:54:16  Descartada: transição\/tela vazia",
-  "15\/12 09:54:19  S2: contagem do Pré-jogo diferente das outras leituras; mantenho o horário mais votado",
-  "15\/12 09:54:19  S2 bolinhas: meu 'E' rival 'não lido' • guardado: meu 'VVEVV' rival 'DDVDV' • rodada 9, rival 'College 1975'",
-  "15\/12 09:54:19  Tática automática S2: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:54:19  BOLHA S2: S2: Pré-jogo lido. Falta ler: Plantel do rival (setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco). Veja o caminho em Hoje → Para fazer.",
-  "15\/12 09:54:19  Pré-jogo → S2",
-  "15\/12 09:54:20  Outra tela do OSM → S2 [Ver anúncio | A analisar: | College 1975]",
-  "15\/12 09:54:22  Etapas (60 s): capturou 17 quadro(s) • leu por OCR 22 • extraiu 17 • sem slot 1",
-  "15\/12 09:54:23  Descartada: transição\/tela vazia",
-  "15\/12 09:54:25  S2: contagem do Pré-jogo diferente das outras leituras; mantenho o horário mais votado",
-  "15\/12 09:54:25  Tática automática S2: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:54:25  Pré-jogo → S2",
-  "15\/12 09:54:25  Teste de acessibilidade: o OSM expõe texto: 53 de 86 nós têm texto",
-  "15\/12 09:54:28  S2: contagem do Pré-jogo diferente das outras leituras; mantenho o horário mais votado",
-  "15\/12 09:54:28  Tática automática S2: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:54:28  Pré-jogo → S2",
-  "15\/12 09:54:31  S2 bolinhas: meu 'VVEVV' rival 'DDVDV' • guardado: meu 'VVEVV' rival 'DDVDV' • rodada 9, rival 'College 1975'",
-  "15\/12 09:54:31  Tática automática S2: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:54:31  Pré-jogo → S2",
-  "15\/12 09:54:31  Teste de acessibilidade: o OSM expõe texto: 53 de 86 nós têm texto",
-  "15\/12 09:54:33  Descartada: sem barra do OSM",
-  "15\/12 09:54:36  Estádio → S2 [FREE | Renova o teu Estádio para melhorares a tua equipa e aumentares ]",
-  "15\/12 09:54:37  Estádio → S2 (+1 campos) [Capacidade | Acapacidade do-teu estádio-está n0- | máximo!]",
-  "15\/12 09:54:44  S2 bolinhas: meu 'E' rival 'não lido' • guardado: meu 'VVEVV' rival 'DDVDV' • rodada 9, rival 'College 1975'",
-  "15\/12 09:54:44  Tática automática S2: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:54:44  Pré-jogo → S2",
-  "15\/12 09:54:46  Central dos slots → central (+2 campos)",
-  "15\/12 09:54:49  Tática automática S3: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:54:49  Pré-jogo → S3",
-  "15\/12 09:54:52  Outra tela do OSM → S3 [Não autorizado | A analisar: | Flamengo]",
-  "15\/12 09:54:54  Tática automática S3: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
-  "15\/12 09:54:54  Pré-jogo → S3",
-  "15\/12 09:54:58  S3 Pré-jogo: bolinhas NÃO lidas nesta passada (nem as minhas nem as do rival)",
-  "15\/12 09:54:58  Tática automática S3: faltam leituras: Plantel do rival (setores e valor): falta setor GOL, setor DEF, setor MEI, setor ATA, valor do elenco",
   "15\/12 09:54:58  Pré-jogo → S3",
   "15\/12 09:54:59  Central dos slots → central (+1 campos)",
   "15\/12 09:55:01  Descartada: transição\/tela vazia",
@@ -161877,6 +161874,149 @@
   "16\/12 04:00:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4788 ms",
   "16\/12 04:01:40  Dicas semanais: Ainda não é hora (próxima janela estimada).",
   "16\/12 04:10:48  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4876 ms",
-  "16\/12 04:11:42  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "16\/12 04:11:42  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 04:20:04  Diagnóstico no GitHub: Enviado 16\/12 04:20: diagnostico.json, diagnostico.zip",
+  "16\/12 04:20:44  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 04:20:51  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5114 ms",
+  "16\/12 04:20:52  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 1015 ms",
+  "16\/12 04:21:44  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 04:30:53  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4875 ms",
+  "16\/12 04:31:47  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 04:40:54  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4454 ms",
+  "16\/12 04:41:49  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 04:50:57  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4815 ms",
+  "16\/12 04:51:51  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 05:00:59  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4734 ms",
+  "16\/12 05:01:53  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 05:11:01  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4766 ms",
+  "16\/12 05:11:55  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 05:21:03  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4884 ms",
+  "16\/12 05:21:04  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 808 ms",
+  "16\/12 05:21:57  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 05:31:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4834 ms",
+  "16\/12 05:31:59  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 05:41:07  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4469 ms",
+  "16\/12 05:42:01  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 05:51:10  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5019 ms",
+  "16\/12 05:52:04  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 05:56:09  PARA FAZER: S1: tática=sem tática montada leituras[pre=4h,ana=5h,rival=5h] | S2: tática=sem tática leituras[pre=4h,ana=13h,rival=12h] | S3: tática=sem tática montada leituras[pre=5h,ana=5h,rival=5h] | S4: tática=sem tática montada leituras[pre=5h,ana=5h,rival=5h] | S1 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S2 Estádio(u2): a obra terminou: conclua e comece a próxima | S3 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Estádio(u2): a obra terminou: conclua e comece a próxim",
+  "16\/12 06:01:12  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4738 ms",
+  "16\/12 06:02:06  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 06:11:14  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4841 ms",
+  "16\/12 06:12:08  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 06:21:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4615 ms",
+  "16\/12 06:21:16  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 604 ms",
+  "16\/12 06:22:10  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 06:31:18  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4705 ms",
+  "16\/12 06:32:12  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 06:41:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4905 ms",
+  "16\/12 06:42:15  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 06:44:19  PARA FAZER: S1: tática=sem tática montada leituras[pre=5h,ana=5h,rival=5h] | S2: tática=sem tática leituras[pre=5h,ana=13h,rival=13h] | S3: tática=sem tática montada leituras[pre=5h,ana=5h,rival=5h] | S4: tática=sem tática montada leituras[pre=5h,ana=5h,rival=5h] | S1 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S2 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Preparação para o jogo(u1): preparação do jogo está RAZOÁVEL: abra a lista de afazeres e conclua o que falta (cada item sobe o bônu",
+  "16\/12 06:51:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4888 ms",
+  "16\/12 06:51:59  Base\/Supabase world-sync: Nuvem atualizada: clubes 1 • jogadores 0 • API-Football 0 nomes",
+  "16\/12 06:52:01  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 1802 ms",
+  "16\/12 06:52:01  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 469 ms",
+  "16\/12 06:52:02  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 623 ms",
+  "16\/12 06:52:03  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 463 ms",
+  "16\/12 06:52:03  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 434 ms",
+  "16\/12 06:52:04  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 523 ms",
+  "16\/12 06:52:04  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 478 ms",
+  "16\/12 06:52:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 455 ms",
+  "16\/12 06:52:05  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 483 ms",
+  "16\/12 06:52:06  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 691 ms",
+  "16\/12 06:52:06  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 493 ms",
+  "16\/12 06:52:07  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 487 ms",
+  "16\/12 06:52:07  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 477 ms",
+  "16\/12 06:52:08  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 454 ms",
+  "16\/12 06:52:08  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 484 ms",
+  "16\/12 06:52:09  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 797 ms",
+  "16\/12 06:52:10  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 479 ms",
+  "16\/12 06:52:10  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 452 ms",
+  "16\/12 06:52:11  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 494 ms",
+  "16\/12 06:52:11  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 420 ms",
+  "16\/12 06:52:12  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 458 ms",
+  "16\/12 06:52:12  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 421 ms",
+  "16\/12 06:52:13  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 398 ms",
+  "16\/12 06:52:13  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 483 ms",
+  "16\/12 06:52:14  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 472 ms",
+  "16\/12 06:52:14  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 484 ms",
+  "16\/12 06:52:15  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 465 ms",
+  "16\/12 06:52:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 435 ms",
+  "16\/12 06:52:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 464 ms",
+  "16\/12 06:52:17  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 06:52:17  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 483 ms",
+  "16\/12 06:52:17  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 502 ms",
+  "16\/12 06:52:18  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_clubs → HTTP 200 em 561 ms",
+  "16\/12 06:52:19  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 657 ms",
+  "16\/12 06:52:19  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 404 ms",
+  "16\/12 06:52:20  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 493 ms",
+  "16\/12 06:52:20  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 282 ms",
+  "16\/12 06:52:20  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 341 ms",
+  "16\/12 06:52:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 357 ms",
+  "16\/12 06:52:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 299 ms",
+  "16\/12 06:52:21  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 294 ms",
+  "16\/12 06:52:22  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 288 ms",
+  "16\/12 06:52:22  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 401 ms",
+  "16\/12 06:52:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 392 ms",
+  "16\/12 06:52:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 244 ms",
+  "16\/12 06:52:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 207 ms",
+  "16\/12 06:52:23  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 267 ms",
+  "16\/12 06:52:24  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 245 ms",
+  "16\/12 06:52:24  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 390 ms",
+  "16\/12 06:52:25  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 396 ms",
+  "16\/12 06:52:25  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 357 ms",
+  "16\/12 06:52:25  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 394 ms",
+  "16\/12 06:52:26  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 222 ms",
+  "16\/12 06:52:26  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 285 ms",
+  "16\/12 06:52:26  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 389 ms",
+  "16\/12 06:52:27  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 394 ms",
+  "16\/12 06:52:27  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 229 ms",
+  "16\/12 06:52:27  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 293 ms",
+  "16\/12 06:52:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 375 ms",
+  "16\/12 06:52:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 267 ms",
+  "16\/12 06:52:28  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 318 ms",
+  "16\/12 06:52:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 301 ms",
+  "16\/12 06:52:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 290 ms",
+  "16\/12 06:52:29  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 291 ms",
+  "16\/12 06:52:30  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 332 ms",
+  "16\/12 06:52:30  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 270 ms",
+  "16\/12 06:52:31  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 497 ms",
+  "16\/12 06:52:31  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 295 ms",
+  "16\/12 06:52:31  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 391 ms",
+  "16\/12 06:52:32  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 318 ms",
+  "16\/12 06:52:32  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 393 ms",
+  "16\/12 06:52:33  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 300 ms",
+  "16\/12 06:52:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 810 ms",
+  "16\/12 06:52:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 371 ms",
+  "16\/12 06:52:34  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 402 ms",
+  "16\/12 06:52:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 267 ms",
+  "16\/12 06:52:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 320 ms",
+  "16\/12 06:52:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 567 ms",
+  "16\/12 06:52:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 382 ms",
+  "16\/12 06:52:36  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 229 ms",
+  "16\/12 06:52:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 245 ms",
+  "16\/12 06:52:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 254 ms",
+  "16\/12 06:52:37  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 223 ms",
+  "16\/12 06:52:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 262 ms",
+  "16\/12 06:52:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 297 ms",
+  "16\/12 06:52:38  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 299 ms",
+  "16\/12 06:52:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 304 ms",
+  "16\/12 06:52:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 221 ms",
+  "16\/12 06:52:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 403 ms",
+  "16\/12 06:52:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 381 ms",
+  "16\/12 06:52:40  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 345 ms",
+  "16\/12 06:52:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 406 ms",
+  "16\/12 06:52:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 303 ms",
+  "16\/12 06:52:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 285 ms",
+  "16\/12 06:52:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 284 ms",
+  "16\/12 06:52:42  Base\/Supabase GET \/rest\/v1\/rpc\/wf_match_players → HTTP 200 em 285 ms",
+  "16\/12 06:53:17  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 07:01:25  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4868 ms",
+  "16\/12 07:02:19  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 07:03:45  Base da web: base da web atualizada: 106 de 106 páginas lidas, 39 situações, 24 faixas, 55 página(s) mudaram",
+  "16\/12 07:04:19  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 07:05:24  PARA FAZER: S1: tática=sem tática montada leituras[pre=6h,ana=6h,rival=6h] | S2: tática=sem tática leituras[pre=6h,ana=14h,rival=14h] | S3: tática=sem tática montada leituras[pre=6h,ana=6h,rival=6h] | S4: tática=sem tática montada leituras[pre=6h,ana=6h,rival=6h] | S1 Estádio(u2): a obra terminou: conclua e comece a próxima | S2 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S2 Estádio(u2): a obra terminou: conclua e comece a próxima | S3 Treinamento(u2): 4 treino(s) terminou: reclame e coloque outro jogador | S3 Estádio(u2): a obra terminou: conclua e comece a próxim",
+  "16\/12 07:11:27  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4890 ms",
+  "16\/12 07:12:21  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ]
 }
