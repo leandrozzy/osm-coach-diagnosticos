@@ -200,7 +200,7 @@ JOGO DECISIVO (pedidos à IA; só registro, NÃO pesa na tática até haver resu
 • S4 15/12 13:34 vs Gençlerbirligi [AJUSTE] Estilo de jogo Jogo de passe→Contra-ataque; Estilo 62→42
 
 O QUE A IA APRENDEU (lições dos últimos jogos)
-• S1: Mantenha a formação 4-3-3 com o estilo Jogo de passe, que apresenta melhor aproveitamento histórico. Evite o estilo Contra-ataque, pois acumula menor pontuação por jogo. — evitar: {"formation":"","style":"Contra-ataque"} — preferir: {"formation":"4-3-3","style":"Jogo de passe"}
+• S1: Mantenha o Jogo de passe que apresentou bom aproveitamento e evite formações e estilos com desempenho abaixo do esperado contra humanos. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"} — preferir: {"formation":"","style":"Jogo de passe"}, {"formation":"5-3-2","style":""}
 • S2: Evite a formação 5-2-3 com contra-ataque após a última derrota. Prefira manter o 4-3-3 com Jogar pelas alas, tática que garantiu uma goleada recente contra rivais mais fracos. — evitar: {"formation":"5-2-3","style":"Contra-ataque"} — preferir: {"formation":"4-3-3","style":"Jogar pelas alas"}
 • S3: Evite repetir formações e estilos que perderam recentemente e prefira o Jogo de passe, que apresenta melhor média de pontos. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"}, {"formation":"4-4-2","style":"Contra-ataque"} — preferir: {"formation":"","style":"Jogo de passe"}, {"formation":"3-4-3","style":""}
 • S4: Evite o estilo Jogar pelas alas devido ao baixo retorno histórico. Prefira manter o Jogo de passe para aproveitar melhor a posse. — evitar: {"formation":"","style":"Jogar pelas alas"} — preferir: {"formation":"","style":"Jogo de passe"}
