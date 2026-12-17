@@ -1,5 +1,5 @@
 {
- "at": 1797517024665,
+ "at": 1797521376993,
  "lastError": null,
  "app": {
   "version": "5.0.574",
@@ -1391,7 +1391,7 @@
    "tick_armed": "true",
    "timer_3_train_ATA": "1797531932012",
    "timer_3_train_MEI": "1797531934012",
-   "fire_log": "17\/12 08:46:21 monitor ativo iniciado\n17\/12 08:38:50 monitor ativo iniciado\n17\/12 08:38:42 monitor ativo iniciado\n17\/12 08:02:27 monitor ativo iniciado\n17\/12 07:20:51 monitor ativo iniciado\n17\/12 07:20:44 notificação enviada: 🏋 S4 • Treino terminou: Anatolii Trubin",
+   "fire_log": "17\/12 11:40:13 notificação enviada: 🏋 S1 • Treino terminou: Luis Suárez (un\n17\/12 11:40:13 calendário avisou: 🏋 S1 • Treino terminou: Luis Suárez (un\n17\/12 08:46:21 monitor ativo iniciado\n17\/12 08:38:50 monitor ativo iniciado\n17\/12 08:38:42 monitor ativo iniciado\n17\/12 08:02:27 monitor ativo iniciado",
    "timer_3_train_DEF": "1797531936012",
    "timer_1_train_GOL": "1797525489988",
    "alarm_2_tactic": "1797518700000",
