@@ -1,9 +1,9 @@
 {
- "at": 1797482291561,
+ "at": 1797493157304,
  "lastError": null,
  "app": {
-  "version": "5.0.572",
-  "build": 29956600,
+  "version": "5.0.574",
+  "build": 29957846,
   "device": "asus ASUS_I005DA",
   "android": 33
  },
@@ -96,8 +96,8 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1797415399706",
-  "diaggit_status": "Enviado 16\/12 22:38: diagnostico.json, diagnostico.zip",
-  "world_last_tick": "1797468730853",
+  "diaggit_status": "Enviado 17\/12 01:38: diagnostico.json, diagnostico.zip",
+  "world_last_tick": "1797492571810",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"1836e62a791c40328f4d0bb8db5482dc394ffe22\",\"diagnostico-motor.txt\":\"e51097fae9800037091434ed4fe804300f6791b7\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"af6e37b4779f266d02574575b1332b92cd4bc64f\",\"diagnostico-motor.txt\":\"e51097fae9800037091434ed4fe804300f6791b7\"}",
   "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1386,14 +1386,14 @@
    "director_hash": "269864694",
    "timer_0_mission_week": "1797768156663",
    "timer_1_train_MEI": "1797496548560",
-   "timer_2_train_UNI": "1797489438572",
-   "timer_0_mission_new": "1797476560524",
+   "timer_2_train_UNI": "-2",
+   "timer_0_mission_new": "-2",
    "tick_armed": "true",
    "timer_3_train_ATA": "1797496855621",
    "timer_3_train_MEI": "1797496858621",
-   "fire_log": "17\/12 00:04:40 notificação enviada: 🎯 Novas missões disponíveis\n17\/12 00:04:40 calendário avisou: 🎯 Novas missões disponíveis\n16\/12 22:00:37 monitor ativo iniciado\n16\/12 21:52:00 notificação enviada: ⚽ Faltam 19 min: S1 • Fortuna Düsseldorf\n16\/12 21:52:00 alarme recebido: pre S1\n16\/12 21:46:09 monitor ativo iniciado",
+   "fire_log": "17\/12 03:37:18 notificação enviada: 🏋 S2 • Treino terminou: Pablo Felipe Pe\n17\/12 03:37:18 alarme recebido: timer S2\n17\/12 03:36:02 notificação enviada: 🏋 S1 • Treino terminou: Angelo Stiller \n17\/12 03:36:02 alarme recebido: timer S1\n17\/12 03:05:17 notificação enviada: 🏟 S4 • Obra do estádio terminou: Relvad\n17\/12 03:05:17 alarme recebido: timer S4",
    "timer_3_train_DEF": "1797496864477",
-   "timer_1_train_GOL": "1797496555137",
+   "timer_1_train_GOL": "1797496556149",
    "alarm_2_tactic": "1797518700000",
    "timer_1_train_DEF": "1797496552185",
    "alarm_3_tactic": "1797547200000",
@@ -1401,22 +1401,21 @@
    "timer_3_train_GOL": "1797496867083",
    "timer_1_train_ATA": "1797496545726",
    "alarm_3_pre": "1797550080000",
-   "alarm_1_result": "1797471720000",
-   "timer_1_train_UNI": "1797489362141",
-   "timer_2_stad_Relvado": "1797486925327",
+   "timer_1_train_UNI": "-2",
+   "timer_2_stad_Relvado": "-2",
    "alarm_2_result": "1797524100000",
-   "timer_3_stad_Capacidade": "1797487381718",
+   "timer_3_stad_Capacidade": "-2",
    "timer_2_train_MEI": "1797496626607",
    "timer_2_train_ATA": "1797496624175",
-   "timer_1_stad_Relvado": "1797486697871",
+   "timer_1_stad_Relvado": "-2",
    "alarm_4_result": "1797551160000",
    "timer_4_train_MEI": "1797497033058",
    "alarm_3_result": "1797552600000",
-   "timer_4_stad_Relvado": "1797487517861",
+   "timer_4_stad_Relvado": "-2",
    "timer_4_train_ATA": "1797496967362",
    "alarm_4_pre": "1797548640000",
    "timer_2_train_GOL": "1797496636352",
-   "timer_2_train_DEF": "1797496632352",
+   "timer_2_train_DEF": "1797496631572",
    "timer_4_train_DEF": "1797497045919",
    "timer_4_train_GOL": "1797497049948",
    "fired_pre_2": "29954385",
@@ -1908,7 +1907,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797481129650
+     "at": 1797493142195
     },
     {
      "key": "L15",
@@ -25711,7 +25710,8 @@
     "timers": {
      "stad_Relvado": {
       "at": 1797486697871,
-      "label": "obra: Relvado"
+      "label": "obra: Relvado",
+      "fired": true
      },
      "train_ATA": {
       "at": 1797496545726,
@@ -25731,7 +25731,8 @@
      },
      "train_UNI": {
       "at": 1797489362141,
-      "label": "treino: Angelo Stiller (universal)"
+      "label": "treino: Angelo Stiller (universal)",
+      "fired": true
      }
     },
     "tlog_R15": {
@@ -50337,7 +50338,8 @@
     "timers": {
      "stad_Relvado": {
       "at": 1797486925327,
-      "label": "obra: Relvado"
+      "label": "obra: Relvado",
+      "fired": true
      },
      "train_ATA": {
       "at": 1797496624175,
@@ -50357,7 +50359,8 @@
      },
      "train_UNI": {
       "at": 1797489438572,
-      "label": "treino: Pablo Felipe Pereira De Jesus (universal)"
+      "label": "treino: Pablo Felipe Pereira De Jesus (universal)",
+      "fired": true
      }
     },
     "tlog_R10": {
@@ -74094,7 +74097,8 @@
     "timers": {
      "stad_Capacidade": {
       "at": 1797487381718,
-      "label": "obra: Capacidade"
+      "label": "obra: Capacidade",
+      "fired": true
      },
      "train_ATA": {
       "at": 1797496855621,
@@ -91432,7 +91436,8 @@
      },
      "stad_Relvado": {
       "at": 1797487517861,
-      "label": "obra: Relvado"
+      "label": "obra: Relvado",
+      "fired": true
      }
     },
     "tlog_R3": {
@@ -99985,7 +99990,8 @@
    },
    "mission_new": {
     "at": 1797476560524,
-    "label": "missões: novas"
+    "label": "missões: novas",
+    "fired": true
    }
   },
   "tips": {
@@ -159752,7 +159758,29 @@
   "1794070256989 S1 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado."
  ],
  "pipeline": [
-  "22:38:11  Diagnóstico no GitHub: Enviado 16\/12 22:38: diagnostico.json, diagnostico.zip"
+  "02:56:00  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "02:56:20  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5252 ms",
+  "02:56:21  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 904 ms",
+  "02:57:00  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:07:02  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5209 ms",
+  "03:08:13  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:18:07  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4755 ms",
+  "03:19:34  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:27:55  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 6075 ms",
+  "03:28:47  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:38:03  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4802 ms",
+  "03:38:56  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:48:41  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4885 ms",
+  "03:49:35  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "03:58:43  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5225 ms",
+  "03:58:44  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 961 ms",
+  "03:59:36  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:08:46  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 4675 ms",
+  "04:09:39  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:18:54  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 6125 ms",
+  "04:19:47  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "04:29:39  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 6052 ms",
+  "04:30:31  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": []
 }
