@@ -1,5 +1,5 @@
 {
- "at": 1797469191014,
+ "at": 1797469223949,
  "lastError": null,
  "app": {
   "version": "5.0.572",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1797415399706",
-  "diaggit_status": "Enviado 16\/12 19:37: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviado 16\/12 22:00: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
   "world_last_tick": "1797468730853",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"ea1bf795c31ba4c92921ce682aa82a89c9be052a\",\"diagnostico-motor.txt\":\"7118635c80c28fe331620dd9aae11cea78fa50d9\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"5f7ffaf98222a4590bdc65a9f9d58239be481614\",\"diagnostico-motor.txt\":\"e51097fae9800037091434ed4fe804300f6791b7\"}",
   "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1908,7 +1908,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797469136924
+     "at": 1797469215043
     },
     {
      "key": "L15",
@@ -159752,8 +159752,6 @@
   "1794070256989 S1 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado."
  ],
  "pipeline": [
-  "21:44:07  Linha IDADE vista (0.28;0.51) 'IDADE: 27'; linhas acima: 11 ANASTASIOS DOUVIKAS@0.28|5 HÁKON ARNAR HARALDSSON@0.47|21 SIAKA BAKAYOKO@0.66 — sem jogador casado",
-  "21:44:07  Cartões do campo S4: 3 lidos • 0 recortados agora • 0 já tinham recorte • 3 silhueta (sem foto no OSM) • 0 borrados • 0 sem jogador casado • 0 pequenos (2448×1080)",
   "21:44:07  OCR TRAINING S4: O 24h@0.04,0.36 | Treinador universal@0.09,0.29 | Treina os teus jogadores para melhorares o teu plantel!@0.17,0.17 | PROGRESSÃO ADICIDNALE@0.10,0.79 | TEMPORIZADOR MAIS CURTO!@0.10,0.83 | Desbloquear treinador@0.09,0.92 | 3M@0.18,0.04 | 25@0.11,0.95 | 122@0.27,0.04 | Treinador de avançados@0.28,0.29 | 11 ANASTASIOS DOUVIKAS@0.28,0.49 | IDADE: 27@0.28,0.51 | 63%@0.28,0.68 | FREE@0.33,0.05 | 7h 59m 39s@0.29,0.78 | Não autorizado@0.28,0.92 | 16@0.29,0.95 | PL@0.33,0.57 | 82@0.33,0.62 | Treinador de médios@0.47,0.29 | 5 HÁKON ARNAR HARALDSSON@0.47,0.49 | IDADE: 23@0.47,0.51 | 76%@0.47,0.68 | 7h 59m 46s@0.48,0.79 | Não autorizado@0.47,0.92 | O16@0.47,0.95 | MCO@0.52,0.57 | 79@0.52,0.62 | Treinador de defesas@0.66,0.29 | 21 SIAKA BAKAYOKO@0.66,0.48 | IDADE: 21@0.66,0.51 | 42%@0.66,0.68 | 7h 59m 59s@0.67,0.79 | Não autorizado@0.66,0.92 | O16@0.66,0.95 | DO@0.71,0.57 | 72@0.71,0.62 | Nível 1@0.85,0.22 | Treinador de guarda-redes@0.85,0.29 | Seleciona@0.85,0.92 | 8h@0.86,0.96 | Usar agora!@0.93,0.22",
   "21:44:07  Treinamento → S4 (+1 campos)",
   "21:44:08  Descartada: sem barra do OSM",
@@ -160151,11 +160149,11 @@
   "21:54:06  Bolha: ✓ Copa • Quartos de final completa (4 de 4 jogos)",
   "21:54:06  Outra tela do OSM → S2 [Casa | Europa Point | leandrozzy]",
   "21:54:08  Teste de acessibilidade: o OSM expõe texto: 36 de 66 nós têm texto",
-  "21:54:10  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "21:54:10  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "22:00:10  Diagnóstico no GitHub: Enviado 16\/12 22:00: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "22:00:11  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": [
-  "16\/12 10:50:03  Mercado → S1 (+1 campos) [7 jogadores à venda]",
-  "16\/12 10:50:07  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=10h,rival=10h] | S2: tática=pronta montada leituras[pre=1h,ana=1h,rival=1h] | S3: tática=sem tática montada leituras[pre=1h,ana=10h,rival=10h] | S4: tática=sem tática montada leituras[pre=1h,ana=10h,rival=10h]",
   "16\/12 10:50:08  PARA FAZER: S1: tática=sem tática montada leituras[pre=0h,ana=10h,rival=10h] | S2: tática=pronta montada leituras[pre=1h,ana=1h,rival=1h] | S3: tática=sem tática montada leituras[pre=1h,ana=10h,rival=10h] | S4: tática=sem tática montada leituras[pre=1h,ana=10h,rival=10h] | S2 Preparação para o jogo(u1): veja o que falta na preparação (menos de 3 h para o jogo): cada item feito sobe o bônus de preparação | S3 Plantel(u1): última leitura há 21 h: forma e cartões antes do jogo",
   "16\/12 10:50:09  Mercado → S1 (+2 campos) [7 jogadores à venda]",
   "16\/12 10:50:12  Mercado → S1 [7 jogadores à venda]",
@@ -163153,6 +163151,8 @@
   "16\/12 21:54:06  Bolha: ✓ Copa • Quartos de final completa (4 de 4 jogos)",
   "16\/12 21:54:06  Outra tela do OSM → S2 [Casa | Europa Point | leandrozzy]",
   "16\/12 21:54:08  Teste de acessibilidade: o OSM expõe texto: 36 de 66 nós têm texto",
-  "16\/12 21:54:10  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "16\/12 21:54:10  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16\/12 22:00:10  Diagnóstico no GitHub: Enviado 16\/12 22:00: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "16\/12 22:00:11  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ]
 }
