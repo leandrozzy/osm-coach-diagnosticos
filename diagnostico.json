@@ -1,5 +1,5 @@
 {
- "at": 1797471464260,
+ "at": 1797482291561,
  "lastError": null,
  "app": {
   "version": "5.0.572",
@@ -33,7 +33,7 @@
    "compat",
    "openrouter"
   ],
-  "usedToday": 21,
+  "usedToday": 0,
   "blocks": {
    "gemini-3.8-flash": "20261010",
    "gemini-3.7-flash": "20261014",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1797415399706",
-  "diaggit_status": "Enviado 16\/12 22:01: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviado 16\/12 22:38: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797468730853",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"3bf1a760322e5682d3a945b5ea58190764d52182\",\"diagnostico-motor.txt\":\"e51097fae9800037091434ed4fe804300f6791b7\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"1836e62a791c40328f4d0bb8db5482dc394ffe22\",\"diagnostico-motor.txt\":\"e51097fae9800037091434ed4fe804300f6791b7\"}",
   "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1391,7 +1391,7 @@
    "tick_armed": "true",
    "timer_3_train_ATA": "1797496855621",
    "timer_3_train_MEI": "1797496858621",
-   "fire_log": "16\/12 22:00:37 monitor ativo iniciado\n16\/12 21:52:00 notificação enviada: ⚽ Faltam 19 min: S1 • Fortuna Düsseldorf\n16\/12 21:52:00 alarme recebido: pre S1\n16\/12 21:46:09 monitor ativo iniciado\n16\/12 21:35:23 monitor ativo iniciado\n16\/12 21:30:34 monitor ativo iniciado",
+   "fire_log": "17\/12 00:04:40 notificação enviada: 🎯 Novas missões disponíveis\n17\/12 00:04:40 calendário avisou: 🎯 Novas missões disponíveis\n16\/12 22:00:37 monitor ativo iniciado\n16\/12 21:52:00 notificação enviada: ⚽ Faltam 19 min: S1 • Fortuna Düsseldorf\n16\/12 21:52:00 alarme recebido: pre S1\n16\/12 21:46:09 monitor ativo iniciado",
    "timer_3_train_DEF": "1797496864477",
    "timer_1_train_GOL": "1797496555137",
    "alarm_2_tactic": "1797518700000",
@@ -1908,7 +1908,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797470600689
+     "at": 1797481129650
     },
     {
      "key": "L15",
@@ -159751,6 +159751,8 @@
   "1794070286436 S1 rival: Rival mudou de TSG 1899 Hoffenheim I para 5G 1899 Hoffenheim ll: dados do rival anterior foram descartados.",
   "1794070256989 S1 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado."
  ],
- "pipeline": [],
+ "pipeline": [
+  "22:38:11  Diagnóstico no GitHub: Enviado 16\/12 22:38: diagnostico.json, diagnostico.zip"
+ ],
  "live": []
 }
