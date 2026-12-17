@@ -1,5 +1,5 @@
 {
- "at": 1797505347042,
+ "at": 1797517024665,
  "lastError": null,
  "app": {
   "version": "5.0.574",
@@ -96,8 +96,8 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1797415399706",
-  "diaggit_status": "Enviado 17\/12 04:40: diagnostico.json, diagnostico.zip",
-  "world_last_tick": "1797502844280",
+  "diaggit_status": "Enviado 17\/12 08:03: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
+  "world_last_tick": "1797507899284",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"a23aa7f6cfb846756a2e18b72e104b4a5325aea2\",\"diagnostico-motor.txt\":\"e51097fae9800037091434ed4fe804300f6791b7\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"767aeeff830597b47b8c1c4e068cd94e76374f28\",\"diagnostico-motor.txt\":\"97598c171f71c488df8a5c9a116d566b6556f983\"}",
   "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -132,7 +132,7 @@
   "settings_v3": "1",
   "form_reset_v2": "1",
   "settings_v2": "1",
-  "a11y_probe": "{\"at\":1797503187663,\"package\":\"com.gamebasics.osm\",\"nodes\":85,\"withText\":52,\"withViewId\":0,\"truncated\":false,\"verdict\":\"o OSM expõe texto: 52 de 85 nós têm texto\",\"sample\":[{\"t\":\"23,7M\",\"cls\":\"TextView\",\"id\":null,\"l\":248,\"t0\":19,\"r\":411,\"b\":61},{\"t\":\"125\",\"cls\":\"TextView\",\"id\":null,\"l\":508,\"t0\":20,\"r\":585,\"b\":62},{\"t\":\"+\",\"cls\":\"TextView\",\"id\":null,\"l\":587,\"t0\":6,\"r\":610,\"b\":69},{\"t\":\"Fenerbahçe\",\"cls\":\"TextView\",\"id\":null,\"l\":9,\"t0\":368,\"r\":1125,\"b\":424},{\"t\":\"FalcaoSmith\",\"cls\":\"TextView\",\"id\":null,\"l\":532,\"t0\":424,\"r\":651,\"b\":467},{\"t\":\"GER\",\"cls\":\"TextView\",\"id\":null,\"l\":431,\"t0\":502,\"r\":460,\"b\":535},{\"t\":\"321 106\",\"cls\":\"TextView\",\"id\":null,\"l\":621,\"t0\":502,\"r\":735,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":474,\"t0\":528,\"r\":519,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":521,\"t0\":528,\"r\":566,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":568,\"t0\":528,\"r\":613,\"b\":573},{\"t\":\"D\",\"cls\":\"TextView\",\"id\":null,\"l\":615,\"t0\":528,\"r\":660,\"b\":573},{\"t\":\"Jornada 5\",\"cls\":\"TextView\",\"id\":null,\"l\":1134,\"t0\":107,\"r\":1314,\"b\":165},{\"t\":\"12h 50m 15s\",\"cls\":\"TextView\",\"id\":null,\"l\":1167,\"t0\":178,\"r\":1282,\"b\":218},{\"t\":\"Árbitro\",\"cls\":\"TextView\",\"id\":null,\"l\":1240,\"t0\":489,\"r\":1298,\"b\":525},{\"t\":\"79\",\"cls\":\"TextView\",\"id\":null,\"l\":1590,\"t0\":246,\"r\":1665,\"b\":316},{\"t\":\"Çaykur Rizespor\",\"cls\":\"TextView\",\"id\":null,\"l\":1323,\"t0\":368,\"r\":2439,\"b\":424},{\"t\":\"leandrozzy\",\"cls\":\"TextView\",\"id\":null,\"l\":1851,\"t0\":424,\"r\":1960,\"b\":467},{\"t\":\"UZM\",\"cls\":\"TextView\",\"id\":null,\"l\":1739,\"t0\":502,\"r\":1774,\"b\":535},{\"t\":\"363 638\",\"cls\":\"TextView\",\"id\":null,\"l\":1932,\"t0\":502,\"r\":2053,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1788,\"t0\":528,\"r\":1833,\"b\":573},{\"t\":\"D\",\"cls\":\"TextView\",\"id\":null,\"l\":1835,\"t0\":528,\"r\":1880,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1882,\"t0\":528,\"r\":1927,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":1929,\"t0\":528,\"r\":1974,\"b\":573},{\"t\":\"JOGO RÁPIDO\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":682,\"r\":728,\"b\":718},{\"t\":\"5d\",\"cls\":\"TextView\",\"id\":null,\"l\":768,\"t0\":656,\"r\":789,\"b\":692},{\"t\":\"17\\\/18 PONTOS\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":756,\"r\":775,\"b\":801},{\"t\":\"PREPARAÇÃO PARA O JOGO\",\"cls\":\"TextView\",\"id\":null,\"l\":969,\"t0\":682,\"r\":1590,\"b\":718},{\"t\":\"BOA\",\"cls\":\"TextView\",\"id\":null,\"l\":978,\"t0\":756,\"r\":1581,\"b\":801},{\"t\":\"7h 59m 51s\",\"cls\":\"TextView\",\"id\":null,\"l\":1788,\"t0\":774,\"r\":1880,\"b\":810},{\"t\":\"VENDER JOGADORES\",\"cls\":\"TextView\",\"id\":null,\"l\":2159,\"t0\":785,\"r\":2328,\"b\":821},{\"t\":\"3d\",\"cls\":\"TextView\",\"id\":null,\"l\":55,\"t0\":878,\"r\":75,\"b\":914},{\"t\":\"MAIS EM BREVE\",\"cls\":\"TextView\",\"id\":null,\"l\":42,\"t0\":1013,\"r\":374,\"b\":1058},{\"t\":\"1d 13h 33m 33s\",\"cls\":\"TextView\",\"id\":null,\"l\":1491,\"t0\":878,\"r\":1612,\"b\":914},{\"t\":\"VEM AÍ ALGO LENDÁRIO...\",\"cls\":\"TextView\",\"id\":null,\"l\":648,\"t0\":933,\"r\":1457,\"b\":969},{\"t\":\"2\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":861,\"r\":1690,\"b\":868},{\"t\":\"EYUPSPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":861,\"r\":2413,\"b\":862},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":861,\"r\":2422,\"b\":862},{\"t\":\"3\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":872,\"r\":1690,\"b\":917},{\"t\":\"GENÇLERBIRLIGI\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":878,\"r\":2413,\"b\":911},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":878,\"r\":2422,\"b\":911},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":921,\"r\":1690,\"b\":966},{\"t\":\"ÇAYKUR RIZESPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":927,\"r\":2413,\"b\":960},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":927,\"r\":2422,\"b\":960},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":970,\"r\":1690,\"b\":1015},{\"t\":\"KOCAELISPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":976,\"r\":2413,\"b\":1009},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":976,\"r\":2422,\"b\":1009},{\"t\":\"6\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":1019,\"r\":1690,\"b\":1064},{\"t\":\"FENERBAHÇE\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1025,\"r\":2412,\"b\":1058},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":2412,\"t0\":1025,\"r\":2422,\"b\":1058},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":1068,\"r\":1690,\"b\":1076},{\"t\":\"GALATASARAY\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1074,\"r\":2412,\"b\":1076},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":2412,\"t0\":1074,\"r\":2422,\"b\":1076}]}",
+  "a11y_probe": "{\"at\":1797507979972,\"package\":\"com.gamebasics.osm\",\"nodes\":86,\"withText\":53,\"withViewId\":0,\"truncated\":false,\"verdict\":\"o OSM expõe texto: 53 de 86 nós têm texto\",\"sample\":[{\"t\":\"5,1M\",\"cls\":\"TextView\",\"id\":null,\"l\":248,\"t0\":19,\"r\":411,\"b\":61},{\"t\":\"124\",\"cls\":\"TextView\",\"id\":null,\"l\":508,\"t0\":20,\"r\":585,\"b\":62},{\"t\":\"+\",\"cls\":\"TextView\",\"id\":null,\"l\":587,\"t0\":6,\"r\":610,\"b\":69},{\"t\":\"+3%\",\"cls\":\"TextView\",\"id\":null,\"l\":767,\"t0\":229,\"r\":874,\"b\":334},{\"t\":\"Fenerbahçe\",\"cls\":\"TextView\",\"id\":null,\"l\":9,\"t0\":368,\"r\":1125,\"b\":424},{\"t\":\"FalcaoSmith\",\"cls\":\"TextView\",\"id\":null,\"l\":532,\"t0\":424,\"r\":651,\"b\":467},{\"t\":\"GER\",\"cls\":\"TextView\",\"id\":null,\"l\":431,\"t0\":502,\"r\":460,\"b\":535},{\"t\":\"321 106\",\"cls\":\"TextView\",\"id\":null,\"l\":621,\"t0\":502,\"r\":735,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":474,\"t0\":528,\"r\":519,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":521,\"t0\":528,\"r\":566,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":568,\"t0\":528,\"r\":613,\"b\":573},{\"t\":\"D\",\"cls\":\"TextView\",\"id\":null,\"l\":615,\"t0\":528,\"r\":660,\"b\":573},{\"t\":\"Jornada 5\",\"cls\":\"TextView\",\"id\":null,\"l\":1134,\"t0\":107,\"r\":1314,\"b\":165},{\"t\":\"11h 30m 23s\",\"cls\":\"TextView\",\"id\":null,\"l\":1167,\"t0\":178,\"r\":1282,\"b\":218},{\"t\":\"Árbitro\",\"cls\":\"TextView\",\"id\":null,\"l\":1240,\"t0\":489,\"r\":1298,\"b\":525},{\"t\":\"+3%\",\"cls\":\"TextView\",\"id\":null,\"l\":1574,\"t0\":229,\"r\":1681,\"b\":334},{\"t\":\"Çaykur Rizespor\",\"cls\":\"TextView\",\"id\":null,\"l\":1323,\"t0\":368,\"r\":2439,\"b\":424},{\"t\":\"leandrozzy\",\"cls\":\"TextView\",\"id\":null,\"l\":1851,\"t0\":424,\"r\":1960,\"b\":467},{\"t\":\"UZM\",\"cls\":\"TextView\",\"id\":null,\"l\":1739,\"t0\":502,\"r\":1774,\"b\":535},{\"t\":\"363 638\",\"cls\":\"TextView\",\"id\":null,\"l\":1932,\"t0\":502,\"r\":2053,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1788,\"t0\":528,\"r\":1833,\"b\":573},{\"t\":\"D\",\"cls\":\"TextView\",\"id\":null,\"l\":1835,\"t0\":528,\"r\":1880,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1882,\"t0\":528,\"r\":1927,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":1929,\"t0\":528,\"r\":1974,\"b\":573},{\"t\":\"JOGO RÁPIDO\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":682,\"r\":728,\"b\":718},{\"t\":\"5d\",\"cls\":\"TextView\",\"id\":null,\"l\":768,\"t0\":656,\"r\":789,\"b\":692},{\"t\":\"17\\\/18 PONTOS\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":756,\"r\":775,\"b\":801},{\"t\":\"PREPARAÇÃO PARA O JOGO\",\"cls\":\"TextView\",\"id\":null,\"l\":969,\"t0\":682,\"r\":1590,\"b\":718},{\"t\":\"BOM\",\"cls\":\"TextView\",\"id\":null,\"l\":978,\"t0\":756,\"r\":1581,\"b\":801},{\"t\":\"6h 39m 57s\",\"cls\":\"TextView\",\"id\":null,\"l\":1787,\"t0\":774,\"r\":1882,\"b\":810},{\"t\":\"EM FORMA\",\"cls\":\"TextView\",\"id\":null,\"l\":2198,\"t0\":785,\"r\":2288,\"b\":821},{\"t\":\"3d\",\"cls\":\"TextView\",\"id\":null,\"l\":55,\"t0\":878,\"r\":75,\"b\":914},{\"t\":\"MAIS EM BREVE\",\"cls\":\"TextView\",\"id\":null,\"l\":42,\"t0\":1013,\"r\":374,\"b\":1058},{\"t\":\"1d 12h 13m 41s\",\"cls\":\"TextView\",\"id\":null,\"l\":1493,\"t0\":878,\"r\":1612,\"b\":914},{\"t\":\"VEM AÍ ALGO LENDÁRIO...\",\"cls\":\"TextView\",\"id\":null,\"l\":648,\"t0\":933,\"r\":1459,\"b\":969},{\"t\":\"2\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":861,\"r\":1690,\"b\":868},{\"t\":\"EYUPSPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":861,\"r\":2413,\"b\":862},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":861,\"r\":2422,\"b\":862},{\"t\":\"3\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":872,\"r\":1690,\"b\":917},{\"t\":\"GENÇLERBIRLIGI\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":878,\"r\":2413,\"b\":911},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":878,\"r\":2422,\"b\":911},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":921,\"r\":1690,\"b\":966},{\"t\":\"ÇAYKUR RIZESPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":927,\"r\":2413,\"b\":960},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":927,\"r\":2422,\"b\":960},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":970,\"r\":1690,\"b\":1015},{\"t\":\"KOCAELISPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":976,\"r\":2413,\"b\":1009},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":976,\"r\":2422,\"b\":1009},{\"t\":\"6\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":1019,\"r\":1690,\"b\":1064},{\"t\":\"FENERBAHÇE\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1025,\"r\":2412,\"b\":1058},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":2412,\"t0\":1025,\"r\":2422,\"b\":1058},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":1068,\"r\":1690,\"b\":1076},{\"t\":\"GALATASARAY\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1074,\"r\":2412,\"b\":1076},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":2412,\"t0\":1074,\"r\":2422,\"b\":1076}]}",
   "settings_v4": "1",
   "world_clean_nopro_v1": "1",
   "compat_key": {
@@ -1373,12 +1373,12 @@
   },
   "formations": {},
   "health": {
-   "svc_alive": "1797503156666"
+   "svc_alive": "1797508257783"
   },
   "machine": {
    "current": "4",
    "hub": "[{\"slot\":1,\"names\":[\"fortunadusseldorf\"],\"round\":20},{\"slot\":2,\"names\":[\"europapoint\"],\"round\":11},{\"slot\":3,\"names\":[\"redbullbragantino\"],\"round\":35},{\"slot\":4,\"names\":[\"uzmvsger\"],\"round\":5}]",
-   "session": "S20261217-072053",
+   "session": "S20261217-083856",
    "awaiting": "false"
   },
   "notifier": {
@@ -1391,7 +1391,7 @@
    "tick_armed": "true",
    "timer_3_train_ATA": "1797531932012",
    "timer_3_train_MEI": "1797531934012",
-   "fire_log": "17\/12 07:20:51 monitor ativo iniciado\n17\/12 07:20:44 notificação enviada: 🏋 S4 • Treino terminou: Anatolii Trubin\n17\/12 07:20:44 notificação enviada: 🏋 S4 • Treino terminou: Anatolii Trubin\n17\/12 07:20:44 notificação enviada: 🏋 S4 • Treino terminou: Siaka Bakayoko \n17\/12 07:20:44 notificação enviada: 🏋 S4 • Treino terminou: Siaka Bakayoko \n17\/12 07:20:44 notificação enviada: 🏋 S4 • Treino terminou: Anastasios Douv",
+   "fire_log": "17\/12 08:46:21 monitor ativo iniciado\n17\/12 08:38:50 monitor ativo iniciado\n17\/12 08:38:42 monitor ativo iniciado\n17\/12 08:02:27 monitor ativo iniciado\n17\/12 07:20:51 monitor ativo iniciado\n17\/12 07:20:44 notificação enviada: 🏋 S4 • Treino terminou: Anatolii Trubin",
    "timer_3_train_DEF": "1797531936012",
    "timer_1_train_GOL": "1797525489988",
    "alarm_2_tactic": "1797518700000",
@@ -1399,20 +1399,21 @@
    "alarm_4_tactic": "1797545760000",
    "alarm_1_tactic": "1797552720000",
    "timer_1_train_DEF": "1797525486988",
+   "timer_3_train_GOL": "1797531940053",
    "timer_1_train_ATA": "1797525478855",
    "alarm_3_pre": "1797550080000",
    "alarm_1_result": "1797558120000",
    "timer_1_train_UNI": "1797518293988",
    "alarm_2_result": "1797524100000",
    "timer_2_stad_Relvado": "1797567849816",
-   "timer_3_stad_Capacidade": "-2",
+   "timer_3_stad_Capacidade": "1797572506713",
    "timer_2_train_MEI": "1797531881878",
    "timer_2_train_ATA": "1797531878721",
    "timer_1_stad_Relvado": "1797561592482",
    "alarm_4_result": "1797551160000",
    "timer_4_train_MEI": "1797531980364",
    "alarm_3_result": "1797552600000",
-   "timer_4_stad_Relvado": "-2",
+   "timer_4_stad_Relvado": "1797572688634",
    "timer_4_train_ATA": "1797531976668",
    "alarm_4_pre": "1797548640000",
    "timer_2_train_GOL": "1797531885604",
@@ -1443,37 +1444,37 @@
      "v": "4,5M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797496831662
+     "at": 1797507588576
     },
     "competition": {
      "v": "Alemanha, 3° Divisão",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "competitionType": {
      "v": "Liga",
      "conf": 0.7,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "home": {
      "v": "Fora",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797496821837
+     "at": 1797507588576
     },
     "hubTitle": {
      "v": "Fortuna Düsseldorf",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "leaguePos": {
      "v": "5",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797496821837
+     "at": 1797507588576
     },
     "market.selling": {
      "v": "1\/4",
@@ -1485,7 +1486,7 @@
      "v": "1797556320000",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797496821837
+     "at": 1797507601246
     },
     "my.atk": {
      "v": "94",
@@ -1497,7 +1498,7 @@
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797496796832
+     "at": 1797507604942
     },
     "my.def": {
      "v": "90",
@@ -1509,7 +1510,7 @@
      "v": "EVEVV",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797496831662
+     "at": 1797507604942
     },
     "my.formation": {
      "v": "4-3-3 A",
@@ -1539,7 +1540,7 @@
      "v": "RAZOÁVEL",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797496831662
+     "at": 1797507551571
     },
     "my.stadium": {
      "v": "Relvado 2 • Capacidade 1 • Treino 1",
@@ -1575,7 +1576,7 @@
      "v": "91",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797496821837
+     "at": 1797507588576
     },
     "my.value": {
      "v": "268M",
@@ -1587,61 +1588,139 @@
      "v": "37",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797496821837
+     "at": 1797507596249
     },
     "referee": {
      "v": "Normal",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797496821837
+     "at": 1797507588576
+    },
+    "rival.atk": {
+     "v": "80",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507577811
+    },
+    "rival.def": {
+     "v": "82",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507577811
     },
     "rival.form": {
      "v": "VVEVV",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797496831662
+     "at": 1797507604942
+    },
+    "rival.formation": {
+     "v": "4-4-2 B",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507561685
+    },
+    "rival.gol": {
+     "v": "94",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507577811
     },
     "rival.human": {
      "v": "Sim",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797496821837
+     "at": 1797507588576
     },
-    "rival.nick": {
-     "v": "Bxnja_",
-     "conf": 0.9,
-     "src": "evidencia",
-     "at": 1797496821837
+    "rival.loginBonus": {
+     "v": "+3%",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507604942
     },
-    "rival.secretTraining": {
-     "v": "Sim",
+    "rival.marking": {
+     "v": "À zona",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797496821837
+     "at": 1797507565449
+    },
+    "rival.mid": {
+     "v": "77",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507577811
+    },
+    "rival.nick": {
+     "v": "Bxnja RT",
+     "conf": 0.9,
+     "src": "evidencia",
+     "at": 1797507596249
+    },
+    "rival.offside": {
+     "v": "Não",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507565449
+    },
+    "rival.plan": {
+     "v": "Jogar pelas alas",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507565449
+    },
+    "rival.secretTraining": {
+     "v": "Não",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507601246
+    },
+    "rival.strength": {
+     "v": "81",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507577811
+    },
+    "rival.tackle": {
+     "v": "Normal",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507561685
     },
     "rival.team": {
      "v": "FC Ingolstadt",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797496821837
+     "at": 1797507588576
+    },
+    "rival.trainingCamp": {
+     "v": "Não",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507561685
+    },
+    "rival.value": {
+     "v": "11M",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507577811
     },
     "round": {
      "v": "20",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797496821837
+     "at": 1797507588576
     },
     "roundDone": {
      "v": "19",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "roundTotal": {
      "v": "43",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "slot.state": {
      "v": "ativo",
@@ -1650,16 +1729,16 @@
      "at": 1797020253333
     },
     "stadium": {
-     "v": "Nível 0",
+     "v": "Nível 1",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797468403880
+     "at": 1797507561685
     },
     "team": {
      "v": "Fortuna Düsseldorf",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797496821837
+     "at": 1797507588576
     }
    },
    "matches": [
@@ -1843,7 +1922,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797503188987
+     "at": 1797510668743
     },
     {
      "key": "L15",
@@ -3564,17 +3643,34 @@
     "evidence": {
      "rival.team": {
       "FC Ingolstadt": {
-       "PREGAME": 1797496831662
+       "PREGAME": 1797507604942
       }
      },
      "home": {
       "Fora": {
-       "PREGAME": 1797496831662
+       "PREGAME": 1797507604942
       }
      },
      "rival.nick": {
       "Bxnja_": {
-       "PREGAME": 1797496831662
+       "PREGAME": 1797507604942
+      },
+      "Bxnja RT": {
+       "PREGAME": 1797507551571,
+       "REPORT": 1797507565449,
+       "SQUAD": 1797507577811
+      }
+     },
+     "rival.formation": {
+      "4-4-2 B": {
+       "REPORT": 1797507565449,
+       "SQUAD": 1797507577811
+      }
+     },
+     "rival.strength": {
+      "81": {
+       "PREGAME": 1797507601246,
+       "SQUAD": 1797507577811
       }
      }
     },
@@ -3592,8 +3688,9 @@
      "round": 20,
      "my": "EVEVV",
      "rival": "VVEVV",
-     "at": 1797496831662
+     "at": 1797507604942
     },
+    "fpend": {},
     "idmig": {
      "v": 1,
      "stamped": 0,
@@ -10614,7 +10711,7 @@
       {
        "at": 1797556320000,
        "n": 4,
-       "ts": 1797496831662
+       "ts": 1797507604942
       }
      ]
     },
@@ -24660,20 +24757,20 @@
      "done": []
     },
     "rivalsnap": {
-     "tag": "19|vfbstuttgartl",
+     "tag": "20|fcingolstadt",
      "v": [
       "4-4-2 B",
       "Jogar pelas alas",
-      "Homem-a-homem",
+      "À zona",
       "Não",
       "Normal",
       "",
       "",
       ""
      ],
-     "at": 1797455823173,
-     "first": 1797392693577,
-     "fp": false
+     "at": 1797507565449,
+     "first": 1797507565449,
+     "fp": true
     },
     "rp_25anniversary": {
      "nick": "25 ANNIVERSARY",
@@ -24824,13 +24921,22 @@
      ]
     },
     "rp_bxnjart": {
-     "nick": "Bxnja_RT",
+     "nick": "Bxnja RT",
      "entries": [
       {
        "formation": "4-3-3 B",
        "tackle": "Normal",
        "round": 14,
        "at": 1797004031494,
+       "plan": "Jogar pelas alas",
+       "marking": "À zona",
+       "offside": "Não"
+      },
+      {
+       "formation": "4-4-2 B",
+       "tackle": "Normal",
+       "round": 20,
+       "at": 1797507565449,
        "plan": "Jogar pelas alas",
        "marking": "À zona",
        "offside": "Não"
@@ -25273,7 +25379,7 @@
      "at": 1797496709863
     },
     "seen": {
-     "PREGAME": 1797496831662,
+     "PREGAME": 1797507604942,
      "SQUAD": 1797455671160,
      "MARKET": 1797455657307,
      "CALENDAR": 1797455700066,
@@ -25283,7 +25389,7 @@
      "SPECIALISTS": 1797456737221,
      "SPONSORS": 1797335546119,
      "STATS": 1793898651129,
-     "REPORT": 1797468408568,
+     "REPORT": 1797507565449,
      "DOCTOR": 1797393622184,
      "LAWYER": 1796436768063,
      "RESULT": 1797496641874,
@@ -29937,52 +30043,52 @@
    "slot": 2,
    "fields": {
     "cash": {
-     "v": "519K",
+     "v": "5,1M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503107451
+     "at": 1797507677895
     },
     "competition": {
      "v": "Gibraltar",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "competitionType": {
      "v": "Liga",
      "conf": 0.7,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "home": {
      "v": "Fora",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797503107451
+     "at": 1797507677895
     },
     "hubTitle": {
      "v": "Europa Point",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "leaguePos": {
      "v": "3",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503075032
+     "at": 1797507677895
     },
     "market.selling": {
-     "v": "3\/4",
+     "v": "2\/4",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797502921914
+     "at": 1797507650985
     },
     "matchAt": {
      "v": "1797522300000",
      "conf": 0.95,
      "src": "ocr",
-     "at": 1797503107451
+     "at": 1797507690762
     },
     "my.atk": {
      "v": "86",
@@ -29994,7 +30100,7 @@
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503096776
+     "at": 1797507701006
     },
     "my.def": {
      "v": "86",
@@ -30006,7 +30112,7 @@
      "v": "EVVDV",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503114823
+     "at": 1797507707363
     },
     "my.formation": {
      "v": "4-3-3 A",
@@ -30072,7 +30178,7 @@
      "v": "86",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503107451
+     "at": 1797507681425
     },
     "my.value": {
      "v": "171M",
@@ -30084,139 +30190,139 @@
      "v": "16",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797503107451
+     "at": 1797507677895
     },
     "referee": {
      "v": "Muito brando",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797503114823
+     "at": 1797507677895
     },
     "rival.atk": {
      "v": "86",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797440850104
+     "at": 1797507622351
     },
     "rival.def": {
      "v": "86",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797440850104
+     "at": 1797507622351
     },
     "rival.form": {
      "v": "VEVDV",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503114823
+     "at": 1797507707363
     },
     "rival.formation": {
      "v": "3-4-3 B",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797440830995
+     "at": 1797507622351
     },
     "rival.gol": {
      "v": "100",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797440850104
+     "at": 1797507622351
     },
     "rival.human": {
      "v": "Sim",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797503107451
+     "at": 1797507677895
     },
     "rival.loginBonus": {
      "v": "+0%",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797503096776
+     "at": 1797507701006
     },
     "rival.marking": {
      "v": "À zona",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797440832266
+     "at": 1797507632551
     },
     "rival.mid": {
      "v": "82",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797440850104
+     "at": 1797507622351
     },
     "rival.nick": {
      "v": "uisiwiw_5",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797503107451
+     "at": 1797507677895
     },
     "rival.offside": {
      "v": "Não",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797440832266
+     "at": 1797507632551
     },
     "rival.plan": {
      "v": "Jogo de passe",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797440832266
+     "at": 1797507632551
     },
     "rival.secretTraining": {
      "v": "Não",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503075032
+     "at": 1797507677895
     },
     "rival.strength": {
      "v": "86",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503075032
+     "at": 1797507677895
     },
     "rival.tackle": {
      "v": "Cuidadoso",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797440830995
+     "at": 1797507629975
     },
     "rival.team": {
      "v": "Glacis United",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503107451
+     "at": 1797507677895
     },
     "rival.trainingCamp": {
      "v": "Não",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797440830995
+     "at": 1797507629975
     },
     "rival.value": {
      "v": "169M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797440850104
+     "at": 1797507622351
     },
     "round": {
      "v": "11",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503107451
+     "at": 1797507677895
     },
     "roundDone": {
      "v": "10",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "roundTotal": {
      "v": "26",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "slot.state": {
      "v": "ativo",
@@ -30228,13 +30334,13 @@
      "v": "Nível 0",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797440830995
+     "at": 1797507629975
     },
     "team": {
      "v": "Europa Point",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503107451
+     "at": 1797507677895
     }
    },
    "matches": [
@@ -31079,33 +31185,33 @@
     "evidence": {
      "rival.team": {
       "Glacis United": {
-       "PREGAME": 1797503114823,
+       "PREGAME": 1797507707363,
        "CALENDAR": 1797456000345
       }
      },
      "home": {
       "Fora": {
-       "PREGAME": 1797503114823,
+       "PREGAME": 1797507707363,
        "CALENDAR": 1797456000345
       }
      },
      "rival.nick": {
       "uisiwiw_5": {
-       "PREGAME": 1797503114823,
-       "SQUAD": 1797440850104,
+       "PREGAME": 1797507707363,
+       "SQUAD": 1797507622351,
        "CALENDAR": 1797456000345
       }
      },
      "rival.formation": {
       "3-4-3 B": {
-       "REPORT": 1797440834907,
-       "SQUAD": 1797440850104
+       "REPORT": 1797507632551,
+       "SQUAD": 1797507622351
       }
      },
      "rival.strength": {
       "86": {
-       "PREGAME": 1797503096776,
-       "SQUAD": 1797440850104
+       "PREGAME": 1797507707363,
+       "SQUAD": 1797507622351
       }
      }
     },
@@ -31127,7 +31233,7 @@
      "round": 11,
      "my": "EVVDV",
      "rival": "VEVDV",
-     "at": 1797503114823
+     "at": 1797507707363
     },
     "fpend": {},
     "idmig": {
@@ -36348,12 +36454,7 @@
       {
        "at": 1797522300000,
        "n": 4,
-       "ts": 1797503114823
-      },
-      {
-       "at": 1797504300000,
-       "n": 1,
-       "ts": 1797503093741
+       "ts": 1797507707363
       }
      ]
     },
@@ -50696,7 +50797,7 @@
        "formation": "3-4-3 B",
        "tackle": "Cuidadoso",
        "round": 11,
-       "at": 1797440834907,
+       "at": 1797507632551,
        "plan": "Jogo de passe",
        "marking": "À zona",
        "offside": "Não"
@@ -50724,19 +50825,19 @@
      "at": 1797468674753
     },
     "seen": {
-     "PREGAME": 1797503114823,
+     "PREGAME": 1797507707363,
      "TRAINING": 1797503089878,
      "LAWYER": 1797083062786,
      "DOCTOR": 1797083055587,
-     "PREP": 1797455913755,
+     "PREP": 1797507676708,
      "SPONSORS": 1797440881977,
      "SQUAD": 1797502985732,
-     "MARKET": 1797502949226,
+     "MARKET": 1797507656675,
      "CALENDAR": 1797468827167,
      "STADIUM": 1797503109816,
      "STATS": 1792639468688,
      "SCOUT": 1793236688606,
-     "REPORT": 1797440834907,
+     "REPORT": 1797507632551,
      "SPECIALISTS": 1797503018671,
      "RESULT": 1797436993206,
      "DEALS": 1794419597620
@@ -53912,7 +54013,7 @@
       "amigavel",
       "bc"
      ],
-     "at": 1797455913755
+     "at": 1797507676708
     },
     "trainscreen": {
      "UNI": {
@@ -55462,40 +55563,40 @@
    "slot": 3,
    "fields": {
     "cash": {
-     "v": "97,8M",
+     "v": "96,6M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503119087
+     "at": 1797507752953
     },
     "competition": {
-     "v": "Brasileirāo Uzm",
+     "v": "Brasileirāão Uzm",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "competitionType": {
      "v": "Liga",
      "conf": 0.7,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "home": {
      "v": "Casa",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797503119087
+     "at": 1797507752953
     },
     "hubTitle": {
      "v": "Red Bull Bragantino",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "leaguePos": {
      "v": "13",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797503119087
+     "at": 1797507752953
     },
     "market.selling": {
      "v": "0\/4",
@@ -55507,7 +55608,7 @@
      "v": "1797550800000",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797503119087
+     "at": 1797507752953
     },
     "my.atk": {
      "v": "88",
@@ -55519,7 +55620,7 @@
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468082682
+     "at": 1797507776103
     },
     "my.def": {
      "v": "86",
@@ -55531,7 +55632,7 @@
      "v": "EDVVE",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503140940
+     "at": 1797507782828
     },
     "my.formation": {
      "v": "4-3-3 B",
@@ -55558,46 +55659,46 @@
      "at": 1797456319444
     },
     "my.prep": {
-     "v": "RAZOÁVEL",
+     "v": "BOM",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797468096036
+     "at": 1797507772924
     },
     "my.stadium": {
      "v": "Relvado 3 • Capacidade 1 • Treino 3",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797422575331
+     "at": 1797507746886
     },
     "my.stadium.cap": {
      "v": "1",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797422575331
+     "at": 1797507746886
     },
     "my.stadium.pitch": {
      "v": "3",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797422575331
+     "at": 1797507746886
     },
     "my.stadium.status": {
-     "v": "Treino: máximo",
+     "v": "Capacidade: 59M + 17h • Treino: máximo",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797422581718
+     "at": 1797507766713
     },
     "my.stadium.train": {
      "v": "3",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797422575331
+     "at": 1797507746886
     },
     "my.strength": {
      "v": "89",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503119087
+     "at": 1797507752953
     },
     "my.value": {
      "v": "251M",
@@ -55609,61 +55710,139 @@
      "v": "37",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797503119087
+     "at": 1797507761932
     },
     "referee": {
      "v": "Muito brando",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797503119087
+     "at": 1797507752953
+    },
+    "rival.atk": {
+     "v": "87",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507738532
+    },
+    "rival.def": {
+     "v": "83",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507738532
     },
     "rival.form": {
      "v": "VDDED",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503140940
+     "at": 1797507782828
+    },
+    "rival.formation": {
+     "v": "4-3-3 A",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507715970
+    },
+    "rival.gol": {
+     "v": "83",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507738532
     },
     "rival.human": {
      "v": "Sim",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797503119087
+     "at": 1797507752953
+    },
+    "rival.loginBonus": {
+     "v": "+1%",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507776103
+    },
+    "rival.marking": {
+     "v": "À zona",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507720074
+    },
+    "rival.mid": {
+     "v": "88",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507738532
     },
     "rival.nick": {
      "v": "daniel200521",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797503119087
+     "at": 1797507752953
     },
-    "rival.secretTraining": {
+    "rival.offside": {
      "v": "Sim",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797468072345
+     "at": 1797507720074
+    },
+    "rival.plan": {
+     "v": "Jogar pelas alas",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507720074
+    },
+    "rival.secretTraining": {
+     "v": "Não",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507761932
+    },
+    "rival.strength": {
+     "v": "86",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507772924
+    },
+    "rival.tackle": {
+     "v": "Extremo",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507715970
     },
     "rival.team": {
      "v": "Coritiba",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503119087
+     "at": 1797507752953
+    },
+    "rival.trainingCamp": {
+     "v": "Não",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507715970
+    },
+    "rival.value": {
+     "v": "196M",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507738532
     },
     "round": {
      "v": "35",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503119087
+     "at": 1797507752953
     },
     "roundDone": {
      "v": "34",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "roundTotal": {
      "v": "43",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "slot.state": {
      "v": "ativo",
@@ -55672,16 +55851,16 @@
      "at": 1796736022411
     },
     "stadium": {
-     "v": "Nível 2",
+     "v": "Nível 3",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797456096005
+     "at": 1797507715970
     },
     "team": {
      "v": "Red Bull Bragantino",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503119087
+     "at": 1797507752953
     }
    },
    "matches": [
@@ -57195,17 +57374,29 @@
     "evidence": {
      "rival.team": {
       "Coritiba": {
-       "PREGAME": 1797503140940
+       "PREGAME": 1797507782828
       }
      },
      "home": {
       "Casa": {
-       "PREGAME": 1797503140940
+       "PREGAME": 1797507782828
       }
      },
      "rival.nick": {
       "daniel200521": {
-       "PREGAME": 1797503140940
+       "PREGAME": 1797507782828
+      }
+     },
+     "rival.formation": {
+      "4-3-3 A": {
+       "REPORT": 1797507720074,
+       "SQUAD": 1797507738532
+      }
+     },
+     "rival.strength": {
+      "86": {
+       "PREGAME": 1797507782828,
+       "SQUAD": 1797507738532
       }
      }
     },
@@ -57233,7 +57424,7 @@
      "round": 35,
      "my": "EDVVE",
      "rival": "VDDED",
-     "at": 1797503140940
+     "at": 1797507782828
     },
     "idmig": {
      "v": 1,
@@ -62028,7 +62219,7 @@
       7,
       14
      ],
-     "at": 1797503136012,
+     "at": 1797507780053,
      "full": false
     },
     "lres2": {
@@ -64451,7 +64642,12 @@
       {
        "at": 1797550800000,
        "n": 4,
-       "ts": 1797503140940
+       "ts": 1797507782828
+      },
+      {
+       "at": 1797514800000,
+       "n": 2,
+       "ts": 1797507758178
       }
      ]
     },
@@ -65672,7 +65868,8 @@
      "schjelderup": "q:415|UklGRiwFAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCDuAgAAUBUAnQEqMAAgAD4pEodCoaEKrgIADAFCWwAnTlBVX3X\/D\/xg\/Gbnz9L+0H7AZQJwn\/Pvyi\/qvur\/mf4wdQB\/R\/yx4AH8R\/pP7S+8R0gH6gdZz+pPsAfsB6TX7I\/B7+1\/7Ae0Bcr\/w5sbf43+NP5AaS38XPyOzE\/94\/HLUiNYA\/lP9A+474W\/3Tzl\/Mv+z9iH+e\/4j8wOMAHksOU7N2jP2BmlaDCTaFVCCycQuAI7fd0LzMAA\/vpO5UMCmng7zi0Z3H4J1cgJMVeEauKLiNJRNchzR3Z6x3J1YStwCIWbhk+06OIopnIQBL9TL\/\/1Myz6yW8Ag0v\/UrV6Jzp\/E+7MNOvDt8CrvS96SN\/9a+apv7yy6RejiFAEkRBJAahiLE3j0WAZTSE+tiU4dKBH+NA6zUrTbaPBPpkUAcf7qwoKWyOT8mHdt6X6EvkspCBS8IbruehPhcBwVyokv1gr1b\/fB58UwOk8vYlrk3HadejM7YmRRTSV5ATU40hIh1LlJGnw9HHX82zB\/+nEitwltfCcqnfPxv6Zs+\/3jCsePiOj02FkH3zKWoAJD\/g9px1m6+DYtaxVtzw5flQ5vXef5H1V5sh9dwwiXIv2HMXwYnjK6\/l\/BIrjiJwMEf9G\/7szTsyRvgQln\/5NJBInJ5IUT9e94nzgb8gKTwtsswvlqkRf9N45xpiqU\/fdQt5w6A8IoZYwe75K\/\/0+kE6o+DxEoIKgrEc3rjUujvw0yua5mD+xKDSC1ZrpbncWOz+83qndQ2vaZ6s3I7j\/Z\/5o+\/InNpFqNyesCQ7qmdlJf\/cuIipH90soPU8yTz2GmHo638CyAMk51tEA17NjZwn6Nb+lZ5NKk0U6VpiL1rFLRLpp\/8jskH1QUP7tRW\/z\/CKZVM9fQhoRLhnXlirVhEKJlpzxoFRRGPKQ1n7mqbgEt7rzkl+hiaZH\/+\/vNBs\/\/GzfAcXXiKscFgFiun6ceweTXDd8SNkdEJQ2an4eAL8jD3IcgAAA",
      "maximiano": "q:275|UklGRuYEAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCoAgAAsBIAnQEqMAAgAD4pEoZCIaEKrgMADAFCWwAnTKEd6eKfhX+JvQIcRd5v2O3BEi\/Ul+A\/KP+3bxnuAP2G\/Y7sAeQB1lfoAfrX6S37K\/CT+3P7Jezo8Yb2T8dM+B9IGUk\/jNqRGpA\/qvpL\/yHmb+PP977gH8g\/mv+N\/NfuAegp+wB6q\/bHLHj56PeXw5rrjHDxdeDLHwMnMbuvcyXulAAA\/th96u5H7wPmi8WNKsCLkoPvziXxiyq1N568E4Zt\/CrMwPbFj\/uxWX4uy6j\/AheURAr31rNrTTDRf\/6yN0S\/qJGGVlFGwck928P467plEX\/9yHUUQ24+JucDRCKQAxvMspscdrFWM4NVuqa7XTnyXBRnAtOIxZb3lO5k08fT52cXxlB\/6OVVIIlbIi7VTtU+Pl+GBOwb8u7HdPXF5fyCF\/iLTW9MpsdTHil3JKmD3e6Jzc5MqhbFJPsx5CtYHPZy+XVe3zzl+beMCtDlJs9WJCd1jzdhk1+6tdThjmr\/8efNvmP4\/\/+XJy2Xknk0o4qeyyoIBz1lfxPhoce2I\/iccE16jWr\/Z3TK9zTrQben+zuTtrcA0G94AQOj7uH1mY4Vbeu9jgVDJxpH+kErA6j1QW4risCLP\/yd2qLvnQij4+bwusTJJkFAP9z\/z9WR5GaV03QjRTrK4JalPCd89FMrLp0ll524hu9wkmLD0N\/Cx+bBjQcRbQhBYueln4Fx+RXgi3+5XhJFQVw+2kZabfnV21XOEDfF82jBgBwhUhtu\/73SG2hhNacjGcyMO+F6J5HuSZzkxPx870cl8HwE6xuYoPlW5WDLCPTiNn7W1ivGF5AkMj8hJbqfZal6uOU\/jCT\/8GvmzV+4AUWISee\/WGn56WHTCQTtxd0atHUdd\/ti3av4U2PL3GuAAAA=",
      "brunohenriquepinto": "q:311|UklGRuoFAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCsAwAAcBYAnQEqMAAgAD4pEIZCIaEMBqoADAFCWwAnTKEcDeRfjH+wHwCU1+v\/a39ktwRIF0ufd\/5L+QG8If0L+AfsN2nfMB\/Dv49\/xv8B7Gf6gdgB\/YP8z1inoAeUh+4nwMfsN+5HwGfqNS8Hw+\/jZbfk+FveAfyP+8fkPkwv8\/nAHOEwVfTT\/zPJ980f9v3Av5L\/Xv83wGX7PMBfaMhFU5ayvNV5lH85MD8mKsdMpMaaJswu1pbDebC11fhHtWAA\/v5HP7QTdtfNd4sb0A74y3oq0jWYiroXXvTcgy\/Wf5639ppnpj4cNzap4I+zl2ul\/4eodOwPxZNDeczCvsyZfpj5Cw\/Gvzd4Bcib1goHkTa+CdX\/91MJW9gw6kxta0DjGA\/ScoxCql+L8XI5pTb5yC5wEMDVuXE0ivboWmvS0CdPvoejaqVDJ6WPQLNmISISdl+GL1NdCq8ChkXHa1YULNMB2YoeWEbP3iO9l68ixs9+Pmu0aryh\/7NMVnKGdfu0rG8jtkENAyhTQI+MyRJT5OvyP5E73ywcfexX8+DrDHSRxs4Lw+Bo\/HSrvKNOPXWuqQd8N1BWtYxCI\/xLdsW5Oud1hHAL\/n9\/tMv2crXzy536CFdODjPXdJZlzaIVC2ria0WUVXO2hm8DERYoYrYNmomq5VXZ2672iZU4FwVjs1fVkZIHNtEAkNCVn+os8pvDah1X2GDBbBoxPmcgxYYlHvxI6U+UAVS2OTrWdXhf3fBmLbojQ0Vlg9gtxtguK6CRN3RliGRZsw4j3c6GEM3CLbOZBCb2Sv7YRzEv\/V42fE\/hr8uTzDRLnyI+D3zuMbPosUUtDc0AhlmHvOjyBz1BM+fgy77SSvYavsmegsmR6ky\/nScKxoOYzWCP6KJxSKoLSzBrodEbjq3+FqCMCLLirH4ssr7wTCCvK\/alnPzjaaUYMvj\/TuBOac9FeUsXA5eDCF4T1uk+6gK6AYQ2mNAdt9K3NjwN0uymMGGDUGLCYwQfHxGnbJhO5Y\/C3IiajvzfTTOz9N5Xt83DXto7qo6N\/4VAdW1hQosVYxv3DFoCdWGnxucbmjFqh0XCRaQPFKWEczkK7R6hVlAWV2TpQkk27zyLd4TASpy89ffqQofmlDqJNTF+OL9pXxgtJSwp6fGeCDagAZ\/m+QPDaRQuY5sPypKjSD3EYjuz4sKKOGM\/qbuellKjZCIyb84aSq1qkQRFnHYGf+p83neOaY78\/3\/P8BGtmOjAR4cAHp5SwgAAAA==",
-     "tmolina": "q:176|UklGRtgDAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCaAQAAMAwAnQEqMAAgAD4lDoZCIYYDVaoGAJEtQBfQKC\/AOcQcfzD5QKwD51MWf+A9gH2Z+opuAP4B\/XPQA9QG8AegB0x37KfqA5J\/tAUxv\/mOtWYEiTGrWhX7MRtVZP8JFG2QKztHQeiADoIWwAD+\/3AHD4Q8d\/yZ9AQ2VMc3P\/babRqgv+KejrVGtJi2hiivh7MNKhh5UOmQ2h\/Jvx9qzn0ZN5bEmSgrPmDh2wKM1Up28j+cdjOKr4\/18bAi+fnX\/Jbk7cV+PVFooGzs\/mnUvi+pUGdFNzt5g0B79NVUF+\/91\/9gENvxdjpTGV2tPkH+Cgb7U7Am5QcVAlpMW9\/T9+v628VsrcXI2vdPy3N6Bnwv+1pfK5W8TbbbKP954gKnWK8gqdlg5EQ7Dn8Jv4fxL4Emh6e0g8UnGTDycPn7dIOmXMmfbq34bW91\/LYB4mdozBvvG9MjGCT2bwEnuFlebhZPpT4toKAn6EmYES6Er5A3avP07KwmwYsxJPA5eqke\/2K3\/XPcNWBi0BFgcE5lHwB3GlTxtZSYm4WgAAA="
+     "tmolina": "q:176|UklGRtgDAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCaAQAAMAwAnQEqMAAgAD4lDoZCIYYDVaoGAJEtQBfQKC\/AOcQcfzD5QKwD51MWf+A9gH2Z+opuAP4B\/XPQA9QG8AegB0x37KfqA5J\/tAUxv\/mOtWYEiTGrWhX7MRtVZP8JFG2QKztHQeiADoIWwAD+\/3AHD4Q8d\/yZ9AQ2VMc3P\/babRqgv+KejrVGtJi2hiivh7MNKhh5UOmQ2h\/Jvx9qzn0ZN5bEmSgrPmDh2wKM1Up28j+cdjOKr4\/18bAi+fnX\/Jbk7cV+PVFooGzs\/mnUvi+pUGdFNzt5g0B79NVUF+\/91\/9gENvxdjpTGV2tPkH+Cgb7U7Am5QcVAlpMW9\/T9+v628VsrcXI2vdPy3N6Bnwv+1pfK5W8TbbbKP954gKnWK8gqdlg5EQ7Dn8Jv4fxL4Emh6e0g8UnGTDycPn7dIOmXMmfbq34bW91\/LYB4mdozBvvG9MjGCT2bwEnuFlebhZPpT4toKAn6EmYES6Er5A3avP07KwmwYsxJPA5eqke\/2K3\/XPcNWBi0BFgcE5lHwB3GlTxtZSYm4WgAAA=",
+     "scherhant": "q:229|UklGRp4DAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCBgAQAAsAoAnQEqMAAgAD4pEIZCIaEKqwAMAUJbADFC6YgD8QNwBkgdJX4gGkA\/Rb9YPej0wD0AP0z62lugJlJ\/GaGBv5z\/ofyxNfzKLLZp48nf\/4a6lygdzj1OsX0rX952AAD+0r\/lxv+cx8Vlv\/oef\/X5QUut8nNSx+Nc0L+7Y9wob9Lo8gVshWABg31NfStA50VyQRnFrsD5f1B0\/\/lX8ndP+tn8VZyf2Q7+bjxh03gTYApZicv8rP\/zQXlu8\/0PPcTnAU33HB\/dC5JJGpnbkmYtFiafv3DIfn8sWlf1\/605xu0VVO\/\/lts\/2QvvM\/6lf84rJfoVpU9egIzO9ltqXSA8sc0FOhSreoNx7lHbY+J3J8FGzDmBPaDB9tgrAfyTWeMJkJf6INVdpa3b9sREsx8Jgaak8J53c0DnZYxmjylqzfCr\/Wbi85peVMi4ESv6UpYtCg9hYuvqPke5GAMmR2iAAA=="
     },
     "nations": {
      "pitta": "WRRWRRWBB",
@@ -66149,7 +66346,8 @@
      "schjelderup": "no",
      "maximiano": "pt",
      "brunohenriquepinto": "br",
-     "tmolina": "ar"
+     "tmolina": "ar",
+     "scherhant": "de"
     },
     "natreps": {
      "reps": [
@@ -74142,19 +74340,19 @@
      "done": []
     },
     "rivalsnap": {
-     "tag": "34|atleticoparanaense",
+     "tag": "35|coritiba",
      "v": [
-      "4-4-2 B",
+      "4-3-3 A",
       "Jogar pelas alas",
       "À zona",
-      "Não",
-      "Cuidadoso",
+      "Sim",
+      "Extremo",
       "",
       "",
       ""
      ],
-     "at": 1797392782560,
-     "first": 1797392782560,
+     "at": 1797507720074,
+     "first": 1797507720074,
      "fp": true
     },
     "rp_betolobowolf": {
@@ -74182,6 +74380,15 @@
        "marking": "À zona",
        "offside": "Sim",
        "plan": "Jogar pelas alas"
+      },
+      {
+       "formation": "4-3-3 A",
+       "tackle": "Extremo",
+       "round": 35,
+       "at": 1797507720074,
+       "plan": "Jogar pelas alas",
+       "marking": "À zona",
+       "offside": "Sim"
       }
      ]
     },
@@ -74657,17 +74864,17 @@
      "at": 1797467976835
     },
     "seen": {
-     "PREGAME": 1797503140940,
-     "REPORT": 1797456099150,
+     "PREGAME": 1797507782828,
+     "REPORT": 1797507720074,
      "DOCTOR": 1797112943842,
      "LAWYER": 1797083650592,
      "PREP": 1797422647378,
-     "TRAINING": 1797503136012,
+     "TRAINING": 1797507780053,
      "SQUAD": 1797456319444,
      "SPECIALISTS": 1797456134094,
      "SCOUT": 1796650882813,
      "CALENDAR": 1797456289310,
-     "STADIUM": 1797422581718,
+     "STADIUM": 1797507766713,
      "SPONSORS": 1797388056037,
      "MARKET": 1797456258964,
      "STATS": 1792639888964,
@@ -75089,9 +75296,8 @@
     },
     "timers": {
      "stad_Capacidade": {
-      "at": 1797487381718,
-      "label": "obra: Capacidade",
-      "fired": true
+      "at": 1797572506713,
+      "label": "obra: Capacidade"
      },
      "train_ATA": {
       "at": 1797531932012,
@@ -75104,6 +75310,10 @@
      "train_DEF": {
       "at": 1797531936012,
       "label": "treino: Emerson (defesas)"
+     },
+     "train_GOL": {
+      "at": 1797531940053,
+      "label": "treino: Luís Maximiano (guarda-redes)"
      }
     },
     "tlog_R27": {
@@ -77531,27 +77741,27 @@
      "UNI": {
       "name": null,
       "state": "empty",
-      "at": 1797503136012
+      "at": 1797507780053
      },
      "ATA": {
       "name": "LUCAS HENRIQUE BARBOSA",
       "state": "active",
-      "at": 1797503136012
+      "at": 1797507780053
      },
      "MEI": {
       "name": "MATHIAS JENSEN",
       "state": "active",
-      "at": 1797503136012
+      "at": 1797507780053
      },
      "DEF": {
       "name": "EMERSON",
       "state": "active",
-      "at": 1797503136012
+      "at": 1797507780053
      },
      "GOL": {
-      "name": null,
-      "state": "empty",
-      "at": 1797503136012
+      "name": "LUÍS MAXIMIANO",
+      "state": "active",
+      "at": 1797507780053
      }
     },
     "treating": {
@@ -77868,7 +78078,7 @@
      "cat": "GOL",
      "str": 74,
      "value": "2,1M",
-     "training": false,
+     "training": true,
      "forSale": false,
      "updatedAt": 1797083719742,
      "seenAt": 1797336329343
@@ -78910,6 +79120,7 @@
     }
    ],
    "events": [
+    "1797507780053 treino: Treinos (tela de Treinamento): GOL Maximiano, DEF Emerson, MEI Jensen, ATA Lucas Henrique Barbosa.",
     "1797503136012 treino: Treinos (tela de Treinamento): DEF Emerson, MEI Jensen, ATA Lucas Henrique Barbosa.",
     "1797503121194 treino: Treinos (tela de Treinamento): GOL Maximiano (concluído, falta reclamar), DEF Emerson (concluído, falta reclamar), MEI Jensen (concluído, falta reclamar), ATA Lucas Henrique Barbosa (concluído, falta reclamar).",
     "1797468069083 treino: Treinos (tela de Treinamento): GOL Maximiano, DEF Emerson, MEI Jensen, ATA Lucas Henrique Barbosa.",
@@ -78968,216 +79179,293 @@
     "1797095987137 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado.",
     "1797093523604 treino: Treinos (tela de Treinamento): GOL Ozer, DEF Weah, MEI Christie, ATA Johnson.",
     "1797093071520 licao: Lição da IA depois da J29: Evite repetir formações e estilos que perderam recentemente contra rivais fortes. Prefira o estilo Contra-ataque, que apresentou melhor aproveitamento real nos dados.",
-    "1797084311007 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado.",
-    "1797083719742 elenco: Contratação: Maximiano por 2,9M."
+    "1797084311007 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado."
    ]
   },
   {
    "slot": 4,
    "fields": {
     "cash": {
-     "v": "23,7M",
+     "v": "5,1M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503186759
+     "at": 1797507949675
     },
     "competition": {
      "v": "Batalha De Grupos",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "competitionType": {
      "v": "Batalha",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "home": {
      "v": "Fora",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797503186759
+     "at": 1797507975685
     },
     "hubTitle": {
      "v": "Uzm Vs Ger",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "leaguePos": {
      "v": "4",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468328365
+     "at": 1797507960511
     },
     "market.selling": {
-     "v": "2\/4",
+     "v": "1\/4",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797468263988
+     "at": 1797507954763
     },
     "matchAt": {
      "v": "1797549360000",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797503186759
+     "at": 1797507978729
     },
     "my.atk": {
      "v": "77",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468328365
+     "at": 1797507960511
     },
     "my.bonus": {
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468382001
+     "at": 1797507978729
     },
     "my.def": {
      "v": "79",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468328365
+     "at": 1797507960511
     },
     "my.form": {
      "v": "VDVE",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503186759
+     "at": 1797507978729
     },
     "my.formation": {
      "v": "4-3-3 B",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468328365
+     "at": 1797507960511
     },
     "my.gol": {
-     "v": "83",
+     "v": "84",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468328365
+     "at": 1797507960511
     },
     "my.mid": {
-     "v": "78",
+     "v": "81",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468328365
+     "at": 1797507960511
     },
     "my.objective": {
      "v": "3",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797468328365
+     "at": 1797507960511
     },
     "my.prep": {
-     "v": "RAZOÁVEL",
+     "v": "BOM",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797503153462
+     "at": 1797507975685
     },
     "my.stadium": {
      "v": "Relvado 1 • Capacidade 1 • Treino 1",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468360861
+     "at": 1797507940901
     },
     "my.stadium.cap": {
      "v": "1",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468360861
+     "at": 1797507940901
     },
     "my.stadium.pitch": {
      "v": "1",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468360861
+     "at": 1797507940901
     },
     "my.stadium.status": {
-     "v": "Relvado: 19M • Capacidade: 735K + 18h • Treino: 858K + 18h",
+     "v": "Relvado: 59M + 17h • Capacidade: 735K + 18h • Treino: 858K + 18h",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797468360861
+     "at": 1797507948634
     },
     "my.stadium.train": {
      "v": "1",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468360861
+     "at": 1797507940901
     },
     "my.strength": {
      "v": "79",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503186759
+     "at": 1797507975685
     },
     "my.value": {
-     "v": "103M",
+     "v": "108M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797468328365
+     "at": 1797507960511
     },
     "points": {
      "v": "7",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797503186759
+     "at": 1797507975685
     },
     "referee": {
      "v": "Normal",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797503186759
+     "at": 1797507975685
+    },
+    "rival.atk": {
+     "v": "85",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507825327
+    },
+    "rival.def": {
+     "v": "81",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507825327
     },
     "rival.form": {
      "v": "VEED",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797503186759
+     "at": 1797507978729
+    },
+    "rival.formation": {
+     "v": "4-3-3 A",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507807208
+    },
+    "rival.gol": {
+     "v": "89",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507825327
     },
     "rival.human": {
      "v": "Sim",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797503186759
+     "at": 1797507975685
+    },
+    "rival.loginBonus": {
+     "v": "+3%",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507978729
+    },
+    "rival.marking": {
+     "v": "À zona",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507809841
+    },
+    "rival.mid": {
+     "v": "85",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507825327
     },
     "rival.nick": {
      "v": "FalcaoSmith",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797503186759
+     "at": 1797507975685
     },
-    "rival.secretTraining": {
+    "rival.offside": {
      "v": "Sim",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797468353229
+     "at": 1797507809841
+    },
+    "rival.plan": {
+     "v": "Jogo de passe",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507809841
+    },
+    "rival.secretTraining": {
+     "v": "Não",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507975685
+    },
+    "rival.strength": {
+     "v": "84",
+     "conf": 0.9,
+     "src": "ocr",
+     "at": 1797507975685
+    },
+    "rival.tackle": {
+     "v": "Agressivo",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507807208
     },
     "rival.team": {
      "v": "Fenerbahçe",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503186759
+     "at": 1797507975685
+    },
+    "rival.trainingCamp": {
+     "v": "Não",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507807208
+    },
+    "rival.value": {
+     "v": "165M",
+     "conf": 0.85,
+     "src": "ocr",
+     "at": 1797507825327
     },
     "round": {
      "v": "5",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503186759
+     "at": 1797507975685
     },
     "roundDone": {
      "v": "4",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "roundTotal": {
      "v": "10",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797503150998
+     "at": 1797507785237
     },
     "slot.state": {
      "v": "ativo",
@@ -79186,16 +79474,16 @@
      "at": 1797168448834
     },
     "stadium": {
-     "v": "Nível 1",
+     "v": "Nível 0",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797456389172
+     "at": 1797507807208
     },
     "team": {
-     "v": "Caykur Rizespor",
+     "v": "(aykur Rizespor",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797503186759
+     "at": 1797507960511
     }
    },
    "matches": [
@@ -80920,6 +81208,10 @@
      "haraldsson": [
       100,
       100
+     ],
+     "kovacic": [
+      100,
+      100
      ]
     },
     "conflicts": {},
@@ -80931,17 +81223,30 @@
     "evidence": {
      "rival.team": {
       "Fenerbahçe": {
-       "PREGAME": 1797503186759
+       "PREGAME": 1797507978729
       }
      },
      "home": {
       "Fora": {
-       "PREGAME": 1797503186759
+       "PREGAME": 1797507978729
       }
      },
      "rival.nick": {
       "FalcaoSmith": {
-       "PREGAME": 1797503186759
+       "PREGAME": 1797507978729,
+       "SQUAD": 1797507825327
+      }
+     },
+     "rival.formation": {
+      "4-3-3 A": {
+       "REPORT": 1797507809841,
+       "SQUAD": 1797507825327
+      }
+     },
+     "rival.strength": {
+      "84": {
+       "PREGAME": 1797507975685,
+       "SQUAD": 1797507825327
       }
      }
     },
@@ -80958,7 +81263,7 @@
      "round": 5,
      "my": "VDVE",
      "rival": "VEED",
-     "at": 1797503186759
+     "at": 1797507978729
     },
     "idmig": {
      "v": 1,
@@ -83629,7 +83934,7 @@
       }
      ]
     },
-    "ledger": "[{\"t\":\"buy\",\"k\":\"bakayoko\",\"n\":\"Bakayoko\",\"at\":1797169731578,\"p\":2.5,\"est\":true,\"s\":71,\"a\":21},{\"t\":\"buy\",\"k\":\"sagnan\",\"n\":\"Sagnan\",\"at\":1797169733941,\"p\":2.1,\"est\":true,\"s\":70,\"a\":27},{\"t\":\"buy\",\"k\":\"mocsi\",\"n\":\"Mocsi\",\"at\":1797169733941,\"p\":2,\"est\":true,\"s\":70,\"a\":26},{\"t\":\"buy\",\"k\":\"ariss\",\"n\":\"Ariss\",\"at\":1797169733941,\"p\":2.5,\"est\":true,\"s\":70,\"a\":22},{\"t\":\"buy\",\"k\":\"alikulov\",\"n\":\"Alikulov\",\"at\":1797169733941,\"p\":1.7,\"est\":true,\"s\":67,\"a\":27},{\"t\":\"buy\",\"k\":\"sanuc\",\"n\":\"Sanuç\",\"at\":1797169733941,\"p\":1.5,\"est\":true,\"s\":66,\"a\":26},{\"t\":\"buy\",\"k\":\"uerdem\",\"n\":\"U.. Erdem\",\"at\":1797169738459,\"p\":6,\"est\":true,\"s\":62,\"a\":22},{\"t\":\"buy\",\"k\":\"ayan\",\"n\":\"Ayan\",\"at\":1797169738459,\"p\":0.97,\"est\":true,\"s\":50,\"a\":18},{\"t\":\"buy\",\"k\":\"fofana\",\"n\":\"Fofana\",\"at\":1797169738459,\"p\":3,\"est\":true,\"s\":76,\"a\":26},{\"t\":\"buy\",\"k\":\"gorgen\",\"n\":\"Görgen\",\"at\":1797169738459,\"p\":1.1,\"est\":true,\"s\":66,\"a\":26},{\"t\":\"buy\",\"k\":\"dogan\",\"n\":\"Doğan\",\"at\":1797169738459,\"p\":0.603,\"est\":true,\"s\":56,\"a\":22},{\"t\":\"buy\",\"k\":\"done\",\"n\":\"Döne\",\"at\":1797169738459,\"p\":0.457,\"est\":true,\"s\":50,\"a\":16},{\"t\":\"buy\",\"k\":\"douvikas\",\"n\":\"Douvikas\",\"at\":1797263117284,\"p\":14.3,\"est\":false,\"s\":81,\"a\":27},{\"t\":\"sell\",\"k\":\"ebulut\",\"n\":\"E. Bulut\",\"at\":1797263147156,\"p\":2.4,\"est\":true,\"s\":67,\"a\":24},{\"t\":\"sell\",\"k\":\"mebude\",\"n\":\"Mebude\",\"at\":1797263147156,\"p\":2.6,\"est\":true,\"s\":68,\"a\":22},{\"t\":\"sell\",\"k\":\"tosun\",\"n\":\"Tosun\",\"at\":1797263147156,\"p\":1.1,\"est\":true,\"s\":56,\"a\":17},{\"t\":\"sell\",\"k\":\"alikulov\",\"n\":\"Alikulov\",\"at\":1797336737540,\"p\":1.7,\"est\":true,\"s\":67,\"a\":27},{\"t\":\"sell\",\"k\":\"doicaru\",\"n\":\"Doicaru\",\"at\":1797336737540,\"p\":2.7,\"est\":true,\"s\":68,\"a\":19},{\"t\":\"sell\",\"k\":\"eyilmaz\",\"n\":\"E. Yilmaz\",\"at\":1797336737540,\"p\":0.755,\"est\":true,\"s\":53,\"a\":22},{\"t\":\"sell\",\"k\":\"sowe\",\"n\":\"Sowe\",\"at\":1797336891467,\"p\":2.7,\"est\":true,\"s\":70,\"a\":32},{\"t\":\"buy\",\"k\":\"trubin\",\"n\":\"Trubin\",\"at\":1797336960338,\"p\":9,\"est\":false,\"s\":81,\"a\":25},{\"t\":\"sell\",\"k\":\"diakite\",\"n\":\"Diakité\",\"at\":1797340095332,\"p\":1.6,\"est\":true,\"s\":66,\"a\":23},{\"t\":\"sell\",\"k\":\"uerdem\",\"n\":\"U.. Erdem\",\"at\":1797340095332,\"p\":1.6,\"est\":true,\"s\":62,\"a\":22},{\"t\":\"buy\",\"k\":\"pavard\",\"n\":\"Pavard\",\"at\":1797340160563,\"p\":12.7,\"est\":false,\"s\":83,\"a\":30},{\"t\":\"buy\",\"k\":\"brazhko\",\"n\":\"Brazhko\",\"at\":1797350997780,\"p\":73,\"est\":false,\"s\":75,\"a\":24},{\"t\":\"buy\",\"k\":\"olawoyinafade\",\"n\":\"Olawoyin Afa De\",\"at\":1797351010552,\"p\":2.7,\"est\":true,\"s\":70,\"a\":29},{\"t\":\"sell\",\"k\":\"ayan\",\"n\":\"Ayan\",\"at\":1797364644582,\"p\":0.97,\"est\":true,\"s\":50,\"a\":18},{\"t\":\"sell\",\"k\":\"gorgen\",\"n\":\"Görgen\",\"at\":1797364644582,\"p\":1.3,\"est\":true,\"s\":67,\"a\":26},{\"t\":\"sell\",\"k\":\"ariss\",\"n\":\"Ariss\",\"at\":1797367946950,\"p\":2.5,\"est\":true,\"s\":70,\"a\":22},{\"t\":\"buy\",\"k\":\"murillo\",\"n\":\"Murillo\",\"at\":1797367994517,\"p\":11.8,\"est\":false,\"s\":83,\"a\":24},{\"t\":\"buy\",\"k\":\"sahinalader\",\"n\":\"Şahin Ala Der\",\"at\":1797368002487,\"p\":3.3,\"est\":true,\"s\":73,\"a\":26},{\"t\":\"sell\",\"k\":\"dogan\",\"n\":\"Doğan\",\"at\":1797422775799,\"p\":0.603,\"est\":true,\"s\":56,\"a\":22},{\"t\":\"sell\",\"k\":\"sanuc\",\"n\":\"Sanuç\",\"at\":1797422775799,\"p\":1.5,\"est\":true,\"s\":66,\"a\":26},{\"t\":\"sell\",\"k\":\"antalyal\",\"n\":\"Antalyalı\",\"at\":1797456430313,\"p\":1.5,\"est\":true,\"s\":67,\"a\":31},{\"t\":\"buy\",\"k\":\"haraldsson\",\"n\":\"Haraldsson\",\"at\":1797456472944,\"p\":10.6,\"est\":false,\"s\":79,\"a\":23}]",
+    "ledger": "[{\"t\":\"buy\",\"k\":\"bakayoko\",\"n\":\"Bakayoko\",\"at\":1797169731578,\"p\":2.5,\"est\":true,\"s\":71,\"a\":21},{\"t\":\"buy\",\"k\":\"sagnan\",\"n\":\"Sagnan\",\"at\":1797169733941,\"p\":2.1,\"est\":true,\"s\":70,\"a\":27},{\"t\":\"buy\",\"k\":\"mocsi\",\"n\":\"Mocsi\",\"at\":1797169733941,\"p\":2,\"est\":true,\"s\":70,\"a\":26},{\"t\":\"buy\",\"k\":\"ariss\",\"n\":\"Ariss\",\"at\":1797169733941,\"p\":2.5,\"est\":true,\"s\":70,\"a\":22},{\"t\":\"buy\",\"k\":\"alikulov\",\"n\":\"Alikulov\",\"at\":1797169733941,\"p\":1.7,\"est\":true,\"s\":67,\"a\":27},{\"t\":\"buy\",\"k\":\"sanuc\",\"n\":\"Sanuç\",\"at\":1797169733941,\"p\":1.5,\"est\":true,\"s\":66,\"a\":26},{\"t\":\"buy\",\"k\":\"uerdem\",\"n\":\"U.. Erdem\",\"at\":1797169738459,\"p\":6,\"est\":true,\"s\":62,\"a\":22},{\"t\":\"buy\",\"k\":\"ayan\",\"n\":\"Ayan\",\"at\":1797169738459,\"p\":0.97,\"est\":true,\"s\":50,\"a\":18},{\"t\":\"buy\",\"k\":\"fofana\",\"n\":\"Fofana\",\"at\":1797169738459,\"p\":3,\"est\":true,\"s\":76,\"a\":26},{\"t\":\"buy\",\"k\":\"gorgen\",\"n\":\"Görgen\",\"at\":1797169738459,\"p\":1.1,\"est\":true,\"s\":66,\"a\":26},{\"t\":\"buy\",\"k\":\"dogan\",\"n\":\"Doğan\",\"at\":1797169738459,\"p\":0.603,\"est\":true,\"s\":56,\"a\":22},{\"t\":\"buy\",\"k\":\"done\",\"n\":\"Döne\",\"at\":1797169738459,\"p\":0.457,\"est\":true,\"s\":50,\"a\":16},{\"t\":\"buy\",\"k\":\"douvikas\",\"n\":\"Douvikas\",\"at\":1797263117284,\"p\":14.3,\"est\":false,\"s\":81,\"a\":27},{\"t\":\"sell\",\"k\":\"ebulut\",\"n\":\"E. Bulut\",\"at\":1797263147156,\"p\":2.4,\"est\":true,\"s\":67,\"a\":24},{\"t\":\"sell\",\"k\":\"mebude\",\"n\":\"Mebude\",\"at\":1797263147156,\"p\":2.6,\"est\":true,\"s\":68,\"a\":22},{\"t\":\"sell\",\"k\":\"tosun\",\"n\":\"Tosun\",\"at\":1797263147156,\"p\":1.1,\"est\":true,\"s\":56,\"a\":17},{\"t\":\"sell\",\"k\":\"alikulov\",\"n\":\"Alikulov\",\"at\":1797336737540,\"p\":1.7,\"est\":true,\"s\":67,\"a\":27},{\"t\":\"sell\",\"k\":\"doicaru\",\"n\":\"Doicaru\",\"at\":1797336737540,\"p\":2.7,\"est\":true,\"s\":68,\"a\":19},{\"t\":\"sell\",\"k\":\"eyilmaz\",\"n\":\"E. Yilmaz\",\"at\":1797336737540,\"p\":0.755,\"est\":true,\"s\":53,\"a\":22},{\"t\":\"sell\",\"k\":\"sowe\",\"n\":\"Sowe\",\"at\":1797336891467,\"p\":2.7,\"est\":true,\"s\":70,\"a\":32},{\"t\":\"buy\",\"k\":\"trubin\",\"n\":\"Trubin\",\"at\":1797336960338,\"p\":9,\"est\":false,\"s\":81,\"a\":25},{\"t\":\"sell\",\"k\":\"diakite\",\"n\":\"Diakité\",\"at\":1797340095332,\"p\":1.6,\"est\":true,\"s\":66,\"a\":23},{\"t\":\"sell\",\"k\":\"uerdem\",\"n\":\"U.. Erdem\",\"at\":1797340095332,\"p\":1.6,\"est\":true,\"s\":62,\"a\":22},{\"t\":\"buy\",\"k\":\"pavard\",\"n\":\"Pavard\",\"at\":1797340160563,\"p\":12.7,\"est\":false,\"s\":83,\"a\":30},{\"t\":\"buy\",\"k\":\"brazhko\",\"n\":\"Brazhko\",\"at\":1797350997780,\"p\":73,\"est\":false,\"s\":75,\"a\":24},{\"t\":\"buy\",\"k\":\"olawoyinafade\",\"n\":\"Olawoyin Afa De\",\"at\":1797351010552,\"p\":2.7,\"est\":true,\"s\":70,\"a\":29},{\"t\":\"sell\",\"k\":\"ayan\",\"n\":\"Ayan\",\"at\":1797364644582,\"p\":0.97,\"est\":true,\"s\":50,\"a\":18},{\"t\":\"sell\",\"k\":\"gorgen\",\"n\":\"Görgen\",\"at\":1797364644582,\"p\":1.3,\"est\":true,\"s\":67,\"a\":26},{\"t\":\"sell\",\"k\":\"ariss\",\"n\":\"Ariss\",\"at\":1797367946950,\"p\":2.5,\"est\":true,\"s\":70,\"a\":22},{\"t\":\"buy\",\"k\":\"murillo\",\"n\":\"Murillo\",\"at\":1797367994517,\"p\":11.8,\"est\":false,\"s\":83,\"a\":24},{\"t\":\"buy\",\"k\":\"sahinalader\",\"n\":\"Şahin Ala Der\",\"at\":1797368002487,\"p\":3.3,\"est\":true,\"s\":73,\"a\":26},{\"t\":\"sell\",\"k\":\"dogan\",\"n\":\"Doğan\",\"at\":1797422775799,\"p\":0.603,\"est\":true,\"s\":56,\"a\":22},{\"t\":\"sell\",\"k\":\"sanuc\",\"n\":\"Sanuç\",\"at\":1797422775799,\"p\":1.5,\"est\":true,\"s\":66,\"a\":26},{\"t\":\"sell\",\"k\":\"antalyal\",\"n\":\"Antalyalı\",\"at\":1797456430313,\"p\":1.5,\"est\":true,\"s\":67,\"a\":31},{\"t\":\"buy\",\"k\":\"haraldsson\",\"n\":\"Haraldsson\",\"at\":1797456472944,\"p\":10.6,\"est\":false,\"s\":79,\"a\":23},{\"t\":\"buy\",\"k\":\"kovacic\",\"n\":\"Kovacic\",\"at\":1797507885177,\"p\":17.8,\"est\":false,\"s\":85,\"a\":32},{\"t\":\"sell\",\"k\":\"olawoyin\",\"n\":\"Olawoyin\",\"at\":1797507891872,\"p\":3.1,\"est\":true,\"s\":71,\"a\":29},{\"t\":\"sell\",\"k\":\"sahin\",\"n\":\"Şahin\",\"at\":1797507891872,\"p\":3.3,\"est\":true,\"s\":73,\"a\":26},{\"t\":\"sell\",\"k\":\"varesanovic\",\"n\":\"Varesanovic\",\"at\":1797507891872,\"p\":2.1,\"est\":true,\"s\":68,\"a\":25}]",
     "lesson": {
      "round": 3,
      "at": 1797437129560,
@@ -83676,7 +83981,17 @@
       {
        "at": 1797549360000,
        "n": 4,
-       "ts": 1797503186759
+       "ts": 1797507978729
+      },
+      {
+       "at": 1797513360000,
+       "n": 3,
+       "ts": 1797507823075
+      },
+      {
+       "at": 1797547560000,
+       "n": 1,
+       "ts": 1797507975685
       }
      ]
     },
@@ -84401,7 +84716,12 @@
      "abdullahi": "q:232|UklGRqgDAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCBqAQAAkAgAnQEqMAAgAD4lDIVCIYarfwAGAJEtABOmUJBZ9N\/En9M95L+wD2AP0AwAD9QDmIIIb\/ywy0G\/XFuH\/+qrw6AmxNPGhRd6xF14GEQA\/vdw\/8WH\/I0rmfjfplnuIv6RSPhy6+0JZqBhuerr\/8ePCmz5pqTm9SzRCfroPiOH3b\/7o0maC5NP6XjwoJQS1UBQScbw1FOO3c8Nt5133W\/4sPlG9aP\/qbnN+4\/\/4a1wvwX3U1AbHggLB9I5L\/AryotgJBiTqddpvm\/e9w6\/7qgh8Gz4r0PW4L4wGGrX+kJ\/88H\/1eXr\/GL\/+\/\/zRfMNE2HTiP1qbnajfnzMsjOaYdSpChQPWJcNh\/aDq\/WKKv6wbsVHa0rIduHPSOxH+CH\/+Dx90eU5z3gVfgvjVSxxeS8T7Kf\/ys86BuiP\/J13\/9\/9zV5r+v+P\/8UD+U3+O372gEqqdZ\/G+IeAeNbUACjj3P+2\/SQiV\/1TkYeoAAA=",
      "boutobba": "q:207|UklGRsIDAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCEAQAAcAoAnQEqMAAgAD4lDoVCIYarfwAGAJEtQBOnKC\/M+dosPxT8QPyO5JvuB+wGVINNYYD9Jf2Z9nTJAJNAjgC6IKZA2Cr+7DLRHMU6C+Kadk0EUuVQ\/5GDKTcm69gA\/u5v\/zoP+h1xP\/\/gz95EWHPpUCrAOa5zMQvGnCFoQ6D5nJCrbblBDQElrJV2RaI5jVtFuwQ5iczPF\/FRlcECbsGesLKzl5CqiDHeDZnQVQv6UlS7h6geviHzFjmhHJ+uf7szif4dztDBdhdnyIQjbup3uCu9ql2HL4r\/o2fpYNO0sLeHzLN5QHmev\/b\/4XeNXBo+Dl1X\/wYa5YIoQlhZNaq9p1\/VIv\/icP+2H\/9JqX8uL629GjZdWzd\/XNxhE1C5WLUbOqD8yOGvzk\/Xhgv6Q\/LjyFfwgef\/HNP3jnT21mVMHQKBrJhQMHiR9JW3ea5yPH+2y\/yjK3mvqgMz+ZZ2K817jT4132A\/RfCOToTBydCGT6wjLB+\/b3xgW1Gf3w7IXAXrnOAAAA==",
      "begraoui": "q:176|UklGRhAEAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCDSAQAA8A0AnQEqMAAgAD4pEIZCIaEKrgMADAFCWwAqSdQu1+AfjX+EvSd6od5P2MyuXhv\/D\/ar7xuJA4AH6W\/27\/Aex3\/mdUA9AD9Y\/Sl\/YD4XvJZQyBUgGwNf1U0nHEnD7tTHT+Rjj8x\/u8xLhbm4zlieJAret09EKA34AP79UP\/l6f86CNev4mFfd3jHDoDIL1RW2gH0wRf\/WVCQs+UcdppenupCtf\/92UzeKI8dcN8UN9RkSHXlV3SVIkpQAmFzqVQ6uTuSMfRh0KA3xr\/YNlbUCyfuGLD6Y5IhKH2lXNH\/oXfTUM1zwx2nTNtbCIv9fwzB3htiOfq5\/9vSiG\/A\/ybfLndlA5tn+T2XGz2NClvH037NVJK7b\/ClPiBbe5M5LC27\/F6ENt3g5OLNk2hnjcJ47L8QJ\/\/Hj\/yGt\/f7X8m3lMIA\/g1yPrU4DnRAyeXY4ey44aEbjWEnu2P\/4kcCBT1JfuJ\/x0CG3xQ6u6l\/qX7Fk079oZKI+qBcM136HGxy9F2TR5PK2uXv\/xMP+43pSEfPL9\/WcFv\/+MUk+fzI9L\/mEs\/2lvYhIBxVs1aQnhfRTM2bIZ\/1OLoefpO\/wH+kwLd5FjrimisuxIR9UgQsrQ5N5PNYAA==",
-     "haraldsson": "q:437|UklGRiYFAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCDoAgAA8BQAnQEqMAAgAD4pEIZCIaEKqwAMAUJbACdMvs6D6T+JvLp7ndpf1r1gDzBOM\/61+RX8A91f9N\/CXpVfsA7jvmA\/gH85\/w39d9mDqAP0z6yD0AP1u9M\/9jvhE\/bj9tPZM\/8N0r\/Br9juZVyQTx38cPMA\/ADek\/JnnAXw7+c\/kl4gHEn6wB\/G\/8P\/HfNg5hz+S\/4r9TBEl6693TlxFl5h5veKG3PJig+mH3NKhDjfYgAA\/uvHI0WpKXga5Zj0Kofuh\/8en1AX\/Ir0v6EpA0bCArBPznXxbDpv+O0ibLFQx92sx\/ALWYD+A7mJ+w9XJP\/7ByhiFBpSXlMAx3\/2z6DUb+iscVAy\/\/lDSafbv\/hJgC+1yaeBtxmlzeiN+XLgQzqB24IsoKCty\/5m17XL1mE3B+l3gBWejNGDOKm9Ud895Xe\/iF14cpuIJEnyRhP5zZTMrSJxyjxBl5L6r\/9\/bgkwCbJGC0cGCRd2FSWNM3L5rCBcihJ4Xg3nuuSr8aY4ZOHlQzf\/1k5t\/zuV\/\/JtvmLh+rG6GWv7nYcTQwLqQoVYJZwod2PnifBi32JZgxLvqqxs\/HWOFV\/rKYLlor0QTQJcFarokGpafcSD+Bxvz9\/PHJzfuGM7YPFT7R8Z4Mvgjq9AxQuXNqlgMc3DbyactdnBvNx+fmCjN+H05i6LfkE4zDapjX\/vrZCmav\/8ViQ+rgfEz7TJFtzwgNIf88\/yB\/eJ\/ae61Z7bBtozBrbwUVp9j9VpzfpPGbPxbm30Lr\/\/uCs8Cn\/9lgj4IF94\/VNgpyCeU2jmad\/z6F1SqG0tmczRqfM0bkzmP78Jp9qHyGzvUAwM8vgM7k2mpsnI+vpPUJMIF0BcWqzrxGrPPaRrYyFsCgcQnS5IvJx+jmFIhBm0ey5iqNGqyiD\/2JOWv+tZLwOrAjcAc5q43721z4IA\/V\/+xxc2D5\/nqj8cA77jG3\/9EoAZLdOPL9bcuTwnd0RpGoxv4\/wz6qfsAAAA"
+     "haraldsson": "q:437|UklGRiYFAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCDoAgAA8BQAnQEqMAAgAD4pEIZCIaEKqwAMAUJbACdMvs6D6T+JvLp7ndpf1r1gDzBOM\/61+RX8A91f9N\/CXpVfsA7jvmA\/gH85\/w39d9mDqAP0z6yD0AP1u9M\/9jvhE\/bj9tPZM\/8N0r\/Br9juZVyQTx38cPMA\/ADek\/JnnAXw7+c\/kl4gHEn6wB\/G\/8P\/HfNg5hz+S\/4r9TBEl6693TlxFl5h5veKG3PJig+mH3NKhDjfYgAA\/uvHI0WpKXga5Zj0Kofuh\/8en1AX\/Ir0v6EpA0bCArBPznXxbDpv+O0ibLFQx92sx\/ALWYD+A7mJ+w9XJP\/7ByhiFBpSXlMAx3\/2z6DUb+iscVAy\/\/lDSafbv\/hJgC+1yaeBtxmlzeiN+XLgQzqB24IsoKCty\/5m17XL1mE3B+l3gBWejNGDOKm9Ud895Xe\/iF14cpuIJEnyRhP5zZTMrSJxyjxBl5L6r\/9\/bgkwCbJGC0cGCRd2FSWNM3L5rCBcihJ4Xg3nuuSr8aY4ZOHlQzf\/1k5t\/zuV\/\/JtvmLh+rG6GWv7nYcTQwLqQoVYJZwod2PnifBi32JZgxLvqqxs\/HWOFV\/rKYLlor0QTQJcFarokGpafcSD+Bxvz9\/PHJzfuGM7YPFT7R8Z4Mvgjq9AxQuXNqlgMc3DbyactdnBvNx+fmCjN+H05i6LfkE4zDapjX\/vrZCmav\/8ViQ+rgfEz7TJFtzwgNIf88\/yB\/eJ\/ae61Z7bBtozBrbwUVp9j9VpzfpPGbPxbm30Lr\/\/uCs8Cn\/9lgj4IF94\/VNgpyCeU2jmad\/z6F1SqG0tmczRqfM0bkzmP78Jp9qHyGzvUAwM8vgM7k2mpsnI+vpPUJMIF0BcWqzrxGrPPaRrYyFsCgcQnS5IvJx+jmFIhBm0ey5iqNGqyiD\/2JOWv+tZLwOrAjcAc5q43721z4IA\/V\/+xxc2D5\/nqj8cA77jG3\/9EoAZLdOPL9bcuTwnd0RpGoxv4\/wz6qfsAAAA",
+     "diaz": "q:177|UklGRooDAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCBMAQAAUAkAnQEqMAAgAD4lDoVCIYapAAYAkS1AF2cxvwA6pSw\/O\/wa3AGSX8sX5L2O4CB\/gPVg\/YDWK\/QA\/WYj4DZACFfuF65a07V9bDDR4CgLzG+gATQA\/v+HY1aBDsnnuTke8GYJaCQblTR2D7PQEQ27RM\/Qn2YqPcPjE\/\/7+wVHf4cVg5boxA6Ld3CuC8Rs8BVlVLYFP8OVilRCmGa0ua\/99A9vFbeCU6VkspReGfIh3O2lgDMUuFT5NGBTFCydurWkq5Y\/+5s\/+ubtw\/\/JtYNwWHUgoTEe2BkEwX+5ov+oR\/dg3hvvvHuCHd+4\/MtdK8l6HOz6\/IrsQ5UjTVnf60YtjlzjM8\/15oV07df1bt\/dbLxpcB\/cAhTgPg88H\/mZMz\/x2Rvj0e0PNVZhMZv\/lVv8rX++zuw0O9BI\/8R97G4uCByWBMpIWEoLtYqOAAA=",
+     "lukaku": "q:219|UklGRsADAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCCAQAA0AoAnQEqMAAgAD4lDoVCIYapAAYAkSzAGVx2LwD8AP2A44PsB+zOU7tLf3T8VfkBnAP4B\/MP7H7RmQAeU5+tx4AEEW\/278oOwAYYgam8nKwbGYMT6av0YTKcOKWQt4AA\/ub\/\/rdn\/ZUP9mBN\/7Dr\/71P9cnAGDg\/HKPGam6UWNIcckShi3Es1cPJDbFtMpC7fq\/\/ejvX3l8ekHr2BzrIYSGnRYiaa3oxBl5uMgznJO7APr4A\/\/8Olw4NV8mSerF61\/4M4\/yam8pCA\/i7\/FgNvZPpSAxPbj44GLrvTB1QJevrNLDPrV4e6C3ZmtVCZKMTp\/q\/4ueSTf5O6LbGpTSh5bb\/iZ1\/k7oR+fmr9iN6f+gj\/63\/v7+T\/\/EdZ7Kspb8ueGHoiDaoO1u2+PCxpWWn9gh\/H5FnzfZlGuGu8tP\/xozeqn4UkjU3DFzrE1TOlsSLqzkbP1h\/\/55USimnBWn\/uSW2r\/3XaeZran0SVsfHLyy5aOSA962\/otZOCRdPvXQRoAA=",
+     "greenwood": "q:242|UklGRnAEAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCAyAgAAcBAAnQEqMAAgAD4pEodCoaEKqgAMAUJbACxHscAn7XxY24XdXJQ+Wj8z+QH8A9jPnM9wX+s3r\/+gDySesz9AD9mfTI9lX9lfSjuW\/4MWKH9EyUn8Zswf\/ePw51GbWAP47\/gONS9R\/+b\/6zrV+hKrofPYo2PU3EKsEkl9sO9+ipso2a3Y52XEGVlXxoAA\/v\/+ej9UXjj\/+4wEcxKaL\/+9szotP\/0sOTZsfVW4\/XkhF2n+JcGoIM878DDf53\/iJpLof1cl+\/R55VxsFpgkl+o7+\/GPpZNltZRPGkHxVBadYJ69M\/edMCTpfvqh0GVLankRJ7RloErQfcsfSyf8n6rlQz4CI3yXPWbG6oQfIu4Rb6Zj6ECvD3YOcrVRQ8pLjKQ2PTCk2NUUs29O3jb9\/LvvP5jJPaOO2\/Oeb+lhwvf+zZQiof\/j5B4MGCHE83jJmd\/80+cM3xRYvCoIPeuj3CJ7293ITPuislUAptPrzfE0o29WbC5rfoZni+zjHzOeh\/kGBZEdOm0JT+JT\/89\/jilth7k53liP6WGkl9iA+xv1bP0xjpra+vsZSYJ8kUcoIP4YmHxIoLSXpUVis1tkBR1wD40veg9l7UWWJvqPcaiBJ3yA4s4FaVuyVT8gHSfXJpGP+JPL2PGCXZW4luz53R5xv0k3QxrX9sQuGT4GRuY8tfL2AtITLMo9lozHCHDgAVuMHTRQtztHmBCNuSaSMFFCWghZC1S+TfKBxhqi8DQcMosAAA==",
+     "akturkoglu": "q:243|UklGRroEAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCB8AgAAsA8AnQEqMAAgAD4pEIZCIaEMBVaqDAFCWwAnTKEen+c\/iTzePAJg1yZ6QH2zeiBugP0l\/1XtDf03oK+sr9AD9gPS0\/bH4VP2W\/U32t3jj+05KT+M2YQ\/s1NAcvHUD\/iP86\/x+8zFaQiuQjOgkJkiyqcmLU4Sn6Cwozsh0Oazg7bBR5p+G6AA\/vxDeHk1bP2sWNh8AZ3DiRRBxcTfs+8\/81jquTDnFPoTk\/90Zr\/+jz04q7fSW7TwCI3sZXWHIR9jH8sW2LCAyWxiGKqc\/87rsrfIG6YP\/Y7KKoNHD3Bh8LSr\/9QaqevbeWdd2n59vXbF90abTeUT+NOpvGl9Tjm\/JacwGp\/S1OnD2VGGOrY6H\/zdPxDyLvSpEfXYl42O\/\/hfT1oKc\/zbhuXnFYb4kfvQqtcx+QatZOPFJBZZMfa8TWMDJmS9EC4dODocE3obHKooLm0CL0H7kAqtEACtojwQhf64f29iqGL+Tb8ud3h3t7aZklSIIqtQPELQxFgR7iL0IjObmt\/OXQue6tGQWGrjsf+anlz3JqmEu6\/csuCAfWYGmIpRdTW7KHMJA3a9o7UWdI7xN\/19FWLx1NrvkfP+UnPpqDNd\/Yp2N\/KreR+XLa8odPXzp36hn\/a4M24XKIMMI2OtdzHwpcCwvf\/+H134YWT+tPJYmRn2LKFiAo6z\/mi6NxH+b+NWd3FHk1+3i4oag63rj7d9TMJdIFQHJd1T9R2tMrMT1xxuV1bDwKlWEGl3bdW0DqZy34\/HplEjUltrcty+jfdg59ebW50OqaC0e4vT1mo5aww9ygL\/9OFX+q0f\/lxh\/4I5D9dqiys7lKDVFUgOPV+m79N3fkAA",
+     "kovacic": "q:365|UklGRiIFAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCDkAgAAEBQAnQEqMAAgAD4pEIdCoaEKrgIADAFCWwAnTM9s3+ofjp+FfR27W9ydoRIFmge4\/\/D+wDOEfwj+of4z\/K+9L6APJA6wD0AP1V9Lb9dvhF\/bL0anjmeu\/jd+MGoA\/nv4oflHnEHzL+xfkVqI\/47a6L\/FeiH\/SeXH5a\/5PuC\/xL+df4T+k\/u2jnQyMfBJcv\/hH88Zii0oRP0z\/Xyoqc9cwYk+\/cVTDlz\/AAD+\/U92SbjBT4rwRkVPQTvMeoWajzMfGRkRcllZIX1nYDRbxDF5f\/WizXk6NTYuc++Mq8f6BTf\/4E6r\/smr\/dz1m+YxsbbMJd\/8tMflBJWXCT+cbs3seQd99RtblVnfWNP1P9azo\/uNhwDezFLRFHr6c+3Iy5+aJGv93ZMw9\/YJPmHbSgJ\/vJsWQTo9KUvf\/wCfU6U8QQecCUpLL+WAjC7K5pcE\/myt42KwZwW3vnXW9nS8XOVh+oZva3hWCppjt956S242d0oacU8zafV1fH\/I8pH9f\/u7OrWi4JwvcDVI3ArZl94F+Wj69xEv0APJ+ei6Dt8HmRVYDItjmtV\/1n\/OT7P7YYJrHvwwSHpMq1N8eYm2F+5hcywWvH2YBueZU5XbWOmq6sJUb33ZFyYTAK\/PqtK+lzue5l5v8T\/zufv\/yFLe4r4jD49039JSww\/1BHwn4ICONrXreXFLajWp5cQuQPtQ6x\/\/hhNK2PDIIFzw5l04Yjr9UQtkT3fIFFu7CDxgLMp4srSs1JbmylO5Ob\/Ied\/\/3WfSQjR0Hn9tT3kcckoX04f\/3fSgQpTUgH\/vhXsW5uNew15p7\/sGkk9a4z+wEgLBRz0Y4aVMQ++1BEyarX\/+rcF4TxucFmoNmsO2DKOpj7vTAZ9dwI\/aAD1kDssaoqsrJ8YM9RER5Sg2Yjx35N3Yb4S8DMoyxksUHaiQhygR8\/In9kSIKoRgUHL\/\/WPmZawIb\/CNQ\/Uojfor33Ph1Q9SZ+f4mDYgAAA="
     },
     "nations": {
      "kelman": "BBRBBRWWW",
@@ -84542,7 +84862,7 @@
      "schar": "WRRWRWWRR",
      "karazor": "WRRWRWWRR",
      "mihaila": "WBYWBYWBY",
-     "kutucu": "WRRWRWWRR",
+     "kutucu": "RRRRRRRRR",
      "borrelli": "WGWWGWWGW",
      "sowe": "WRRWBBWOO",
      "mebude": "WLLWWWWLL",
@@ -84558,7 +84878,7 @@
      "eyilmaz": "WRRWRWWRR",
      "pala": "WRRWRWWRR",
      "sahin": "WRRWRWWRR",
-     "bakayoko": "WWWWBWWBW",
+     "bakayoko": "WBRWBWWWW",
      "sagnan": "WGYWGYWGY",
      "mocsi": "WRRWWWWBB",
      "ariss": "WRRWRWWRR",
@@ -84573,13 +84893,14 @@
      "douvikas": "WWWWWRWWW",
      "samardzit": "WRRWRBWWW",
      "trubin": "WLLWLLWYY",
-     "pavard": "WWWWBWWBW",
+     "pavard": "WBRWBWWWW",
      "brazhko": "WLLWLLWYY",
      "olawoyinafade": "LLLLLLLLL",
      "murillo": "WGGWYBWGG",
      "sahinalader": "WRRWRWWRR",
      "varesanovicmurillo": "LLLLLLLLL",
-     "haraldsson": "WWBWRWWBB"
+     "haraldsson": "WWBWRWWBB",
+     "kovacic": "WRRWWWWBB"
     },
     "natiso2": {
      "acuello": "ar",
@@ -85055,7 +85376,12 @@
      "abdullahi": "ng",
      "boutobba": "fr",
      "begraoui": "ma",
-     "haraldsson": "is"
+     "haraldsson": "is",
+     "diaz": "co",
+     "lukaku": "be",
+     "greenwood": "gb-eng",
+     "akturkoglu": "tr",
+     "kovacic": "hr"
     },
     "natreps": {
      "reps": [
@@ -85142,7 +85468,8 @@
       "BLLLBBLLL",
       "BGPBGPBGP",
       "LBWLBWLWW",
-      "LLGLGBLLG"
+      "LLGLGBLLG",
+      "BWWWBBWWW"
      ]
     },
     "natrich": {
@@ -85261,24 +85588,24 @@
      "boga": "fffffffee6ceffcd9effcd9dffe7d1fffffffffffface2d0ffffffffcb9bff9737ff9737ffcea2ffffffffffff57c19effffffffc897ff912fff912fffcc9effffffffffff53bd98ffffffffc394ff8829ff8829ffc89bffffffffffff50b892fffffff6bb90fb7e22fb7e22fbc196fbfbfbfbfbfb4eb089",
      "schar": "ffffffeca19ced4238ed4239ed4238ed4239ed4239ed4238fffffff59b97eb382feb3830eb382ffad1cef59b96eb382ffffffff49793ea3028ed4a43f6a29efde9e8fad0cef27c77fffffff39591e82b23eb443df39894fce7e6f9cbc9ef736efffffff1928ee6251fe6251fe6251ff2938fed6c68e6251f",
      "karazor": "fffffff7a1a0f84240f84240f84240f84240f84240f84240fffffffb9c9bf73a38f96d6cfa7b79f84f4df73a38f73a38fffffffb9998f73634fba7a6f73331f63230fa8d8cf73331fffffffa9695f62e2cfcc3c3f62d2bf62d2bf9807ff62d2bfffffff79392f52927f64341f86a69f52b29f52927f52927",
-     "mihaila": "ffffff98a4c5314a91304a909f9f65ffe741ffe741ec6f3fffffff949fc22940852940859c9a5affe437ffe437ea6735ffffff909cbe22397e22387e999554ffe230ffe22fe9612effffff8e98bb1d32771d327797914dffe02affe02ae75d29ffffff8c95b61a2c6f1a2c6f948c46ffdd25ffdd25e45824",
-     "kutucu": "fffffffdcfcffba09ffba09ffba09ffba09ffba09ffba09ffffffffb9e9df83d3bf73d3bf84c4af83d3bf83d3bf83d3bfffffffb9a99f63735fba4a4f73b39f8514ff97170f73533fffffffa9695f62d2bfcbdbdf62f2df6302ef86463f62d2bfffffff19291f12725f12d2bf3504ef12625f12725f12725",
-     "borrelli": "ffffffb5dccb3c9f773c9f7793beabd8d8d8d8d8d8cc8082ffffff87cdae0f9c5d0f9c5d93d1b4ffffffffffffea7073ffffff85cbaa0c98560c985691cfb1ffffffffffffe96b6effffff84c8a70a914f0a914f90cdaeffffffffffffe7676affffff83c3a30888470888478fc8aaffffffffffffe46365",
+     "mihaila": "ffffffafb7cd293f79293f79818255cdbb37cdbb37bf5b35ffffff94a0c22a42862a42869c9a5bffe437ffe437ea6837ffffff909cbe22397e22397e999654ffe331ffe331e9622fffffff8e99bc1d33781d337897924effe12bffe12be75d2affffff8c96b71a2c6f1a2d6f958c47ffdd25ffdd25e45825",
+     "kutucu": "f24341f84341f84341f84341f84341f84341f84341f84341f73a38f73a38fb9998f96a68f73a38f73a38f73a38f73a38f73331fb9c9bf74644f73331f86867f85857f73331f73331f62d2cfa9695f85b59f62d2cf8605ef75251f62d2bf62d2cf22826f52826f86968f64d4bf52927f52927f52927f52927",
+     "borrelli": "ffffffa4d3bf108c59108c597bb19ad1d1d1d1d1d1c26467ffffff87cdae0f9c5d0f9c5c93d1b4ffffffffffffea7073ffffff85cbaa0c97560c975691cfb1ffffffffffffe96b6effffff84c7a60a904e0a904e90ccaeffffffffffffe7676affffff83c3a20888470888478ec8aaffffffffffffe46365",
      "sowe": "fffffff09d9de33b3be33b3be33b3be33b3be33b3be33b3bfffffff09c9ce23a3ae23a3ae23a3ae23a3ae23a3ae23a3affffffa7adce505b9d505b9d505b9d505b9d505b9d505b9dffffffc5c9dd8c94bc8c94bc8c94bc8c94bc8c94bc8c94bcffffff95b2942d692c2d692c2d692c2d692c2d692c2d692c",
      "mebude": "fffffff2f2f2deeaf03f9ad4007ac9007ac9007ac90d80cbffffff7fb8e672aee2fefefea6cded0573ce1279d0cee4f5ffffff7fb5e4006bca3287d4c3daf2e7f0fafefeff89b8e6ffffff7fb1e20064c61e76cdbad5eff6f9fdffffff76abe0ffffffa9c8e991b8e4d5e2f379a7dd0b61c31a6bc69dbee6",
      "doicaru": "ffffff97a3c42e468b2e468b9e9d60ffe53cffe53ceb6d3cffffff939fc1283f84283f849b995affe436ffe436ea6635ffffff909bbe21387d21377d999553ffe22fffe22ee9612effffff8e98bb1d32771d327796914cffe029ffe029e75c29ffffff8b95b5192c6e192c6e948c45fedc24fedc24e35723",
      "ebulut": "fffffff3a2a1f84442f84442f84442f84442f84442f84442fffffffb9d9cf73b39f96a69fa8887f84b49f73b39f73b39fffffffb9998f63634fbb2b1f73331f63331fa908ff73331fffffffa9695f62f2efcc1c1f62d2cf62d2bf98888f62d2bfffffff89392f52927f64948f86d6bf52d2bf52927f52927",
      "tosun": "fffffff5a1a0f84341f84341f84341f84341f84341f84341fffffffb9c9bf73a38f96b6afa8281f84f4ef73a38f73a38fffffffb9998f73634fbababf73331f63230fa8e8cf73331fffffffa9695f62f2dfcc3c2f62d2cf62d2bf98382f62d2bfffffff79392f52927f64644f86d6bf52b29f52927f52927",
-     "laci": "ffffffecbebec14f4fc14f4fc14f4fc14f4fc14f4fc14f4ffffffff19b9be33738e33738a128289926267c2020d33334fffffff09798e23031e23031541313090809090808c1292affffffef9495e02a2be02a2b8b1a1b250a0a621414b62223ffffffed9292dc2525dc2525d32324971a1aae1d1dd02323",
+     "laci": "fffffff0c3c3d1696ad1696ad1696ad1696ad1696ad1696afffffff19b9be33738e33738ae2b2cae2a2b882223ce3233fffffff09797e22f30e22f305513130e08081a0a0ab92728ffffffef9393df2828df2828bc2223460f0f661313b82122ffffffe28f90cc2021cc2021cc2021b31d1ebf1e1fcc2021",
      "olawoyin": "ffffff9dd0bf00835900835973ad99d1d1d1d1d1d13c997bffffff7fc8ad00925c00925c8bccb3ffffffffffff48b08affffff7fc5a9008c54008c548ac9b0ffffffffffff47ac84ffffff7fc2a600854d00854d8ac6acffffffffffff47a77fffffff7fbda2007d46007d4689c2a8ffffffffffff46a179",
-     "bozdogan": "ffffffaaaaaa0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0affffff8484840a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0afffffff39897e7312fe7312fe7312fe7312fe7312fe7312ffffffff69695ed2d2bed2d2bed2d2bed2d2bed2d2bed2d2bfffffffee992fed525fed525fed525fed525fed525fed525",
+     "bozdogan": "ffffff8888880c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0cffffff848484090909090909090909090909090909090909fffffff69897ee312fee312fee312fee312fee312fee312ffffffff59594ec2b29ec2b29ec2b29ec2b29ec2b29ec2b29fffffffded91ffde25ffde25ffde25ffde25ffde25ffde25",
      "varesanovic": "ffffffb8bbd5888eb98f8b60e0cd3be0cd3be0cd3be0cd3bffffff979dcb313d976b75b6b1a962ffe538ffe538ffe538ffffff949ac82a35922c37936d75b4aca35bffe431ffe431ffffff9197c5242f8b242f8b434d9c8289bea89d4fffe12affffff8f94c1202a83202a83202a83212a83525a9fb9ac5e",
      "antalyal": "fffffff9a09ff8413ff8413ff8413ff8413ff8413ff8413ffffffffb9c9bf73a38f9706ef96f6ef84d4cf73a38f73a38fffffffb9998f63735fba3a3f73331f63230fa8e8cf73331fffffffa9695f62e2cfcc5c4f62d2bf62d2bf97c7bf62d2bfffffff69392f42826f53d3bf76664f42a28f42826f42826",
      "diakite": "ffffff8edcad1bc35c1bc35c98d54bffe63effe63eeb6d3dffffff8bdea917be5317be5395d243ffe437ffe437ea6635ffffff88dca512ba4c12ba4c93d03cffe22fffe22fe8612effffff87d9a20fb4450fb44591cc36ffe02affe02ae75c28ffffff86d49e0dae3e0dae3e90c730ffdd25ffdd25e45724",
      "eyilmaz": "fffffff8c8c8e77f7ee77f7ee77f7ee77f7ee77f7ee77f7efffffffb9d9cf83c3af73e3cf96967f83c3af83c3af83c3afffffffb9998f73634fbaeadf73634f84c4af97675f73331fffffffa9695f62c2afbb0aff6312ff63432f7514ff62d2bffffffee9190e82524e82725e93735e82523e82524e82524",
-     "pala": "fffffffba09ff8413ff8413ff8413ff8413ff8413ff8413ffffffffb9c9bf73a38f97372f85d5cf84b49f73a38f73a38fffffffb9998f63735fb9f9ef73331f73f3dfa8f8ef73331fffffffa9695f62e2bfcc6c6f62d2bf62d2bf97372f62d2bfffffff49291f32826f33433f55f5ef32826f32826f32826",
+     "pala": "fffffff5a1a0f84341f84341f84341f84341f84341f84341fffffffb9c9bf73a38f96b6afa8281f84f4ef73a38f73a38fffffffb9998f73634fbababf73331f63230fa8e8cf73331fffffffa9695f62f2dfcc3c2f62d2cf62d2bf98382f62d2bfffffff79392f52927f64644f86d6bf52b29f52927f52927",
      "sahin": "fffffffdd0cffba09ffba09ffba09ffba09ffba09ffba09ffffffffb9e9df83d3bf73d3bf84341f83d3bf83d3bf83d3bfffffffb9a99f63735fba4a3f7413ff84d4cf9716ff73533fffffffa9695f62d2bfcc2c1f62e2cf62e2cf86b69f62d2bfffffff29291f22726f2302ef45c5af22725f22726f22726",
-     "bakayoko": "ffffffcbd2e798a4d098a4d0d1d6eaffffffffffffffc3bbffffff95a2ce2c459d2c459da1acd3ffffffffffffff8475ffffff919dcb243c97243c979ea8d1ffffffffffffff7d6effffff8f9ac71f358f1f358f9ba4cdffffffffffffff7769ffffff8c95bd1a2e841a2e84969fc6fafafafafafafa7062",
+     "bakayoko": "ffffff98a5d0314ba2314ba2a3aed5ffffffffffffff8778ffffff94a0cd2a429c2a429ca0abd3ffffffffffffff8273ffffff919dca233b96243b969da7d0ffffffffffffff7d6effffff8f9ac71f35901f35909ba5cdffffffffffffff7869ffffff8c96c11b2f871b2f8798a2cafefefefefefefe7265",
      "sagnan": "ffffff8ce0ac1ac0591ac05997d448ffe53bffe53beb6b3bffffff8bdea917bd5317be5395d243ffe436ffe436ea6635ffffff88dca512b94a12b94b93cf3bffe22fffe22fe8612effffff87d9a20fb4450fb44591cb36ffe02affe02ae65c28ffffff85d29d0dac3e0dac3e8fc630fddc25fddc25e25623",
      "mocsi": "fffffff39a9ae93635e93635e93635e93635e93635e93635fffffff49e9de93d3be93d3be93d3be93d3be93d3be93d3bfffffffffffffffffffffffffffffffffffffffffffffffffffffffdfefdfbfdfcfbfdfcfbfdfcfbfdfcfbfdfcfbfdfcffffff7fbc9a007f38007f38007f38007f38007f38007f38",
      "ariss": "fffffff7a2a0fb4441fb4440fb4441fb4441fb4441fb4440fffffffd9d9bfb3b38fb3b38fb3b38c84c3cfb3b38fb3b38fffffffd9998fb3431fb3431c447367d5e3d825d3df53531fffffffd9795fb2f2cfb2f2cfb2f2c5b633a9e4c34fb2f2cfffffff99392fa2926fa2926fa2926e63028ef2c27fa2926",
@@ -85291,15 +85618,16 @@
      "dogan": "ffffffeeacabde3f3dde3f3dde3f3dde3f3dde3f3dde3f3dfffffffb9d9cf73b39f96564fb9a99f73c3af73b39f73b39fffffffb9998f63533fcc7c6f73432f73432fa8685f73432fffffffa9695f6312ffba9a8f72e2cf7312ffa8b8af62d2cfffffff99393f52927f74c4bf75150f63836f52927f52927",
      "done": "ffffffefa6a5ed4340ed4340ed4340ed4340ed4340ed4340fffffffb9d9cf73b39f96765fb9694f7403ef73b39f73b39fffffffb9998f63533fcc3c2f73432f73432fa9190f73432fffffffa9695f6302ffbb3b2f72e2cf72f2efa8d8cf62d2cfffffff99392f52927f64b4af75a59f53432f52927f52927",
      "douvikas": "9b9fc6eeeff69b9fc89b9fc89b9fc89b9fc89b9fc89b9fc8323984dedeeb323984dddeecfafafdfafafdfafafdfafafd6d72a5e7e8f06d72a5767aab767aab767aab767aab767aaba1a4c4eff0f4a1a4c4a1a4c4a1a4c4a1a4c4a1a4c4a1a4c49295b79396b99396b99396b99396b99396b99396b99396b9",
-     "samardzit": "fffffff6c8c7e47e7de47e7de47e7de47e7de47e7de47e7dfffffff89c9bf13b38f2554cf27b3af25241f13b39f13b38ffffff9a9fc0354081967b9bf16e619d6d89354081354081ffffffa6b4d04e69a19a9e8ff1716ea3807a4e69a14e69a1fffffff3f3f3f1f1f1f1edede9bdbcefe1e1f1f1f1f1f1f1",
+     "samardzit": "fffffffbcfcef89f9ef89f9ef89f9ef89f9ef89f9ef89f9efffffff89d9cf13b39f35953f26b3bf25144f13b39f13b39ffffffa29fbd453f7a9e7b99f07963a36c87453f7a453f7affffff9faecc405d9a95918df16e6b9c7d7b405d9a405d9afffffff4f4f4f7f7f7f6efefefcdcdf4e2e2f7f7f7f7f7f7",
      "trubin": "ffffffb1c8e04b82ba4b82ba4b82ba4b82ba4b82ba4b82baffffffa3c0e44782c94682c94682c94782c94682c94682c9ffffff9fbde23f7cc63f7cc63f7cc63f7cc63f7cc63f7cc6fffffffff793ffef28ffef28ffef28ffef28ffef28ffef28fffffffef492ffeb26ffeb26ffeb26ffeb26ffeb26ffeb26",
-     "pavard": "ffffffcbd2e798a4d098a4d0d1d6eaffffffffffffffc3bbffffff95a2ce2c459d2c459da1acd3ffffffffffffff8475ffffff929ecb253d98253d989ea9d1ffffffffffffff7f6fffffff909bc92137932137939ca6cfffffffffffffff796affffff8d98c41c318a1c318a99a3cbffffffffffffff7466",
-     "brazhko": "ffffffc6d6e86d95be6d95be6d95be6d95be6d95be6d95beffffffa3c1e44883ca4883ca4883ca4883ca4883ca4883caffffffa0bee3417dc7417dc7417dc7417dc7417dc7417dc7ffffffececa2dad945dad945dad945dad945dad945dad945fffffffef592ffeb26ffeb26ffeb26ffeb26ffeb26ffeb26",
+     "pavard": "ffffff9aa6ce344fa6344fa6a5b0d8ffffffffffffff8b7bffffff95a1ce2b439d2b439da1abd3ffffffffffffff8273ffffff919dcb243b96243b969ea8d0ffffffffffffff7d6effffff8f9ac82036912036919ba5ceffffffffffffff796affffff8d97c31b30881c308999a2caffffffffffffff7365",
+     "brazhko": "ffffffcddcee8caed48caed48caed48caed48caed48caed4ffffffa3c1e44883ca4883ca4883ca4883ca4883ca4883caffffffadc6d65b8dae5b8dae5b8dae5b8dae5b8dae5b8daefffffffff694ffed2affed2affed2affed2affed2affed2afffffff3ea8ff2df22f2df22f2df22f2df22f2df22f2df22",
      "olawoyinafade": "748da55781933b76823b76825a8295748da5748da54b7c8c748da53b7581035d5d035d5d407684748da5748da5236b71748da53b737f035a5a035a5a407582748da5748da522686f748da53b717d035656035656407380748da5748da522656c748da53b6e7a0352520352523e707d728ba3728ba3216268",
-     "murillo": "ffffff88cfb1129f6212a06312a0624bad582ca55d12a062ffffff86cdad0e9b5b139c5a9fbd459193739193724aaa51ffffff85caa94ea749e9cf30b3b3724f74b05177afbead52ffffff84c7a62b9848c2c030a89e693c5bad4361b1cdc44fffffff83c0a108864508864542963c74904f5f8e4c1f8c41",
+     "murillo": "ffffff8aceb213a46713a56713a46746b15d16a56613a467ffffff86cdad0e9b5b0e9a5b8aba4798977198996d3ea753ffffff85caa945a54bd7ca34adaa734165af5479b1bdaf50ffffff84c7a63e9d45c8c12f9590672e4fa7274aa5d1c24dffffff83c2a2088746088846559c3a7c8f545f8a53248f41",
      "sahinalader": "9dafc2988d9f8c5d6f8c5d6f8c5d6f8c5d6f8c5d6f8c5d6f9dafc29b748699394b983a4c99566899394b99394b99394b9dafc29a71839835479a7e91983446984052995e709833459dafc29a6f81972f419a7e90973244973446984456972f419dafc2926c7f8e2b3d8e2b3d8e32448e2b3d8e2b3d8e2b3d",
      "varesanovicmurillo": "335c80335c801e4873204a712a51652b52652b52652b5265335c80335c801641721b45741e4870305765335965335965335c80335c801640711640711d48751c466f3158643359642848632848630a2c530a2c530a2c53113257183854274346284863284863092a52092b52092b52092b520c2e54173752",
-     "haraldsson": "ffffffc7d2e68aa2cbbfcce1f5b5af89a1ca8aa2cb8aa2cbffffff90a6ce224e9e8aa1cbf2756b204c9d224e9e224e9effffffd5bdc9ac7c93cf98a3ee5a50ab7b92ac7c93ac7c93ffffffc4cde18a9cc4c0c9dfef6a62899bc48a9cc48a9cc4ffffff8898bd1334837e8fb9e5635c113382133483133483"
+     "haraldsson": "ffffffc8d4e792a8d0c5d1e6f9bbb691a8cf92a8d092a8d0ffffff90a6ce224e9e8aa1cbf2756b204d9d224e9e224e9effffffd4bcc8a97a92ce98a3ee5b50a87a92a97a92a97a92ffffffc4cce08a99c1c0c6dcef6a618998c18a99c18a99c1ffffff8898be1335858092bce9655d113484133585133585",
+     "kovacic": "fffffffacfcef59e9df59e9df59e9df59e9df59e9df59e9dfffffff59c9beb3937eb3937d460438e777bbf795ad34b4cfffffffbe0dff8c1c0f8c1c0e8aeaff07270ec7b79f8c1c0fffffff7f7f9efeff4efeff4ebc6caf4918ff18b8aefeff4ffffff8b8eaa181f5b181f5b181f5b3d2252313166181f5b"
     },
     "old_X1792069650_mr_R10": {
      "round": 10,
@@ -89515,6 +89843,14 @@
      "olawoyin": {
       "g": 2,
       "at": 1797468349184
+     },
+     "mocsi": {
+      "g": 0,
+      "at": 1797507902147
+     },
+     "kovacic": {
+      "g": 0,
+      "at": 1797507911863
      }
     },
     "phist": {
@@ -89660,6 +89996,12 @@
        77,
        6,
        0
+      ],
+      [
+       1797507888334,
+       77,
+       6,
+       1
       ]
      ],
      "olawoyin": [
@@ -89946,6 +90288,12 @@
        78,
        3.9,
        0
+      ],
+      [
+       1797507892737,
+       78,
+       3.9,
+       1
       ]
      ],
      "gorgen": [
@@ -89996,6 +90344,12 @@
        82,
        10.3,
        1
+      ],
+      [
+       1797507833407,
+       83,
+       11.3,
+       1
       ]
      ],
      "samardzit": [
@@ -90042,6 +90396,12 @@
        83,
        6.1,
        1
+      ],
+      [
+       1797507890975,
+       84,
+       6.6,
+       0
       ]
      ],
      "pavard": [
@@ -90134,6 +90494,20 @@
        79,
        7.4,
        1
+      ],
+      [
+       1797507888334,
+       80,
+       8.3,
+       0
+      ]
+     ],
+     "kovacic": [
+      [
+       1797507885177,
+       85,
+       10.8,
+       0
       ]
      ]
     },
@@ -91143,24 +91517,31 @@
        "sell": 25.789877411078677,
        "ratio": 2.5,
        "at": 1797503156403
+      },
+      "ricci": {
+       "n": "Ricci",
+       "price": 1.7,
+       "sell": 15.219035565132259,
+       "ratio": 2.5,
+       "at": 1797507857666
       }
      },
      "done": []
     },
     "rivalsnap": {
-     "tag": "4|eyupspor",
+     "tag": "5|fenerbahce",
      "v": [
       "4-3-3 A",
       "Jogo de passe",
       "À zona",
-      "Não",
-      "Cuidadoso",
+      "Sim",
+      "Agressivo",
       "",
       "",
       ""
      ],
-     "at": 1797392856859,
-     "first": 1797392856859,
+     "at": 1797507809841,
+     "first": 1797507809841,
      "fp": true
     },
     "rp_": {
@@ -91401,6 +91782,20 @@
        "plan": "Contra-ataque",
        "marking": "À zona",
        "offside": "Não"
+      }
+     ]
+    },
+    "rp_falcaosmith": {
+     "nick": "FalcaoSmith",
+     "entries": [
+      {
+       "formation": "4-3-3 A",
+       "tackle": "Agressivo",
+       "round": 5,
+       "at": 1797507809841,
+       "plan": "Jogo de passe",
+       "marking": "À zona",
+       "offside": "Sim"
       }
      ]
     },
@@ -91690,19 +92085,19 @@
      "at": 1797468168871
     },
     "seen": {
-     "PREGAME": 1797503186759,
+     "PREGAME": 1797507978729,
      "DOCTOR": 1797169751979,
      "LAWYER": 1795651581613,
-     "PREP": 1797468266844,
-     "SQUAD": 1797468350966,
+     "PREP": 1797507953548,
+     "SQUAD": 1797507973408,
      "SPECIALISTS": 1797456542477,
      "CALENDAR": 1797456634100,
-     "STADIUM": 1797468360861,
+     "STADIUM": 1797507948634,
      "SPONSORS": 1797468320793,
      "TRAINING": 1797503184976,
-     "MARKET": 1797468263988,
+     "MARKET": 1797507956691,
      "STATS": 1792639973447,
-     "REPORT": 1797456389172,
+     "REPORT": 1797507809841,
      "RESULT": 1797468135000,
      "SCOUT": 1796389691548,
      "DEALS": 1795720619512
@@ -91818,7 +92213,10 @@
      "sanuc": 1797422775799,
      "antalyal": 1797456430313,
      "varesanovicmurillo": 1797456430313,
-     "done": 1797468342328
+     "done": 1797468342328,
+     "olawoyin": 1797507891872,
+     "sahin": 1797507891872,
+     "varesanovic": 1797507891872
     },
     "squadmiss": {},
     "squadmissat": {},
@@ -91940,45 +92338,46 @@
      "boga": 13,
      "schar": 14,
      "karazor": 2,
-     "mihaila": 37,
-     "kutucu": 41,
-     "borrelli": 43,
+     "mihaila": 47,
+     "kutucu": 48,
+     "borrelli": 51,
      "sowe": 8,
      "mebude": 1,
      "doicaru": 4,
      "ebulut": 1,
      "tosun": 1,
-     "laci": 39,
+     "laci": 44,
      "olawoyin": 41,
-     "bozdogan": 41,
+     "bozdogan": 46,
      "varesanovic": 49,
      "antalyal": 33,
      "diakite": 11,
      "eyilmaz": 6,
-     "pala": 52,
+     "pala": 59,
      "sahin": 47,
-     "bakayoko": 52,
-     "sagnan": 49,
-     "mocsi": 52,
+     "bakayoko": 59,
+     "sagnan": 56,
+     "mocsi": 59,
      "ariss": 33,
      "alikulov": 7,
      "sanuc": 49,
      "uerdem": 16,
      "ayan": 29,
-     "fofana": 36,
+     "fofana": 41,
      "gorgen": 23,
      "dogan": 24,
      "done": 23,
-     "douvikas": 27,
-     "samardzit": 35,
-     "trubin": 25,
-     "pavard": 39,
-     "brazhko": 24,
+     "douvikas": 31,
+     "samardzit": 41,
+     "trubin": 32,
+     "pavard": 47,
+     "brazhko": 29,
      "olawoyinafade": 1,
-     "murillo": 25,
+     "murillo": 32,
      "sahinalader": 1,
      "varesanovicmurillo": 1,
-     "haraldsson": 7
+     "haraldsson": 13,
+     "kovacic": 7
     },
     "squadseen": {
      "garre": 1791904399597,
@@ -92220,45 +92619,46 @@
      "boga": 1796497823254,
      "schar": 1796497833110,
      "karazor": 1796497827525,
-     "mihaila": 1797468346457,
-     "kutucu": 1797468333298,
-     "borrelli": 1797468334627,
+     "mihaila": 1797507966708,
+     "kutucu": 1797507960511,
+     "borrelli": 1797507965422,
      "sowe": 1797340087644,
      "mebude": 1797169727104,
      "doicaru": 1797263132907,
      "ebulut": 1797169727104,
      "tosun": 1797169727104,
-     "laci": 1797468350966,
+     "laci": 1797507966708,
      "olawoyin": 1797468350966,
-     "bozdogan": 1797468350966,
+     "bozdogan": 1797507968323,
      "varesanovic": 1797468350966,
      "antalyal": 1797422763460,
      "diakite": 1797336871622,
      "eyilmaz": 1797263139961,
-     "pala": 1797468345239,
+     "pala": 1797507973408,
      "sahin": 1797468345239,
-     "bakayoko": 1797468345239,
-     "sagnan": 1797468341906,
-     "mocsi": 1797468341906,
+     "bakayoko": 1797507973408,
+     "sagnan": 1797507973408,
+     "mocsi": 1797507973408,
      "ariss": 1797364642633,
      "alikulov": 1797263154929,
      "sanuc": 1797368109442,
      "uerdem": 1797336976146,
      "ayan": 1797351008116,
-     "fofana": 1797468341906,
+     "fofana": 1797507973408,
      "gorgen": 1797351008116,
      "dogan": 1797368101904,
      "done": 1797422750725,
-     "douvikas": 1797468328365,
-     "samardzit": 1797468350966,
-     "trubin": 1797468341906,
-     "pavard": 1797468350966,
-     "brazhko": 1797468350966,
+     "douvikas": 1797507960511,
+     "samardzit": 1797507966708,
+     "trubin": 1797507973408,
+     "pavard": 1797507973408,
+     "brazhko": 1797507966708,
      "olawoyinafade": 1797351010552,
-     "murillo": 1797468345239,
+     "murillo": 1797507973408,
      "sahinalader": 1797368002487,
      "varesanovicmurillo": 1797368006560,
-     "haraldsson": 1797468350966
+     "haraldsson": 1797507966708,
+     "kovacic": 1797507966708
     },
     "tacmounted": {
      "playStyle": "Jogo de passe",
@@ -92414,11 +92814,6 @@
      "sig": "4|1797462960000|4-3-3 B|Jogo de passe|Cuidadoso|À zona|Não|Atacar apenas|Manter posições|Defender atrás|P60|M60|T55"
     },
     "timers": {
-     "stad_Relvado": {
-      "at": 1797487517861,
-      "label": "obra: Relvado",
-      "fired": true
-     },
      "train_ATA": {
       "at": 1797531976668,
       "label": "treino: Anastasios Douvikas (avançados)"
@@ -92434,6 +92829,10 @@
      "train_GOL": {
       "at": 1797531984976,
       "label": "treino: Vahia Fofana (guarda-redes)"
+     },
+     "stad_Relvado": {
+      "at": 1797572688634,
+      "label": "obra: Relvado"
      }
     },
     "tlog_R3": {
@@ -94360,11 +94759,11 @@
     },
     "todolist": {
      "keys": [
-      "patroc",
+      "vendido",
       "amigavel",
       "bc"
      ],
-     "at": 1797468266844
+     "at": 1797507953548
     },
     "trainscreen": {
      "UNI": {
@@ -94435,7 +94834,7 @@
      },
      "drops": []
     },
-    "weekly": "[{\"w\":202650,\"at\":1797169738459,\"val\":67.7,\"cash\":6.3,\"xi\":72.0909090909091,\"v\":0,\"e\":0,\"d\":0},{\"w\":202651,\"at\":1797468350966,\"val\":103,\"cash\":3,\"xi\":79.36363636363636,\"v\":1,\"e\":1,\"d\":0}]",
+    "weekly": "[{\"w\":202650,\"at\":1797169738459,\"val\":67.7,\"cash\":6.3,\"xi\":72.0909090909091,\"v\":0,\"e\":0,\"d\":0},{\"w\":202651,\"at\":1797507973408,\"val\":108,\"cash\":5.1,\"xi\":80.54545454545455,\"v\":1,\"e\":1,\"d\":0}]",
     "whyalt": {
      "main": "4-3-3 B|Jogo de passe",
      "alt": {
@@ -94460,26 +94859,26 @@
      "age": 27,
      "pos": "PL",
      "cat": "ATA",
-     "str": 82,
-     "value": "10,3M",
+     "str": 83,
+     "value": "11,3M",
      "training": true,
      "forSale": false,
-     "updatedAt": 1797336620756,
-     "seenAt": 1797468328365
+     "updatedAt": 1797507833407,
+     "seenAt": 1797507960511
     },
     {
      "owner": "MY",
      "key": "kutucu",
      "name": "Kutucu",
      "age": 26,
-     "pos": "FE",
+     "pos": "EE",
      "cat": "ATA",
      "str": 75,
-     "value": "5,7M",
+     "value": "5.7M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797468333298,
-     "seenAt": 1797468333298
+     "updatedAt": 1797507960511,
+     "seenAt": 1797507960511
     },
     {
      "owner": "MY",
@@ -94489,53 +94888,53 @@
      "pos": "PL",
      "cat": "ATA",
      "str": 74,
-     "value": "5,0M",
+     "value": "5.0M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797456486810,
-     "seenAt": 1797468334627
+     "updatedAt": 1797507965422,
+     "seenAt": 1797507965422
     },
     {
      "owner": "MY",
      "key": "mihaila",
      "name": "Mihäilă",
      "age": 26,
-     "pos": "EE",
+     "pos": "FE",
      "cat": "ATA",
      "str": 73,
      "value": "4,6M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797468346457,
-     "seenAt": 1797468346457
+     "updatedAt": 1797507966708,
+     "seenAt": 1797507966708
     },
     {
      "owner": "MY",
      "key": "murillo",
      "name": "Murillo",
      "age": 24,
-     "pos": "DC",
+     "pos": "DO",
      "cat": "DEF",
      "str": 84,
-     "value": "8,5M",
+     "value": "8.5M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797468341906,
-     "seenAt": 1797468345239
+     "updatedAt": 1797507973408,
+     "seenAt": 1797507973408
     },
     {
      "owner": "MY",
      "key": "pavard",
      "name": "Pavard",
      "age": 30,
-     "pos": "DO",
+     "pos": "DC",
      "cat": "DEF",
      "str": 84,
      "value": "8,1M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797456474892,
-     "seenAt": 1797468350966
+     "updatedAt": 1797507973408,
+     "seenAt": 1797507973408
     },
     {
      "owner": "MY",
@@ -94549,35 +94948,21 @@
      "training": false,
      "forSale": false,
      "updatedAt": 1797468341906,
-     "seenAt": 1797468345239
-    },
-    {
-     "owner": "MY",
-     "key": "sahin",
-     "name": "Şahin",
-     "age": 26,
-     "pos": "DD",
-     "cat": "DEF",
-     "str": 73,
-     "value": "3,3M",
-     "training": false,
-     "forSale": true,
-     "updatedAt": 1797422757824,
-     "seenAt": 1797468345239
+     "seenAt": 1797507973408
     },
     {
      "owner": "MY",
      "key": "bakayoko",
      "name": "Bakayoko",
      "age": 21,
-     "pos": "DO",
+     "pos": "DC",
      "cat": "DEF",
      "str": 72,
      "value": "2,9M",
      "training": true,
      "forSale": false,
-     "updatedAt": 1797468340659,
-     "seenAt": 1797468345239
+     "updatedAt": 1797507970323,
+     "seenAt": 1797507973408
     },
     {
      "owner": "MY",
@@ -94589,9 +94974,9 @@
      "str": 71,
      "value": "2,3M",
      "training": false,
-     "forSale": false,
-     "updatedAt": 1797468341906,
-     "seenAt": 1797468341906
+     "forSale": true,
+     "updatedAt": 1797507970323,
+     "seenAt": 1797507973408
     },
     {
      "owner": "MY",
@@ -94605,7 +94990,7 @@
      "training": false,
      "forSale": false,
      "updatedAt": 1797468338325,
-     "seenAt": 1797468341906
+     "seenAt": 1797507973408
     },
     {
      "owner": "MY",
@@ -94614,12 +94999,12 @@
      "age": 25,
      "pos": "GR",
      "cat": "GOL",
-     "str": 83,
-     "value": "6,1M",
+     "str": 84,
+     "value": "6,6M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797456429626,
-     "seenAt": 1797468341906
+     "updatedAt": 1797507890975,
+     "seenAt": 1797507973408
     },
     {
      "owner": "MY",
@@ -94629,11 +95014,25 @@
      "pos": "GR",
      "cat": "GOL",
      "str": 78,
-     "value": "3,9M",
+     "value": "3.9M",
      "training": true,
      "forSale": false,
-     "updatedAt": 1797456429626,
-     "seenAt": 1797468341906
+     "updatedAt": 1797507973408,
+     "seenAt": 1797507973408
+    },
+    {
+     "owner": "MY",
+     "key": "kovacic",
+     "name": "Kovacic",
+     "age": 32,
+     "pos": "H",
+     "cat": "MEI",
+     "str": 85,
+     "value": "10,8M",
+     "training": null,
+     "forSale": false,
+     "updatedAt": 1797507908672,
+     "seenAt": 1797507966708
     },
     {
      "owner": "MY",
@@ -94642,12 +95041,12 @@
      "age": 23,
      "pos": "MCO",
      "cat": "MEI",
-     "str": 79,
-     "value": "7,4M",
+     "str": 80,
+     "value": "8.3M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797456486810,
-     "seenAt": 1797468350966
+     "updatedAt": 1797507965422,
+     "seenAt": 1797507966708
     },
     {
      "owner": "MY",
@@ -94657,11 +95056,11 @@
      "pos": "MCD",
      "cat": "MEI",
      "str": 78,
-     "value": "6,5M",
+     "value": "6.5M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797456486810,
-     "seenAt": 1797468350966
+     "updatedAt": 1797507966708,
+     "seenAt": 1797507966708
     },
     {
      "owner": "MY",
@@ -94671,11 +95070,11 @@
      "pos": "MCO",
      "cat": "MEI",
      "str": 78,
-     "value": "6.5M",
+     "value": "6,5M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797468347668,
-     "seenAt": 1797468350966
+     "updatedAt": 1797507908672,
+     "seenAt": 1797507966708
     },
     {
      "owner": "MY",
@@ -94688,59 +95087,31 @@
      "value": "6,0M",
      "training": true,
      "forSale": false,
-     "updatedAt": 1797468347668,
-     "seenAt": 1797468350966
+     "updatedAt": 1797507965422,
+     "seenAt": 1797507966708
     },
     {
      "owner": "MY",
      "key": "bozdogan",
      "name": "Bozdogan",
      "age": 25,
-     "pos": "MO",
+     "pos": "MC",
      "cat": "MEI",
      "str": 72,
      "value": "3,7M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797468347668,
-     "seenAt": 1797468350966
-    },
-    {
-     "owner": "MY",
-     "key": "olawoyin",
-     "name": "Olawoyin",
-     "age": 29,
-     "pos": "MO",
-     "cat": "MEI",
-     "str": 71,
-     "value": "3,1M",
-     "training": false,
-     "forSale": true,
-     "updatedAt": 1797468350966,
-     "seenAt": 1797468350966
-    },
-    {
-     "owner": "MY",
-     "key": "varesanovic",
-     "name": "Varesanovic",
-     "age": 25,
-     "pos": "MCO",
-     "cat": "MEI",
-     "str": 68,
-     "value": "2,1M",
-     "training": false,
-     "forSale": true,
-     "updatedAt": 1797468345239,
-     "seenAt": 1797468350966
+     "updatedAt": 1797507966708,
+     "seenAt": 1797507968323
     }
    ],
    "squadCount": {
     "ATA": 4,
-    "MEI": 7,
-    "DEF": 7,
+    "MEI": 6,
+    "DEF": 6,
     "GOL": 2,
     "semSetor": 0,
-    "total": 20
+    "total": 18
    },
    "listings": [
     {
@@ -94815,10 +95186,10 @@
      "pos": "MC",
      "cat": "MEI",
      "str": 82,
-     "price": "16,2M",
+     "price": "15,8M",
      "club": "Napoli",
      "seller": null,
-     "seenAt": 1797456449109
+     "seenAt": 1797507856724
     },
     {
      "name": "Anjorin",
@@ -94859,10 +95230,10 @@
      "pos": "MC",
      "cat": "MEI",
      "str": 81,
-     "price": "15,3M",
+     "price": "14,9M",
      "club": "Benfica",
      "seller": null,
-     "seenAt": 1797456451347
+     "seenAt": 1797507856724
     },
     {
      "name": "Ayan",
@@ -94876,6 +95247,17 @@
      "seenAt": 1797350967113
     },
     {
+     "name": "Aydın",
+     "age": 26,
+     "pos": null,
+     "cat": null,
+     "str": null,
+     "price": "16,0M",
+     "club": "Fenerbahçe",
+     "seller": "Falcao Smith",
+     "seenAt": 1797507843353
+    },
+    {
      "name": "Barası",
      "age": 23,
      "pos": "PL",
@@ -94884,7 +95266,7 @@
      "price": "5,2M",
      "club": "Eyupspor",
      "seller": "Sweet666m",
-     "seenAt": 1797456447614
+     "seenAt": 1797507843353
     },
     {
      "name": "Bayır",
@@ -95035,10 +95417,21 @@
      "pos": "MC",
      "cat": "MEI",
      "str": 83,
-     "price": "19,1M",
+     "price": "18,6M",
      "club": "Real Madrid",
      "seller": null,
-     "seenAt": 1797456449109
+     "seenAt": 1797507856724
+    },
+    {
+     "name": "Charles",
+     "age": 23,
+     "pos": "MCD",
+     "cat": "MEI",
+     "str": 79,
+     "price": "18,8M",
+     "club": "Göztepe",
+     "seller": "UzM Roronla Zor0",
+     "seenAt": 1797507856724
     },
     {
      "name": "Claudinho",
@@ -95046,10 +95439,10 @@
      "pos": "MCO",
      "cat": "MEI",
      "str": 78,
-     "price": "9,5M",
+     "price": "9,2M",
      "club": "AI-Sadd",
      "seller": null,
-     "seenAt": 1797456465215
+     "seenAt": 1797507856724
     },
     {
      "name": "Córdova",
@@ -95101,10 +95494,10 @@
      "pos": "MC",
      "cat": "MEI",
      "str": 80,
-     "price": "13.7M",
+     "price": "13.4M",
      "club": "Real Betis",
      "seller": null,
-     "seenAt": 1797456465215
+     "seenAt": 1797507856724
     },
     {
      "name": "Descamps",
@@ -95343,10 +95736,10 @@
      "pos": "ED",
      "cat": "ATA",
      "str": 71,
-     "price": "5,0M",
+     "price": "4,9M",
      "club": "Troyes",
      "seller": null,
-     "seenAt": 1797456447614
+     "seenAt": 1797507843353
     },
     {
      "name": "Isco",
@@ -95442,10 +95835,10 @@
      "pos": "MC",
      "cat": "MEI",
      "str": null,
-     "price": "18,2M",
+     "price": "17,8M",
      "club": "Manchester City",
      "seller": null,
-     "seenAt": 1797456449109
+     "seenAt": 1797507848207
     },
     {
      "name": "Kraaijeveld",
@@ -95525,6 +95918,17 @@
      "seenAt": 1797350971607
     },
     {
+     "name": "Lee Kang-in",
+     "age": 25,
+     "pos": "MCO",
+     "cat": "MEI",
+     "str": 83,
+     "price": "26,6M",
+     "club": "Besiktas",
+     "seller": "Deringvto",
+     "seenAt": 1797507846481
+    },
+    {
      "name": "Leno",
      "age": 34,
      "pos": "GR",
@@ -95551,11 +95955,11 @@
      "age": 20,
      "pos": "MCD",
      "cat": "MEI",
-     "str": null,
-     "price": "18,3M",
-     "club": "Arsenal",
-     "seller": null,
-     "seenAt": 1797456449109
+     "str": 83,
+     "price": "26,8M",
+     "club": "Besiktas",
+     "seller": "Deringvi0",
+     "seenAt": 1797507844667
     },
     {
      "name": "LI kit",
@@ -95651,10 +96055,10 @@
      "pos": "EE",
      "cat": "ATA",
      "str": 63,
-     "price": "2,8M",
+     "price": "2,5M",
      "club": "Alashkert",
      "seller": null,
-     "seenAt": 1797350952709
+     "seenAt": 1797507844667
     },
     {
      "name": "M. Demir",
@@ -95739,10 +96143,10 @@
      "pos": "PL",
      "cat": "ATA",
      "str": 73,
-     "price": "7,2M",
+     "price": "7.0M",
      "club": "Sporting de Braga",
      "seller": null,
-     "seenAt": 1797456447614
+     "seenAt": 1797507843353
     },
     {
      "name": "N. Barros 5chelotto",
@@ -95761,10 +96165,10 @@
      "pos": "MCD",
      "cat": "MEI",
      "str": 74,
-     "price": "7.1M",
-     "club": "Gimnasia ų Esgrima",
+     "price": "6,9M",
+     "club": "Gimnasia u Esarima",
      "seller": null,
-     "seenAt": 1797456465215
+     "seenAt": 1797507856724
     },
     {
      "name": "Neto",
@@ -95937,10 +96341,10 @@
      "pos": "MCD",
      "cat": "MEI",
      "str": 79,
-     "price": "12,0M",
+     "price": "1,7M",
      "club": "Como",
      "seller": null,
-     "seenAt": 1797456451347
+     "seenAt": 1797507856724
     },
     {
      "name": "Rici",
@@ -96042,6 +96446,17 @@
      "seenAt": 1797336945990
     },
     {
+     "name": "Simons",
+     "age": 23,
+     "pos": "MCO",
+     "cat": "MEI",
+     "str": 80,
+     "price": "23,0M",
+     "club": "Göztepe",
+     "seller": "UzM Roron0a Zor0",
+     "seenAt": 1797507844667
+    },
+    {
      "name": "S. né",
      "age": 30,
      "pos": "ED",
@@ -96058,10 +96473,10 @@
      "pos": "EE",
      "cat": "ATA",
      "str": 84,
-     "price": "15,7M",
+     "price": "15.2M",
      "club": "Los Angeles FC",
      "seller": null,
-     "seenAt": 1797456447614
+     "seenAt": 1797507843353
     },
     {
      "name": "Sor",
@@ -96135,10 +96550,10 @@
      "pos": "EE",
      "cat": "ATA",
      "str": 83,
-     "price": "18,2M",
+     "price": "16.4M",
      "club": "Al-Hilal",
      "seller": null,
-     "seenAt": 1797350944925
+     "seenAt": 1797507843353
     },
     {
      "name": "Ta",
@@ -96370,9 +96785,22 @@
      "club": "Gaziantep",
      "seller": "SHNEWBEE1",
      "seenAt": 1797340140333
+    },
+    {
+     "name": "Yüksek",
+     "age": 27,
+     "pos": "MCD",
+     "cat": "MEI",
+     "str": 80,
+     "price": "19.9M",
+     "club": "Fenerbahçe",
+     "seller": "FalcaoSmith",
+     "seenAt": 1797507846481
     }
    ],
    "events": [
+    "1797507891872 elenco: Vendido (estava à venda): Olawoyin, Şahin, Varesanovic.",
+    "1797507885177 elenco: Contratação: Kovacic por 17,8M.",
     "1797503184976 treino: Treinos (tela de Treinamento): GOL Fofana, DEF Bakayoko, MEI Laci, ATA Douvikas.",
     "1797503180364 treino: Treinos (tela de Treinamento): MEI Laci, ATA Douvikas.",
     "1797503176668 treino: Treinos (tela de Treinamento): ATA Douvikas.",
@@ -96430,9 +96858,7 @@
     "1797364644582 elenco: Vendido (estava à venda): Ayan, Görgen.",
     "1797364614486 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado.",
     "1797351010552 elenco: Contratação: Olawoyin Afa De.",
-    "1797351010552 elenco: Nome mal lido removido: \"Olawoyin Afa De\" (lido poucas vezes; o jogador é \"Olawoyin\").",
-    "1797350997780 elenco: Contratação: Brazhko por 73,0M.",
-    "1797350920921 elenco: Vendido (estava à venda): Sowe."
+    "1797351010552 elenco: Nome mal lido removido: \"Olawoyin Afa De\" (lido poucas vezes; o jogador é \"Olawoyin\")."
    ]
   }
  ],
@@ -96939,8 +97365,8 @@
    "at": 1795651678930
   },
   "bc": {
-   "v": 125,
-   "at": 1797503130650
+   "v": 124,
+   "at": 1797507965422
   },
   "coinsweb": {
    "ways": [
@@ -101074,6 +101500,39 @@
  "snapshots": [
   {
    "kind": "SQUAD",
+   "slot": 4,
+   "owner": "MY",
+   "json": {
+    "ATA": 4,
+    "MEI": 6,
+    "DEF": 6,
+    "GOL": 2,
+    "total": 18
+   },
+   "at": 1797507973408
+  },
+  {
+   "kind": "TRANSFER",
+   "slot": 4,
+   "owner": null,
+   "json": {
+    "selling": "1\/4",
+    "rows": 0
+   },
+   "at": 1797507956691
+  },
+  {
+   "kind": "TRANSFER",
+   "slot": 2,
+   "owner": null,
+   "json": {
+    "selling": "2\/4",
+    "rows": 0
+   },
+   "at": 1797507656675
+  },
+  {
+   "kind": "SQUAD",
    "slot": 2,
    "owner": "MY",
    "json": {
@@ -101084,39 +101543,6 @@
     "total": 26
    },
    "at": 1797502985732
-  },
-  {
-   "kind": "TRANSFER",
-   "slot": 2,
-   "owner": null,
-   "json": {
-    "selling": "3\/4",
-    "rows": 7
-   },
-   "at": 1797502949226
-  },
-  {
-   "kind": "SQUAD",
-   "slot": 4,
-   "owner": "MY",
-   "json": {
-    "ATA": 4,
-    "MEI": 7,
-    "DEF": 7,
-    "GOL": 2,
-    "total": 20
-   },
-   "at": 1797468350966
-  },
-  {
-   "kind": "TRANSFER",
-   "slot": 4,
-   "owner": null,
-   "json": {
-    "selling": "2\/4",
-    "rows": 0
-   },
-   "at": 1797468263988
   },
   {
    "kind": "SQUAD",
@@ -101205,6 +101631,12 @@
   }
  ],
  "sessions": [
+  {
+   "id": "S20261217-083856",
+   "startedAt": 1797507536276,
+   "endedAt": 1797507981472,
+   "state": "done"
+  },
   {
    "id": "S20261217-072053",
    "startedAt": 1797502853724,
@@ -105762,6 +106194,1618 @@
  ],
  "screens": [
   {
+   "id": 64685,
+   "session": "S20261217-083856",
+   "at": 1797507978729,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 346,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64684,
+   "session": "S20261217-083856",
+   "at": 1797507975685,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 343,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64683,
+   "session": "S20261217-083856",
+   "at": 1797507973408,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 250,
+   "extracted": 3,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64682,
+   "session": "S20261217-083856",
+   "at": 1797507970323,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 245,
+   "extracted": 5,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64681,
+   "session": "S20261217-083856",
+   "at": 1797507968323,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 246,
+   "extracted": 3,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64680,
+   "session": "S20261217-083856",
+   "at": 1797507966708,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 272,
+   "extracted": 3,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64679,
+   "session": "S20261217-083856",
+   "at": 1797507965422,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 277,
+   "extracted": 4,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64678,
+   "session": "S20261217-083856",
+   "at": 1797507960511,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 389,
+   "extracted": 2,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64677,
+   "session": "S20261217-083856",
+   "at": 1797507957779,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 341,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64676,
+   "session": "S20261217-083856",
+   "at": 1797507956691,
+   "type": "MARKET",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 304,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64675,
+   "session": "S20261217-083856",
+   "at": 1797507954763,
+   "type": "MARKET",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 131,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64674,
+   "session": "S20261217-083856",
+   "at": 1797507953548,
+   "type": "PREP",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 440,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64673,
+   "session": "S20261217-083856",
+   "at": 1797507949675,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 343,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64672,
+   "session": "S20261217-083856",
+   "at": 1797507948634,
+   "type": "STADIUM",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 286,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64671,
+   "session": "S20261217-083856",
+   "at": 1797507940901,
+   "type": "STADIUM",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 295,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64670,
+   "session": "S20261217-083856",
+   "at": 1797507939745,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 397,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64669,
+   "session": "S20261217-083856",
+   "at": 1797507937203,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 340,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64668,
+   "session": "S20261217-083856",
+   "at": 1797507933943,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 301,
+   "extracted": 0,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64667,
+   "session": "S20261217-083856",
+   "at": 1797507916639,
+   "type": "OTHER_OSM",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 149,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64666,
+   "session": "S20261217-083856",
+   "at": 1797507913986,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 282,
+   "extracted": 0,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64665,
+   "session": "S20261217-083856",
+   "at": 1797507908672,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 282,
+   "extracted": 4,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64664,
+   "session": "S20261217-083856",
+   "at": 1797507906306,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 248,
+   "extracted": 2,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64663,
+   "session": "S20261217-083856",
+   "at": 1797507903966,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 250,
+   "extracted": 4,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": null
+  },
+  {
+   "id": 64662,
+   "session": "S20261217-083856",
+   "at": 1797507892737,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 252,
+   "extracted": 2,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797507892737_SQUAD_S4.jpg"
+  },
+  {
+   "id": 64661,
+   "session": "S20261217-083856",
+   "at": 1797507890975,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 260,
+   "extracted": 4,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797507890975_SQUAD_S4.jpg"
+  },
+  {
+   "id": 64660,
+   "session": "S20261217-083856",
+   "at": 1797507888334,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 267,
+   "extracted": 4,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797507888334_SQUAD_S4.jpg"
+  },
+  {
+   "id": 64659,
+   "session": "S20261217-083856",
+   "at": 1797507885177,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 312,
+   "extracted": 2,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797507885177_SQUAD_S4.jpg"
+  },
+  {
+   "id": 64658,
+   "session": "S20261217-083856",
+   "at": 1797507882796,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 387,
+   "extracted": 3,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797507882796_SQUAD_S4.jpg"
+  },
+  {
+   "id": 64657,
+   "session": "S20261217-083856",
+   "at": 1797507879694,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 348,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64656,
+   "session": "S20261217-083856",
+   "at": 1797507856724,
+   "type": "MARKET",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 478,
+   "extracted": 4,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64655,
+   "session": "S20261217-083856",
+   "at": 1797507848207,
+   "type": "MARKET",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 460,
+   "extracted": 5,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64654,
+   "session": "S20261217-083856",
+   "at": 1797507846481,
+   "type": "MARKET",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 478,
+   "extracted": 6,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64653,
+   "session": "S20261217-083856",
+   "at": 1797507844667,
+   "type": "MARKET",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 498,
+   "extracted": 7,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64652,
+   "session": "S20261217-083856",
+   "at": 1797507843353,
+   "type": "MARKET",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 489,
+   "extracted": 6,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64651,
+   "session": "S20261217-083856",
+   "at": 1797507842117,
+   "type": "MARKET",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 392,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64650,
+   "session": "S20261217-083856",
+   "at": 1797507838533,
+   "type": "MARKET",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 262,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64649,
+   "session": "S20261217-083856",
+   "at": 1797507836266,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 351,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64648,
+   "session": "S20261217-083856",
+   "at": 1797507833407,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 384,
+   "extracted": 6,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797507833407_SQUAD_S4.jpg"
+  },
+  {
+   "id": 64647,
+   "session": "S20261217-083856",
+   "at": 1797507825327,
+   "type": "SQUAD",
+   "slot": 4,
+   "slotConf": 0.85,
+   "ocrChars": 373,
+   "extracted": 6,
+   "ai": "none",
+   "note": "plantel do rival do slot",
+   "image": "imagens\/1797507825327_SQUAD_S4.jpg"
+  },
+  {
+   "id": 64646,
+   "session": "S20261217-083856",
+   "at": 1797507823075,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 337,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64645,
+   "session": "S20261217-083856",
+   "at": 1797507820491,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 354,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64644,
+   "session": "S20261217-083856",
+   "at": 1797507817225,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 352,
+   "extracted": 4,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64643,
+   "session": "S20261217-083856",
+   "at": 1797507813957,
+   "type": "OTHER_OSM",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 87,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64642,
+   "session": "S20261217-083856",
+   "at": 1797507809841,
+   "type": "REPORT",
+   "slot": 4,
+   "slotConf": 0.9,
+   "ocrChars": 317,
+   "extracted": 3,
+   "ai": "none",
+   "note": "análise do rival do slot",
+   "image": null
+  },
+  {
+   "id": 64641,
+   "session": "S20261217-083856",
+   "at": 1797507807208,
+   "type": "REPORT",
+   "slot": 4,
+   "slotConf": 0.9,
+   "ocrChars": 573,
+   "extracted": 4,
+   "ai": "none",
+   "note": "análise do rival do slot",
+   "image": null
+  },
+  {
+   "id": 64640,
+   "session": "S20261217-083856",
+   "at": 1797507792233,
+   "type": "OTHER_OSM",
+   "slot": 4,
+   "slotConf": 0.8,
+   "ocrChars": 87,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64639,
+   "session": "S20261217-083856",
+   "at": 1797507790540,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 352,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64638,
+   "session": "S20261217-083856",
+   "at": 1797507787964,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 348,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64637,
+   "session": "S20261217-083856",
+   "at": 1797507785237,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 411,
+   "extracted": 1,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
+  {
+   "id": 64636,
+   "session": "S20261217-083856",
+   "at": 1797507782828,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 361,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64635,
+   "session": "S20261217-083856",
+   "at": 1797507780053,
+   "type": "TRAINING",
+   "slot": 3,
+   "slotConf": 0.8,
+   "ocrChars": 535,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64634,
+   "session": "S20261217-083856",
+   "at": 1797507778380,
+   "type": "OTHER_OSM",
+   "slot": 3,
+   "slotConf": 0.8,
+   "ocrChars": 91,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64633,
+   "session": "S20261217-083856",
+   "at": 1797507776103,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 367,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64632,
+   "session": "S20261217-083856",
+   "at": 1797507772924,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 369,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64631,
+   "session": "S20261217-083856",
+   "at": 1797507766713,
+   "type": "STADIUM",
+   "slot": 3,
+   "slotConf": 0.8,
+   "ocrChars": 265,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64630,
+   "session": "S20261217-083856",
+   "at": 1797507765454,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.85,
+   "ocrChars": 433,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64629,
+   "session": "S20261217-083856",
+   "at": 1797507761932,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 356,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64628,
+   "session": "S20261217-083856",
+   "at": 1797507758178,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 356,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64627,
+   "session": "S20261217-083856",
+   "at": 1797507752953,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 367,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64626,
+   "session": "S20261217-083856",
+   "at": 1797507746886,
+   "type": "STADIUM",
+   "slot": 3,
+   "slotConf": 0.8,
+   "ocrChars": 270,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64625,
+   "session": "S20261217-083856",
+   "at": 1797507745702,
+   "type": "STADIUM",
+   "slot": 3,
+   "slotConf": 0.8,
+   "ocrChars": 102,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64624,
+   "session": "S20261217-083856",
+   "at": 1797507738532,
+   "type": "SQUAD",
+   "slot": 3,
+   "slotConf": 0.85,
+   "ocrChars": 378,
+   "extracted": 6,
+   "ai": "none",
+   "note": "plantel do rival do slot",
+   "image": "imagens\/1797507738532_SQUAD_S3.jpg"
+  },
+  {
+   "id": 64623,
+   "session": "S20261217-083856",
+   "at": 1797507736771,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 362,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64622,
+   "session": "S20261217-083856",
+   "at": 1797507733578,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 374,
+   "extracted": 2,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64621,
+   "session": "S20261217-083856",
+   "at": 1797507730475,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 381,
+   "extracted": 2,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64620,
+   "session": "S20261217-083856",
+   "at": 1797507725531,
+   "type": "REPORT",
+   "slot": 0,
+   "slotConf": 0,
+   "ocrChars": 285,
+   "extracted": 0,
+   "ai": "none",
+   "note": "análise: rival não confere com um único slot",
+   "image": "imagens\/1797507725531_REPORT_S0.jpg"
+  },
+  {
+   "id": 64619,
+   "session": "S20261217-083856",
+   "at": 1797507720074,
+   "type": "REPORT",
+   "slot": 3,
+   "slotConf": 0.9,
+   "ocrChars": 313,
+   "extracted": 3,
+   "ai": "none",
+   "note": "análise do rival do slot",
+   "image": null
+  },
+  {
+   "id": 64618,
+   "session": "S20261217-083856",
+   "at": 1797507715970,
+   "type": "REPORT",
+   "slot": 3,
+   "slotConf": 0.9,
+   "ocrChars": 540,
+   "extracted": 4,
+   "ai": "none",
+   "note": "análise do rival do slot",
+   "image": null
+  },
+  {
+   "id": 64617,
+   "session": "S20261217-083856",
+   "at": 1797507712861,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 343,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64616,
+   "session": "S20261217-083856",
+   "at": 1797507711468,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 359,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64615,
+   "session": "S20261217-083856",
+   "at": 1797507708887,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 413,
+   "extracted": 2,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
+  {
+   "id": 64614,
+   "session": "S20261217-083856",
+   "at": 1797507707363,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 337,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64613,
+   "session": "S20261217-083856",
+   "at": 1797507704125,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 336,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64612,
+   "session": "S20261217-083856",
+   "at": 1797507701006,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 337,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64611,
+   "session": "S20261217-083856",
+   "at": 1797507698066,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 337,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64610,
+   "session": "S20261217-083856",
+   "at": 1797507694482,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 343,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64609,
+   "session": "S20261217-083856",
+   "at": 1797507690762,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 337,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64608,
+   "session": "S20261217-083856",
+   "at": 1797507687701,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 335,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64607,
+   "session": "S20261217-083856",
+   "at": 1797507684664,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 336,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64606,
+   "session": "S20261217-083856",
+   "at": 1797507681425,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 338,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64605,
+   "session": "S20261217-083856",
+   "at": 1797507677895,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 339,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64604,
+   "session": "S20261217-083856",
+   "at": 1797507676708,
+   "type": "PREP",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 394,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64603,
+   "session": "S20261217-083856",
+   "at": 1797507670294,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 335,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64602,
+   "session": "S20261217-083856",
+   "at": 1797507667766,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 340,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64601,
+   "session": "S20261217-083856",
+   "at": 1797507664376,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 334,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64600,
+   "session": "S20261217-083856",
+   "at": 1797507663134,
+   "type": "PREP",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 385,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64599,
+   "session": "S20261217-083856",
+   "at": 1797507660419,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 337,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64598,
+   "session": "S20261217-083856",
+   "at": 1797507657849,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 334,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64597,
+   "session": "S20261217-083856",
+   "at": 1797507656675,
+   "type": "MARKET",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 568,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64596,
+   "session": "S20261217-083856",
+   "at": 1797507650985,
+   "type": "MARKET",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 563,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64595,
+   "session": "S20261217-083856",
+   "at": 1797507647215,
+   "type": "PREP",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 455,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64594,
+   "session": "S20261217-083856",
+   "at": 1797507643473,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 337,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64593,
+   "session": "S20261217-083856",
+   "at": 1797507640794,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 341,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64592,
+   "session": "S20261217-083856",
+   "at": 1797507637658,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 339,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64591,
+   "session": "S20261217-083856",
+   "at": 1797507635748,
+   "type": "OTHER_OSM",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 89,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64590,
+   "session": "S20261217-083856",
+   "at": 1797507632551,
+   "type": "REPORT",
+   "slot": 2,
+   "slotConf": 0.9,
+   "ocrChars": 319,
+   "extracted": 0,
+   "ai": "none",
+   "note": "análise do rival do slot",
+   "image": null
+  },
+  {
+   "id": 64589,
+   "session": "S20261217-083856",
+   "at": 1797507629975,
+   "type": "REPORT",
+   "slot": 2,
+   "slotConf": 0.9,
+   "ocrChars": 501,
+   "extracted": 0,
+   "ai": "none",
+   "note": "análise do rival do slot",
+   "image": null
+  },
+  {
+   "id": 64588,
+   "session": "S20261217-083856",
+   "at": 1797507622351,
+   "type": "SQUAD",
+   "slot": 2,
+   "slotConf": 0.85,
+   "ocrChars": 383,
+   "extracted": 0,
+   "ai": "none",
+   "note": "plantel do rival do slot",
+   "image": "imagens\/1797507622351_SQUAD_S2.jpg"
+  },
+  {
+   "id": 64587,
+   "session": "S20261217-083856",
+   "at": 1797507619996,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 335,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64586,
+   "session": "S20261217-083856",
+   "at": 1797507616369,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 335,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64585,
+   "session": "S20261217-083856",
+   "at": 1797507613350,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 340,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64584,
+   "session": "S20261217-083856",
+   "at": 1797507610805,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.95,
+   "ocrChars": 339,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64583,
+   "session": "S20261217-083856",
+   "at": 1797507607802,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 413,
+   "extracted": 2,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
+  {
+   "id": 64582,
+   "session": "S20261217-083856",
+   "at": 1797507604942,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 367,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64581,
+   "session": "S20261217-083856",
+   "at": 1797507601246,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 366,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64580,
+   "session": "S20261217-083856",
+   "at": 1797507599030,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 223,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64579,
+   "session": "S20261217-083856",
+   "at": 1797507597740,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 168,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64578,
+   "session": "S20261217-083856",
+   "at": 1797507596249,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 348,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64577,
+   "session": "S20261217-083856",
+   "at": 1797507588576,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 365,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797507588576_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64576,
+   "session": "S20261217-083856",
+   "at": 1797507577811,
+   "type": "SQUAD",
+   "slot": 1,
+   "slotConf": 0.85,
+   "ocrChars": 388,
+   "extracted": 6,
+   "ai": "none",
+   "note": "plantel do rival do slot",
+   "image": "imagens\/1797507577811_SQUAD_S1.jpg"
+  },
+  {
+   "id": 64575,
+   "session": "S20261217-083856",
+   "at": 1797507575436,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 345,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797507575436_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64574,
+   "session": "S20261217-083856",
+   "at": 1797507572773,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 368,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797507572773_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64573,
+   "session": "S20261217-083856",
+   "at": 1797507569274,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 366,
+   "extracted": 2,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797507569274_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64572,
+   "session": "S20261217-083856",
+   "at": 1797507565449,
+   "type": "REPORT",
+   "slot": 1,
+   "slotConf": 0.9,
+   "ocrChars": 323,
+   "extracted": 3,
+   "ai": "none",
+   "note": "análise do rival do slot",
+   "image": null
+  },
+  {
+   "id": 64571,
+   "session": "S20261217-083856",
+   "at": 1797507564290,
+   "type": "REPORT",
+   "slot": 1,
+   "slotConf": 0.9,
+   "ocrChars": 592,
+   "extracted": 0,
+   "ai": "none",
+   "note": "análise do rival do slot",
+   "image": null
+  },
+  {
+   "id": 64570,
+   "session": "S20261217-083856",
+   "at": 1797507561685,
+   "type": "REPORT",
+   "slot": 1,
+   "slotConf": 0.9,
+   "ocrChars": 411,
+   "extracted": 5,
+   "ai": "none",
+   "note": "análise do rival do slot",
+   "image": null
+  },
+  {
+   "id": 64569,
+   "session": "S20261217-083856",
+   "at": 1797507560524,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 89,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64568,
+   "session": "S20261217-083856",
+   "at": 1797507558973,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 358,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797507558973_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64567,
+   "session": "S20261217-083856",
+   "at": 1797507557472,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 461,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64566,
+   "session": "S20261217-083856",
+   "at": 1797507555999,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 378,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64565,
+   "session": "S20261217-083856",
+   "at": 1797507554769,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 349,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64564,
+   "session": "S20261217-083856",
+   "at": 1797507551571,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 354,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797507551571_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64563,
+   "session": "S20261217-083856",
+   "at": 1797507547070,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 414,
+   "extracted": 2,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
+  {
+   "id": 64562,
+   "session": "S20261217-083856",
+   "at": 1797507545316,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 330,
+   "extracted": 0,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
+  {
    "id": 64561,
    "session": "S20261217-072053",
    "at": 1797503186759,
@@ -106069,8 +108113,8 @@
    "slotConf": 0.95,
    "ocrChars": 337,
    "extracted": 1,
-   "ai": "pending",
-   "note": "pré-jogo",
+   "ai": "skipped",
+   "note": "o OCR já completou este pré-jogo",
    "image": "imagens\/1797503114823_PREGAME_S2.jpg"
   },
   {
@@ -156148,1621 +158192,12 @@
    "ai": "none",
    "note": "herdado",
    "image": null
-  },
-  {
-   "id": 60685,
-   "session": "S20261212-102709",
-   "at": 1797083617692,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 237,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60684,
-   "session": "S20261212-102709",
-   "at": 1797083616411,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 238,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60683,
-   "session": "S20261212-102709",
-   "at": 1797083615244,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 241,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60682,
-   "session": "S20261212-102709",
-   "at": 1797083613981,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 238,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60681,
-   "session": "S20261212-102709",
-   "at": 1797083612758,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 238,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60680,
-   "session": "S20261212-102709",
-   "at": 1797083611560,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 238,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60679,
-   "session": "S20261212-102709",
-   "at": 1797083610374,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 241,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60678,
-   "session": "S20261212-102709",
-   "at": 1797083609161,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 237,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60677,
-   "session": "S20261212-102709",
-   "at": 1797083608011,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 236,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60676,
-   "session": "S20261212-102709",
-   "at": 1797083606819,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 237,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60675,
-   "session": "S20261212-102709",
-   "at": 1797083605638,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 243,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60674,
-   "session": "S20261212-102709",
-   "at": 1797083604373,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 238,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60673,
-   "session": "S20261212-102709",
-   "at": 1797083603204,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 239,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60672,
-   "session": "S20261212-102709",
-   "at": 1797083601972,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 241,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60671,
-   "session": "S20261212-102709",
-   "at": 1797083600552,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 240,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60670,
-   "session": "S20261212-102709",
-   "at": 1797083562135,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 470,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60669,
-   "session": "S20261212-102709",
-   "at": 1797083560380,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 461,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60668,
-   "session": "S20261212-102709",
-   "at": 1797083558912,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 197,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60667,
-   "session": "S20261212-102709",
-   "at": 1797083557332,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 445,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60666,
-   "session": "S20261212-102709",
-   "at": 1797083556045,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 458,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60665,
-   "session": "S20261212-102709",
-   "at": 1797083554859,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 345,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60664,
-   "session": "S20261212-102709",
-   "at": 1797083553832,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 147,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60663,
-   "session": "S20261212-102709",
-   "at": 1797083552684,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 147,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60662,
-   "session": "S20261212-102709",
-   "at": 1797083546382,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 50,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60661,
-   "session": "S20261212-102709",
-   "at": 1797083541708,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 308,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60660,
-   "session": "S20261212-102709",
-   "at": 1797083539720,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 147,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60659,
-   "session": "S20261212-102709",
-   "at": 1797083538323,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 32,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60658,
-   "session": "S20261212-102709",
-   "at": 1797083537034,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 240,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60657,
-   "session": "S20261212-102709",
-   "at": 1797083533915,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 47,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60656,
-   "session": "S20261212-102709",
-   "at": 1797083522267,
-   "type": "STADIUM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 278,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60655,
-   "session": "S20261212-102709",
-   "at": 1797083521056,
-   "type": "STADIUM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 102,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60654,
-   "session": "S20261212-102709",
-   "at": 1797083519152,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 293,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60653,
-   "session": "S20261212-102709",
-   "at": 1797083510893,
-   "type": "STADIUM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 283,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60652,
-   "session": "S20261212-102709",
-   "at": 1797083509693,
-   "type": "STADIUM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 292,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60651,
-   "session": "S20261212-102709",
-   "at": 1797083487197,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 1484,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60650,
-   "session": "S20261212-102709",
-   "at": 1797083479518,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 295,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60649,
-   "session": "S20261212-102709",
-   "at": 1797083478058,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 284,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60648,
-   "session": "S20261212-102709",
-   "at": 1797083476418,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 284,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60647,
-   "session": "S20261212-102709",
-   "at": 1797083474789,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 313,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60646,
-   "session": "S20261212-102709",
-   "at": 1797083470141,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 211,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60645,
-   "session": "S20261212-102709",
-   "at": 1797083467750,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 436,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60644,
-   "session": "S20261212-102709",
-   "at": 1797083458946,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 209,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60643,
-   "session": "S20261212-102709",
-   "at": 1797083452304,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 299,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60642,
-   "session": "S20261212-102709",
-   "at": 1797083450831,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 299,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60641,
-   "session": "S20261212-102709",
-   "at": 1797083449254,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 288,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60640,
-   "session": "S20261212-102709",
-   "at": 1797083447852,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 300,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60639,
-   "session": "S20261212-102709",
-   "at": 1797083446346,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 309,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60638,
-   "session": "S20261212-102709",
-   "at": 1797083436363,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 303,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60637,
-   "session": "S20261212-102709",
-   "at": 1797083434702,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 338,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60636,
-   "session": "S20261212-102709",
-   "at": 1797083432373,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 280,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60635,
-   "session": "S20261212-102709",
-   "at": 1797083430759,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 326,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60634,
-   "session": "S20261212-102709",
-   "at": 1797083427310,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 209,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60633,
-   "session": "S20261212-102709",
-   "at": 1797083404092,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 302,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60632,
-   "session": "S20261212-102709",
-   "at": 1797083402548,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 277,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60631,
-   "session": "S20261212-102709",
-   "at": 1797083400872,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 302,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60630,
-   "session": "S20261212-102709",
-   "at": 1797083399255,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 335,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60629,
-   "session": "S20261212-102709",
-   "at": 1797083397543,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 312,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60628,
-   "session": "S20261212-102709",
-   "at": 1797083394335,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 295,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60627,
-   "session": "S20261212-102709",
-   "at": 1797083392814,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 324,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60626,
-   "session": "S20261212-102709",
-   "at": 1797083390171,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 324,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60625,
-   "session": "S20261212-102709",
-   "at": 1797083385119,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 302,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60624,
-   "session": "S20261212-102709",
-   "at": 1797083383578,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 276,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60623,
-   "session": "S20261212-102709",
-   "at": 1797083381883,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 318,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60622,
-   "session": "S20261212-102709",
-   "at": 1797083380237,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 320,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60621,
-   "session": "S20261212-102709",
-   "at": 1797083376791,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 207,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60620,
-   "session": "S20261212-102709",
-   "at": 1797083375289,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 314,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60619,
-   "session": "S20261212-102709",
-   "at": 1797083373255,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 305,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60618,
-   "session": "S20261212-102709",
-   "at": 1797083370115,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 310,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60617,
-   "session": "S20261212-102709",
-   "at": 1797083368499,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 305,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60616,
-   "session": "S20261212-102709",
-   "at": 1797083366438,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 199,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60615,
-   "session": "S20261212-102709",
-   "at": 1797083363431,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 250,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60614,
-   "session": "S20261212-102709",
-   "at": 1797083361669,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 320,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60613,
-   "session": "S20261212-102709",
-   "at": 1797083358163,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 488,
-   "extracted": 2,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60612,
-   "session": "S20261212-102709",
-   "at": 1797083355212,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 487,
-   "extracted": 1,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60611,
-   "session": "S20261212-102709",
-   "at": 1797083353637,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 477,
-   "extracted": 1,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60610,
-   "session": "S20261212-102709",
-   "at": 1797083351123,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 696,
-   "extracted": 2,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60609,
-   "session": "S20261212-102709",
-   "at": 1797083349234,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 694,
-   "extracted": 2,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60608,
-   "session": "S20261212-102709",
-   "at": 1797083345920,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 851,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60607,
-   "session": "S20261212-102709",
-   "at": 1797083344130,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 777,
-   "extracted": 2,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60606,
-   "session": "S20261212-102709",
-   "at": 1797083340865,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 691,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60605,
-   "session": "S20261212-102709",
-   "at": 1797083339318,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 621,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60604,
-   "session": "S20261212-102709",
-   "at": 1797083337577,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 606,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60603,
-   "session": "S20261212-102709",
-   "at": 1797083335449,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 607,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60602,
-   "session": "S20261212-102709",
-   "at": 1797083332006,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 603,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60601,
-   "session": "S20261212-102709",
-   "at": 1797083330168,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 573,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60600,
-   "session": "S20261212-102709",
-   "at": 1797083327897,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 584,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60599,
-   "session": "S20261212-102709",
-   "at": 1797083325219,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 550,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60598,
-   "session": "S20261212-102709",
-   "at": 1797083323375,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 551,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60597,
-   "session": "S20261212-102709",
-   "at": 1797083321523,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 560,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60596,
-   "session": "S20261212-102709",
-   "at": 1797083319026,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 552,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60595,
-   "session": "S20261212-102709",
-   "at": 1797083316286,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 569,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60594,
-   "session": "S20261212-102709",
-   "at": 1797083314570,
-   "type": "CALENDAR",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 564,
-   "extracted": 2,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60593,
-   "session": "S20261212-102709",
-   "at": 1797083311209,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 566,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60592,
-   "session": "S20261212-102709",
-   "at": 1797083308030,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 531,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60591,
-   "session": "S20261212-102709",
-   "at": 1797083299206,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 537,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60590,
-   "session": "S20261212-102709",
-   "at": 1797083296909,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 607,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60589,
-   "session": "S20261212-102709",
-   "at": 1797083293028,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 589,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60588,
-   "session": "S20261212-102709",
-   "at": 1797083290287,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 586,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60587,
-   "session": "S20261212-102709",
-   "at": 1797083285636,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 571,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60586,
-   "session": "S20261212-102709",
-   "at": 1797083277037,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 340,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60585,
-   "session": "S20261212-102709",
-   "at": 1797083275704,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 242,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60584,
-   "session": "S20261212-102709",
-   "at": 1797083274322,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 261,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60583,
-   "session": "S20261212-102709",
-   "at": 1797083271461,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 259,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60582,
-   "session": "S20261212-102709",
-   "at": 1797083270305,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 107,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60581,
-   "session": "S20261212-102709",
-   "at": 1797083263501,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 284,
-   "extracted": 5,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60580,
-   "session": "S20261212-102709",
-   "at": 1797083261461,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 279,
-   "extracted": 5,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60579,
-   "session": "S20261212-102709",
-   "at": 1797083258414,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 279,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60578,
-   "session": "S20261212-102709",
-   "at": 1797083254734,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 299,
-   "extracted": 7,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60577,
-   "session": "S20261212-102709",
-   "at": 1797083252542,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 307,
-   "extracted": 5,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60576,
-   "session": "S20261212-102709",
-   "at": 1797083245464,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 403,
-   "extracted": 8,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60575,
-   "session": "S20261212-102709",
-   "at": 1797083237068,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 432,
-   "extracted": 4,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60574,
-   "session": "S20261212-102709",
-   "at": 1797083234683,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 447,
-   "extracted": 8,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60573,
-   "session": "S20261212-102709",
-   "at": 1797083232134,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 440,
-   "extracted": 3,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60572,
-   "session": "S20261212-102709",
-   "at": 1797083230257,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 478,
-   "extracted": 5,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60571,
-   "session": "S20261212-102709",
-   "at": 1797083228258,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 443,
-   "extracted": 7,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60570,
-   "session": "S20261212-102709",
-   "at": 1797083225512,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 458,
-   "extracted": 5,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60569,
-   "session": "S20261212-102709",
-   "at": 1797083222703,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 458,
-   "extracted": 7,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60568,
-   "session": "S20261212-102709",
-   "at": 1797083220587,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 527,
-   "extracted": 3,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60567,
-   "session": "S20261212-102709",
-   "at": 1797083219136,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 471,
-   "extracted": 6,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60566,
-   "session": "S20261212-102709",
-   "at": 1797083216755,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 506,
-   "extracted": 6,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60565,
-   "session": "S20261212-102709",
-   "at": 1797083215347,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 476,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60564,
-   "session": "S20261212-102709",
-   "at": 1797083212184,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 479,
-   "extracted": 7,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60563,
-   "session": "S20261212-102709",
-   "at": 1797083210711,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 158,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60562,
-   "session": "S20261212-102709",
-   "at": 1797083207862,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 449,
-   "extracted": 1,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": null
   }
  ],
  "learning": [
+  "1797507891872 S4 elenco: Vendido (estava à venda): Olawoyin, Şahin, Varesanovic.",
+  "1797507885177 S4 elenco: Contratação: Kovacic por 17,8M.",
+  "1797507780053 S3 treino: Treinos (tela de Treinamento): GOL Maximiano, DEF Emerson, MEI Jensen, ATA Lucas Henrique Barbosa.",
   "1797503184976 S4 treino: Treinos (tela de Treinamento): GOL Fofana, DEF Bakayoko, MEI Laci, ATA Douvikas.",
   "1797503180364 S4 treino: Treinos (tela de Treinamento): MEI Laci, ATA Douvikas.",
   "1797503176668 S4 treino: Treinos (tela de Treinamento): ATA Douvikas.",
@@ -160759,14 +161194,8 @@
   "1794070754573 S2 elenco: Contratação: Pokorny.",
   "1794070754573 S2 elenco: Contratação: Masching.",
   "1794070754573 S2 elenco: Contratação: Hussauf.",
-  "1794070754573 S2 elenco: Contratação: Zangerl.",
-  "1794070754573 S2 elenco: Contratação: Traoré.",
-  "1794070754573 S2 elenco: Contratação: Hupfauf.",
-  "1794070753347 S2 elenco: Contratação: Riquelme."
+  "1794070754573 S2 elenco: Contratação: Zangerl."
  ],
- "pipeline": [
-  "08:02:27  Dicas semanais (WorkManager): Ainda não é hora (próxima janela estimada).",
-  "08:02:27  Dicas semanais: Ainda não é hora (próxima janela estimada)."
- ],
+ "pipeline": [],
  "live": []
 }
