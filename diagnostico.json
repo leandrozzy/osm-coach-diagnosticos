@@ -1,5 +1,5 @@
 {
- "at": 1797532259846,
+ "at": 1797536702805,
  "lastError": null,
  "app": {
   "version": "5.0.574",
@@ -33,7 +33,7 @@
    "compat",
    "openrouter"
   ],
-  "usedToday": 8,
+  "usedToday": 10,
   "blocks": {
    "gemini-3.8-flash": "20261010",
    "gemini-3.7-flash": "20261014",
@@ -97,7 +97,7 @@
   "daily_cap": "80",
   "kb_try_at": "1797415399706",
   "diaggit_status": "Enviado 17\/12 12:30: diagnostico.json, diagnostico.zip",
-  "world_last_tick": "1797531692335",
+  "world_last_tick": "1797536698421",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -132,7 +132,7 @@
   "settings_v3": "1",
   "form_reset_v2": "1",
   "settings_v2": "1",
-  "a11y_probe": "{\"at\":1797525931539,\"package\":\"com.gamebasics.osm\",\"nodes\":86,\"withText\":53,\"withViewId\":0,\"truncated\":false,\"verdict\":\"o OSM expõe texto: 53 de 86 nós têm texto\",\"sample\":[{\"t\":\"11,1M\",\"cls\":\"TextView\",\"id\":null,\"l\":248,\"t0\":19,\"r\":411,\"b\":61},{\"t\":\"119\",\"cls\":\"TextView\",\"id\":null,\"l\":508,\"t0\":20,\"r\":585,\"b\":62},{\"t\":\"+\",\"cls\":\"TextView\",\"id\":null,\"l\":587,\"t0\":6,\"r\":610,\"b\":69},{\"t\":\"+3%\",\"cls\":\"TextView\",\"id\":null,\"l\":767,\"t0\":229,\"r\":874,\"b\":334},{\"t\":\"Fenerbahçe\",\"cls\":\"TextView\",\"id\":null,\"l\":9,\"t0\":368,\"r\":1125,\"b\":424},{\"t\":\"FalcaoSmith\",\"cls\":\"TextView\",\"id\":null,\"l\":532,\"t0\":424,\"r\":651,\"b\":467},{\"t\":\"GER\",\"cls\":\"TextView\",\"id\":null,\"l\":431,\"t0\":502,\"r\":460,\"b\":535},{\"t\":\"321 106\",\"cls\":\"TextView\",\"id\":null,\"l\":621,\"t0\":502,\"r\":735,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":474,\"t0\":528,\"r\":519,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":521,\"t0\":528,\"r\":566,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":568,\"t0\":528,\"r\":613,\"b\":573},{\"t\":\"D\",\"cls\":\"TextView\",\"id\":null,\"l\":615,\"t0\":528,\"r\":660,\"b\":573},{\"t\":\"Jornada 5\",\"cls\":\"TextView\",\"id\":null,\"l\":1134,\"t0\":107,\"r\":1314,\"b\":165},{\"t\":\"6h 31m 11s\",\"cls\":\"TextView\",\"id\":null,\"l\":1175,\"t0\":178,\"r\":1274,\"b\":218},{\"t\":\"Árbitro\",\"cls\":\"TextView\",\"id\":null,\"l\":1240,\"t0\":489,\"r\":1298,\"b\":525},{\"t\":\"+3%\",\"cls\":\"TextView\",\"id\":null,\"l\":1574,\"t0\":229,\"r\":1681,\"b\":334},{\"t\":\"Çaykur Rizespor\",\"cls\":\"TextView\",\"id\":null,\"l\":1323,\"t0\":368,\"r\":2439,\"b\":424},{\"t\":\"leandrozzy\",\"cls\":\"TextView\",\"id\":null,\"l\":1851,\"t0\":424,\"r\":1960,\"b\":467},{\"t\":\"UZM\",\"cls\":\"TextView\",\"id\":null,\"l\":1740,\"t0\":502,\"r\":1775,\"b\":535},{\"t\":\"362 641\",\"cls\":\"TextView\",\"id\":null,\"l\":1933,\"t0\":502,\"r\":2051,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1788,\"t0\":528,\"r\":1833,\"b\":573},{\"t\":\"D\",\"cls\":\"TextView\",\"id\":null,\"l\":1835,\"t0\":528,\"r\":1880,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1882,\"t0\":528,\"r\":1927,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":1929,\"t0\":528,\"r\":1974,\"b\":573},{\"t\":\"JOGO RÁPIDO\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":682,\"r\":728,\"b\":718},{\"t\":\"5d\",\"cls\":\"TextView\",\"id\":null,\"l\":768,\"t0\":656,\"r\":789,\"b\":692},{\"t\":\"17\\\/18 PONTOS\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":756,\"r\":775,\"b\":801},{\"t\":\"PREPARAÇÃO PARA O JOGO\",\"cls\":\"TextView\",\"id\":null,\"l\":969,\"t0\":682,\"r\":1590,\"b\":718},{\"t\":\"BOM\",\"cls\":\"TextView\",\"id\":null,\"l\":978,\"t0\":756,\"r\":1581,\"b\":801},{\"t\":\"1h 40m 47s\",\"cls\":\"TextView\",\"id\":null,\"l\":1788,\"t0\":774,\"r\":1880,\"b\":810},{\"t\":\"VENDER JOGADORES\",\"cls\":\"TextView\",\"id\":null,\"l\":2159,\"t0\":785,\"r\":2328,\"b\":821},{\"t\":\"3d\",\"cls\":\"TextView\",\"id\":null,\"l\":55,\"t0\":878,\"r\":75,\"b\":914},{\"t\":\"MAIS EM BREVE\",\"cls\":\"TextView\",\"id\":null,\"l\":42,\"t0\":1013,\"r\":374,\"b\":1058},{\"t\":\"1d 7h 14m 29s\",\"cls\":\"TextView\",\"id\":null,\"l\":1500,\"t0\":878,\"r\":1612,\"b\":914},{\"t\":\"VEM AÍ ALGO LENDÁRIO...\",\"cls\":\"TextView\",\"id\":null,\"l\":648,\"t0\":933,\"r\":1466,\"b\":969},{\"t\":\"2\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":861,\"r\":1690,\"b\":868},{\"t\":\"EYUPSPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":861,\"r\":2413,\"b\":862},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":861,\"r\":2422,\"b\":862},{\"t\":\"3\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":872,\"r\":1690,\"b\":917},{\"t\":\"GENÇLERBIRLIGI\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":878,\"r\":2413,\"b\":911},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":878,\"r\":2422,\"b\":911},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":921,\"r\":1690,\"b\":966},{\"t\":\"ÇAYKUR RIZESPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":927,\"r\":2413,\"b\":960},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":927,\"r\":2422,\"b\":960},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":970,\"r\":1690,\"b\":1015},{\"t\":\"KOCAELISPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":976,\"r\":2413,\"b\":1009},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":976,\"r\":2422,\"b\":1009},{\"t\":\"6\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":1019,\"r\":1690,\"b\":1064},{\"t\":\"FENERBAHÇE\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1025,\"r\":2412,\"b\":1058},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":2412,\"t0\":1025,\"r\":2422,\"b\":1058},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":1068,\"r\":1690,\"b\":1076},{\"t\":\"GALATASARAY\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1074,\"r\":2412,\"b\":1076},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":2412,\"t0\":1074,\"r\":2422,\"b\":1076}]}",
+  "a11y_probe": "{\"at\":1797532742833,\"package\":\"com.gamebasics.osm\",\"nodes\":88,\"withText\":54,\"withViewId\":0,\"truncated\":false,\"verdict\":\"o OSM expõe texto: 54 de 88 nós têm texto\",\"sample\":[{\"t\":\"3,3M\",\"cls\":\"TextView\",\"id\":null,\"l\":248,\"t0\":19,\"r\":411,\"b\":61},{\"t\":\"119\",\"cls\":\"TextView\",\"id\":null,\"l\":508,\"t0\":20,\"r\":585,\"b\":62},{\"t\":\"+\",\"cls\":\"TextView\",\"id\":null,\"l\":587,\"t0\":6,\"r\":610,\"b\":69},{\"t\":\"+3%\",\"cls\":\"TextView\",\"id\":null,\"l\":763,\"t0\":229,\"r\":870,\"b\":334},{\"t\":\"FC Ingolstadt\",\"cls\":\"TextView\",\"id\":null,\"l\":9,\"t0\":368,\"r\":1119,\"b\":424},{\"t\":\"Bxnja_RT\",\"cls\":\"TextView\",\"id\":null,\"l\":544,\"t0\":424,\"r\":633,\"b\":467},{\"t\":\"378 521\",\"cls\":\"TextView\",\"id\":null,\"l\":617,\"t0\":502,\"r\":733,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":448,\"t0\":528,\"r\":493,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":495,\"t0\":528,\"r\":540,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":542,\"t0\":528,\"r\":587,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":589,\"t0\":528,\"r\":634,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":636,\"t0\":528,\"r\":681,\"b\":573},{\"t\":\"Jornada 20\",\"cls\":\"TextView\",\"id\":null,\"l\":1128,\"t0\":107,\"r\":1321,\"b\":165},{\"t\":\"6h 33m 43s\",\"cls\":\"TextView\",\"id\":null,\"l\":1168,\"t0\":178,\"r\":1280,\"b\":218},{\"t\":\"Árbitro\",\"cls\":\"TextView\",\"id\":null,\"l\":1240,\"t0\":489,\"r\":1298,\"b\":525},{\"t\":\"+3%\",\"cls\":\"TextView\",\"id\":null,\"l\":1579,\"t0\":229,\"r\":1686,\"b\":334},{\"t\":\"Fortuna Düsseldorf\",\"cls\":\"TextView\",\"id\":null,\"l\":1330,\"t0\":368,\"r\":2439,\"b\":424},{\"t\":\"leandrozzy\",\"cls\":\"TextView\",\"id\":null,\"l\":1855,\"t0\":424,\"r\":1964,\"b\":467},{\"t\":\"UZM\",\"cls\":\"TextView\",\"id\":null,\"l\":1744,\"t0\":502,\"r\":1779,\"b\":535},{\"t\":\"362 641\",\"cls\":\"TextView\",\"id\":null,\"l\":1937,\"t0\":502,\"r\":2055,\"b\":549},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":1768,\"t0\":528,\"r\":1813,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1815,\"t0\":528,\"r\":1860,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":1862,\"t0\":528,\"r\":1907,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1909,\"t0\":528,\"r\":1954,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1956,\"t0\":528,\"r\":2001,\"b\":573},{\"t\":\"JOGO RÁPIDO\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":682,\"r\":728,\"b\":718},{\"t\":\"5d\",\"cls\":\"TextView\",\"id\":null,\"l\":768,\"t0\":656,\"r\":789,\"b\":692},{\"t\":\"17\\\/18 PONTOS\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":756,\"r\":775,\"b\":801},{\"t\":\"PREPARAÇÃO PARA O JOGO\",\"cls\":\"TextView\",\"id\":null,\"l\":969,\"t0\":682,\"r\":1590,\"b\":718},{\"t\":\"BOA\",\"cls\":\"TextView\",\"id\":null,\"l\":978,\"t0\":756,\"r\":1581,\"b\":801},{\"t\":\"6h 05m 13s\",\"cls\":\"TextView\",\"id\":null,\"l\":1788,\"t0\":774,\"r\":1880,\"b\":810},{\"t\":\"OFERTA ESPECIAL\",\"cls\":\"TextView\",\"id\":null,\"l\":2171,\"t0\":785,\"r\":2316,\"b\":821},{\"t\":\"3d\",\"cls\":\"TextView\",\"id\":null,\"l\":55,\"t0\":878,\"r\":75,\"b\":914},{\"t\":\"MAIS EM BREVE\",\"cls\":\"TextView\",\"id\":null,\"l\":42,\"t0\":1013,\"r\":374,\"b\":1058},{\"t\":\"1d 5h 20m 58s\",\"cls\":\"TextView\",\"id\":null,\"l\":1495,\"t0\":878,\"r\":1612,\"b\":914},{\"t\":\"VEM AÍ ALGO LENDÁRIO...\",\"cls\":\"TextView\",\"id\":null,\"l\":648,\"t0\":933,\"r\":1461,\"b\":969},{\"t\":\"3\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":861,\"r\":1690,\"b\":868},{\"t\":\"1.FC SAARBRÜCKEN\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":861,\"r\":2402,\"b\":862},{\"t\":\"42\",\"cls\":\"TextView\",\"id\":null,\"l\":2402,\"t0\":861,\"r\":2422,\"b\":862},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":872,\"r\":1690,\"b\":917},{\"t\":\"ALEMANNIA AACHEN\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":878,\"r\":2402,\"b\":911},{\"t\":\"40\",\"cls\":\"TextView\",\"id\":null,\"l\":2402,\"t0\":878,\"r\":2422,\"b\":911},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":921,\"r\":1690,\"b\":966},{\"t\":\"FORTUNA DÜSSELDORF\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":927,\"r\":2404,\"b\":960},{\"t\":\"37\",\"cls\":\"TextView\",\"id\":null,\"l\":2404,\"t0\":927,\"r\":2422,\"b\":960},{\"t\":\"6\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":970,\"r\":1690,\"b\":1015},{\"t\":\"HANSA ROSTOCK\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":976,\"r\":2403,\"b\":1009},{\"t\":\"36\",\"cls\":\"TextView\",\"id\":null,\"l\":2403,\"t0\":976,\"r\":2422,\"b\":1009},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":1019,\"r\":1690,\"b\":1064},{\"t\":\"FC INGOLSTADT\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1025,\"r\":2403,\"b\":1058},{\"t\":\"35\",\"cls\":\"TextView\",\"id\":null,\"l\":2403,\"t0\":1025,\"r\":2422,\"b\":1058},{\"t\":\"8\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":1068,\"r\":1690,\"b\":1076},{\"t\":\"TSG 1899 HOFFENHEIM II\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1074,\"r\":2402,\"b\":1076},{\"t\":\"29\",\"cls\":\"TextView\",\"id\":null,\"l\":2402,\"t0\":1074,\"r\":2422,\"b\":1076}]}",
   "settings_v4": "1",
   "world_clean_nopro_v1": "1",
   "compat_key": {
@@ -1344,7 +1344,7 @@
    "compat": "{\"img\":true,\"txt\":true,\"secs\":0.7,\"err\":\"\",\"model\":\"qwen\\\/qwen3.8-27b\",\"at\":1792034300770}"
   },
   "ai_usage": {
-   "count": "8",
+   "count": "10",
    "day": "20261217"
   },
   "collector_runtime": {
@@ -1354,6 +1354,7 @@
    "last_osm_seen_at": "1791330328050",
    "last_capture_attempt_at": "1791330327503",
    "train_reset_v1": "true",
+   "active_session": "S20261217-153750",
    "service_connected_at": "1791334782226",
    "service_destroyed_at": "1791294240783",
    "service_instance_alive": "true",
@@ -1373,12 +1374,12 @@
   },
   "formations": {},
   "health": {
-   "svc_alive": "1797526870366"
+   "svc_alive": "1797532726459"
   },
   "machine": {
-   "current": "4",
-   "hub": "[{\"slot\":1,\"names\":[\"fortunadusseldorf\"],\"round\":20},{\"slot\":2,\"names\":[\"europapoint\"],\"round\":12},{\"slot\":3,\"names\":[\"redbullbragantino\"],\"round\":-1},{\"slot\":4,\"names\":[\"uzmvsger\"],\"round\":5}]",
-   "session": "S20261217-134206",
+   "current": "1",
+   "hub": "[]",
+   "session": "S20261217-153750",
    "awaiting": "false"
   },
   "notifier": {
@@ -1390,14 +1391,16 @@
    "tick_armed": "true",
    "timer_3_train_ATA": "-2",
    "timer_3_train_MEI": "-2",
-   "fire_log": "17\/12 15:29:21 monitor ativo iniciado\n17\/12 15:26:25 notificação enviada: 🏋 S4 • Treino terminou: Vahia Fofana (g\n17\/12 15:26:24 alarme recebido: timer S4\n17\/12 15:26:23 notificação enviada: 🏋 S4 • Treino terminou: Siaka Bakayoko \n17\/12 15:26:22 alarme recebido: timer S4\n17\/12 15:26:20 notificação enviada: 🏋 S4 • Treino terminou: Qazim Laci (méd",
+   "fire_log": "17\/12 16:04:08 monitor ativo iniciado\n17\/12 16:04:08 notificação enviada: 🏋 S1 • Treino terminou: Igor Jesus (ava\n17\/12 15:46:16 notificação enviada: 🏋 S1 • Treino terminou: Igor Jesus (ava\n17\/12 15:46:16 calendário avisou: 🏋 S1 • Treino terminou: Igor Jesus (ava\n17\/12 15:37:45 monitor ativo iniciado\n17\/12 15:37:37 monitor ativo iniciado",
    "timer_3_train_DEF": "-2",
+   "timer_1_train_GOL": "1797554668084",
    "alarm_3_tactic": "1797547200000",
    "alarm_4_tactic": "1797545760000",
    "alarm_1_tactic": "1797552720000",
    "alarm_2_tactic": "1797605100000",
+   "timer_1_train_DEF": "1797554665084",
    "timer_3_train_GOL": "-2",
-   "timer_1_train_ATA": "1797554656689",
+   "timer_1_train_ATA": "-2",
    "alarm_3_pre": "1797550080000",
    "alarm_1_result": "1797558120000",
    "timer_2_stad_Relvado": "1797567849816",
@@ -1440,37 +1443,37 @@
      "v": "3,3M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797525887829
+     "at": 1797532733080
     },
     "competition": {
      "v": "Alemanha, 3° Divisão",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525924281
+     "at": 1797532688555
     },
     "competitionType": {
      "v": "Liga",
      "conf": 0.7,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "home": {
      "v": "Fora",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "hubTitle": {
      "v": "Fortuna Düsseldorf",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "leaguePos": {
      "v": "5",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "market.selling": {
      "v": "0\/4",
@@ -1482,7 +1485,7 @@
      "v": "1797556320000",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "my.atk": {
      "v": "94",
@@ -1494,7 +1497,7 @@
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797525850209
+     "at": 1797532736195
     },
     "my.def": {
      "v": "90",
@@ -1506,7 +1509,7 @@
      "v": "EVEVV",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797525916005
+     "at": 1797532745354
     },
     "my.formation": {
      "v": "4-3-3 A",
@@ -1533,10 +1536,10 @@
      "at": 1797525890528
     },
     "my.prep": {
-     "v": "RAZOÁVEL",
+     "v": "BOA",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507551571
+     "at": 1797532745354
     },
     "my.stadium": {
      "v": "Relvado 2 • Capacidade 1 • Treino 1",
@@ -1572,7 +1575,7 @@
      "v": "92",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797525890528
+     "at": 1797532733080
     },
     "my.value": {
      "v": "283M",
@@ -1584,13 +1587,13 @@
      "v": "37",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "referee": {
      "v": "Normal",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "rival.atk": {
      "v": "80",
@@ -1608,7 +1611,7 @@
      "v": "VVEVV",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797525916005
+     "at": 1797532745354
     },
     "rival.formation": {
      "v": "4-4-2 B",
@@ -1626,13 +1629,13 @@
      "v": "Sim",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "rival.loginBonus": {
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797525850209
+     "at": 1797532736195
     },
     "rival.marking": {
      "v": "À zona",
@@ -1650,7 +1653,7 @@
      "v": "Bxnja RT",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "rival.offside": {
      "v": "Não",
@@ -1668,13 +1671,13 @@
      "v": "Não",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "rival.strength": {
      "v": "81",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "rival.tackle": {
      "v": "Normal",
@@ -1686,7 +1689,7 @@
      "v": "FC Ingolstadt",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "rival.trainingCamp": {
      "v": "Não",
@@ -1704,19 +1707,19 @@
      "v": "20",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797525916005
+     "at": 1797532733080
     },
     "roundDone": {
      "v": "19",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "roundTotal": {
      "v": "43",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "slot.state": {
      "v": "ativo",
@@ -1734,7 +1737,7 @@
      "v": "Fortuna Düsseldorf",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797525900512
+     "at": 1797532733080
     }
    },
    "matches": [
@@ -1918,7 +1921,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797532224527
+     "at": 1797536701558
     },
     {
      "key": "L15",
@@ -2300,8 +2303,8 @@
    ],
    "plans": {
     "autogen": {
-     "sig": "19|VfB Stuttgart l||60|91|4-4-2 B|Jogar pelas alas||||Homem-a-homem|Não|Normal|Não|Rigoroso|Casa",
-     "at": 1797468556712
+     "sig": "20|FC Ingolstadt|Bxnja RT|81|92|4-4-2 B|Jogar pelas alas||||À zona|Não|Normal|Não|Normal|Fora",
+     "at": 1797532722962
     },
     "board": {
      "items": [
@@ -3650,20 +3653,20 @@
     "evidence": {
      "rival.team": {
       "FC Ingolstadt": {
-       "PREGAME": 1797525916005
+       "PREGAME": 1797532745354
       }
      },
      "home": {
       "Fora": {
-       "PREGAME": 1797525916005
+       "PREGAME": 1797532745354
       }
      },
      "rival.nick": {
       "Bxnja_": {
-       "PREGAME": 1797525916005
+       "PREGAME": 1797532739723
       },
       "Bxnja RT": {
-       "PREGAME": 1797525887829,
+       "PREGAME": 1797532745354,
        "REPORT": 1797507565449,
        "SQUAD": 1797507577811
       }
@@ -3676,7 +3679,7 @@
      },
      "rival.strength": {
       "81": {
-       "PREGAME": 1797525916005,
+       "PREGAME": 1797532745354,
        "SQUAD": 1797507577811
       }
      }
@@ -3684,18 +3687,18 @@
     "evoteam": "Fortuna Düsseldorf",
     "exptest": "[{\"at\":1797003939336,\"round\":14,\"rival\":\"FC Ingolstadt\",\"a\":\"4-5-1 • Contra-ataque\",\"b\":\"4-5-1 • Remate à vista\",\"gap\":0.038,\"usedA\":0,\"usedB\":0,\"chosen\":\"b\",\"why\":\"diferença ≤ 0.04 pts esperados, nenhuma na lista EVITE, rival humano, jogo não decisivo; a menos usada foi testada\"}]",
     "expwhy": {
-     "at": 1797468552875,
-     "round": 19,
-     "rival": "VfB Stuttgart |l",
+     "at": 1797532699381,
+     "round": 20,
+     "rival": "FC Ingolstadt",
      "explore": false,
-     "why": "rival não identificado como humano (false)"
+     "why": "diferença entre as 2 melhores = 0,04 pts (> 0.04)"
     },
     "formread": {
      "tag": "20|fcingolstadt",
      "round": 20,
      "my": "EVEVV",
      "rival": "VVEVV",
-     "at": 1797525916005
+     "at": 1797532745354
     },
     "fpend": {},
     "idmig": {
@@ -3708,32 +3711,31 @@
      "at": 1797393636655
     },
     "lab_rec": {
-     "formation": "4-2-4 A",
-     "playStyle": "Contra-ataque",
-     "pressure": 42,
-     "mentality": 71,
-     "tempo": 62,
-     "marking": "À zona",
+     "formation": "5-3-2",
+     "playStyle": "Remate à vista",
+     "pressure": 55,
+     "mentality": 56,
+     "tempo": 69,
+     "marking": "Homem-a-homem",
      "offside": "Sim",
-     "tackle": "Cuidadoso",
-     "advAttack": "Apoiar meio-campo",
+     "tackle": "Normal",
+     "advAttack": "Atacar apenas",
      "advMid": "Manter posições",
      "advDef": "Defender atrás",
      "rationale": [],
      "objective": "vitoria",
-     "win": 92,
-     "draw": 4,
-     "loss": 4,
-     "value": 0.92,
-     "worst": 0.92,
-     "scenarios": 1,
-     "emergency": true,
+     "win": 68,
+     "draw": 18,
+     "loss": 14,
+     "value": 0.8624687033117366,
+     "worst": 0.68,
+     "scenarios": 4,
+     "emergency": false,
      "notes": [
       "Objetivo: chance de vitória",
       "Leitura do rival: Força atual, Formação atual, Estilo atual, Desarme atual, Marcação atual, Fora-de-jogo atual",
-      "Árbitro Rigoroso: desarme limitado a Cuidadoso.",
-      "Força confirmada +31: o 4-3-3 de emergência foi testado (não é forçado).",
-      "Nota = 75% média + 25% pior cenário em 1 cenário(s) do rival."
+      "Árbitro Normal: desarme limitado a Normal.",
+      "Nota = 75% média + 25% pior cenário em 4 cenário(s) do rival."
      ],
      "version": "lab-1",
      "lineupOk": true,
@@ -3742,47 +3744,47 @@
       {
        "f": "Força",
        "s": "ATUAL",
-       "v": "60",
+       "v": "81",
        "h": 0
       },
       {
        "f": "Formação",
        "s": "ATUAL",
        "v": "4-4-2 B",
-       "h": 0
+       "h": 6
       },
       {
        "f": "Estilo",
        "s": "ATUAL",
        "v": "Jogar pelas alas",
-       "h": 0
+       "h": 6
       },
       {
        "f": "Desarme",
        "s": "ATUAL",
        "v": "Normal",
-       "h": 0
+       "h": 6
       },
       {
        "f": "Marcação",
        "s": "ATUAL",
-       "v": "Homem-a-homem",
-       "h": 0
+       "v": "À zona",
+       "h": 6
       },
       {
        "f": "Fora-de-jogo",
        "s": "ATUAL",
        "v": "Não",
-       "h": 0
+       "h": 6
       }
      ],
-     "round": 19,
-     "at": 1797468552875
+     "round": 20,
+     "at": 1797532722015
     },
     "labcand": {
-     "sig": "39640796",
-     "at": 1797468552875,
-     "recorte": "Liga • CPU • Casa • superior • 4-4-2 B • Jogar pelas alas",
+     "sig": "215121245",
+     "at": 1797532699381,
+     "recorte": "Liga • humano • Fora • superior • 4-4-2 B • Jogar pelas alas",
      "focus": false,
      "criteria": "mesmos cenários plausíveis (leitura atual, variação razoável das incertas); média + pior caso; empate técnico mantém o plano base",
      "entries": [
@@ -3790,32 +3792,32 @@
        "role": "Plano base (referência)",
        "formation": "4-3-3 B",
        "style": "Jogo de passe",
-       "main": 2.793097513259135,
-       "worst": 2.793097513259135,
+       "main": 2.3952413409953675,
+       "worst": 2.3794228760739835,
        "note": "o que o app recomenda hoje"
       },
       {
        "role": "Melhor do simulador",
-       "formation": "4-2-4 A",
-       "style": "Contra-ataque",
-       "main": 2.7953437878877008,
-       "worst": 2.7953437878877008,
+       "formation": "5-3-2",
+       "style": "Remate à vista",
+       "main": 2.210986170288215,
+       "worst": 2.206934643328764,
        "note": "maior nota robusta (média + pior caso)"
       },
       {
        "role": "Outra família válida",
-       "formation": "5-2-3 A",
-       "style": "Contra-ataque",
-       "main": 2.7949309802755633,
-       "worst": 2.7949309802755633,
+       "formation": "3-4-3 B",
+       "style": "Jogo de passe",
+       "main": 2.3054363585103697,
+       "worst": 2.288173825499046,
        "note": "famílias distintas, mesma regra"
       },
       {
        "role": "Outra família válida",
-       "formation": "4-2-4 B",
+       "formation": "5-3-2",
        "style": "Jogo de passe",
-       "main": 2.7947424278746738,
-       "worst": 2.7947424278746738,
+       "main": 2.239937473509028,
+       "worst": 2.236197575599405,
        "note": "famílias distintas, mesma regra"
       }
      ]
@@ -5675,6 +5677,170 @@
         "W": 92,
         "D": 4,
         "L": 4
+       }
+      }
+     }
+    },
+    "labfreeze_9fad64d1": {
+     "id": "1|alemanha3divisao|43|20|fcingolstadt",
+     "round": 20,
+     "rival": "FC Ingolstadt",
+     "frozenAt": 1797532722015,
+     "kickoff": 1797556320000,
+     "snap": "215121245",
+     "revisions": 1,
+     "versions": {
+      "std": "std-1",
+      "lab": "lab-1"
+     },
+     "ctx": {
+      "battle": false,
+      "rivalFormation": "4-4-2 B",
+      "rivalStyle": "Jogar pelas alas",
+      "readState": "atual",
+      "home": false,
+      "human": true,
+      "diff": 11,
+      "bucket": "favorito forte (≥ +10)"
+     },
+     "objective": "vitoria",
+     "evidence": [
+      {
+       "f": "Força",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Formação",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Estilo",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Desarme",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Marcação",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Fora-de-jogo",
+       "s": "ATUAL"
+      }
+     ],
+     "std": {
+      "formation": "4-3-3 B",
+      "playStyle": "Jogo de passe",
+      "pressure": 55,
+      "mentality": 56,
+      "tempo": 57,
+      "marking": "À zona",
+      "offside": "Não",
+      "tackle": "Normal",
+      "advAttack": "Atacar apenas",
+      "advMid": "Manter posições",
+      "advDef": "Defender atrás",
+      "rationale": [
+       "Mantido 4-3-3 B com Jogo de passe pois reduz gols do rival em -22% e supera amplamente o rival nos setores (ataque 94 vs 82, meio 91 vs 77).",
+       "Força superior em 11 pontos (92 vs 81) jogando com vantagem técnica para buscar a vitória fora de casa.",
+       "Árbitro com termômetro amarelo indica desarme Normal, evitando cartões desnecessários.",
+       "Atendido o aprendizado de maior presença ofensiva e aproveitamento do setor fraco do adversário."
+      ]
+     },
+     "lab": {
+      "formation": "5-3-2",
+      "playStyle": "Remate à vista",
+      "pressure": 55,
+      "mentality": 56,
+      "tempo": 69,
+      "marking": "Homem-a-homem",
+      "offside": "Sim",
+      "tackle": "Normal",
+      "advAttack": "Atacar apenas",
+      "advMid": "Manter posições",
+      "advDef": "Defender atrás",
+      "rationale": [],
+      "objective": "vitoria",
+      "win": 68,
+      "draw": 18,
+      "loss": 14,
+      "value": 0.8624687033117366,
+      "worst": 0.68,
+      "scenarios": 4,
+      "emergency": false,
+      "notes": [
+       "Objetivo: chance de vitória",
+       "Leitura do rival: Força atual, Formação atual, Estilo atual, Desarme atual, Marcação atual, Fora-de-jogo atual",
+       "Árbitro Normal: desarme limitado a Normal.",
+       "Nota = 75% média + 25% pior cenário em 4 cenário(s) do rival."
+      ],
+      "version": "lab-1",
+      "lineupOk": true,
+      "existsInOsm": true,
+      "evidence": [
+       {
+        "f": "Força",
+        "s": "ATUAL",
+        "v": "81",
+        "h": 0
+       },
+       {
+        "f": "Formação",
+        "s": "ATUAL",
+        "v": "4-4-2 B",
+        "h": 6
+       },
+       {
+        "f": "Estilo",
+        "s": "ATUAL",
+        "v": "Jogar pelas alas",
+        "h": 6
+       },
+       {
+        "f": "Desarme",
+        "s": "ATUAL",
+        "v": "Normal",
+        "h": 6
+       },
+       {
+        "f": "Marcação",
+        "s": "ATUAL",
+        "v": "À zona",
+        "h": 6
+       },
+       {
+        "f": "Fora-de-jogo",
+        "s": "ATUAL",
+        "v": "Não",
+        "h": 6
+       }
+      ]
+     },
+     "preds": {
+      "std": {
+       "stdTactic": {
+        "W": 74,
+        "D": 15,
+        "L": 11
+       },
+       "labTactic": {
+        "W": 68,
+        "D": 18,
+        "L": 14
+       }
+      },
+      "lab": {
+       "stdTactic": {
+        "W": 74,
+        "D": 15,
+        "L": 11
+       },
+       "labTactic": {
+        "W": 68,
+        "D": 18,
+        "L": 14
        }
       }
      }
@@ -8545,25 +8711,29 @@
     },
     "ledger": "[{\"t\":\"buy\",\"k\":\"murillo\",\"n\":\"Murillo\",\"at\":1797082222156,\"p\":7.9,\"est\":true,\"s\":83,\"a\":30},{\"t\":\"buy\",\"k\":\"carnesecchi\",\"n\":\"Carnesecchi\",\"at\":1797082222156,\"p\":11.6,\"est\":true,\"s\":90,\"a\":26},{\"t\":\"buy\",\"k\":\"urbig\",\"n\":\"Urbig\",\"at\":1797082222156,\"p\":9.4,\"est\":true,\"s\":87,\"a\":23},{\"t\":\"buy\",\"k\":\"trezeguetneymar\",\"n\":\"Trezeguet Neymar\",\"at\":1797112821569,\"p\":7.7,\"est\":true,\"s\":80,\"a\":32},{\"t\":\"buy\",\"k\":\"neymar\",\"n\":\"Neymar\",\"at\":1797112821569,\"p\":13.1,\"est\":false,\"s\":83,\"a\":34},{\"t\":\"buy\",\"k\":\"suarez\",\"n\":\"Suárez\",\"at\":1797168572571,\"p\":15.2,\"est\":false,\"s\":82,\"a\":29},{\"t\":\"sell\",\"k\":\"hack\",\"n\":\"Hack\",\"at\":1797168596992,\"p\":5,\"est\":true,\"s\":74,\"a\":28},{\"t\":\"sell\",\"k\":\"jhonjhon\",\"n\":\"Jhon Jhon\",\"at\":1797168596992,\"p\":6.5,\"est\":true,\"s\":77,\"a\":24},{\"t\":\"buy\",\"k\":\"osimhen\",\"n\":\"Osimhen\",\"at\":1797335561526,\"p\":22.1,\"est\":false,\"s\":87,\"a\":27},{\"t\":\"buy\",\"k\":\"koke\",\"n\":\"Koke\",\"at\":1797335567027,\"p\":11,\"est\":false,\"s\":80,\"a\":34},{\"t\":\"sell\",\"k\":\"zafeiris\",\"n\":\"Zafeiris\",\"at\":1797335576883,\"p\":5.8,\"est\":true,\"s\":77,\"a\":23},{\"t\":\"buy\",\"k\":\"stiller\",\"n\":\"Stiller\",\"at\":1797364349430,\"p\":18.3,\"est\":false,\"s\":83,\"a\":25},{\"t\":\"sell\",\"k\":\"massengo\",\"n\":\"Massengo\",\"at\":1797364657722,\"p\":6.4,\"est\":true,\"s\":78,\"a\":25},{\"t\":\"sell\",\"k\":\"matusiwa\",\"n\":\"Matusiwa\",\"at\":1797387758183,\"p\":7,\"est\":true,\"s\":79,\"a\":28},{\"t\":\"buy\",\"k\":\"kimmich\",\"n\":\"Kimmich\",\"at\":1797387788274,\"p\":19.8,\"est\":false,\"s\":88,\"a\":31},{\"t\":\"buy\",\"k\":\"neymatade\",\"n\":\"Neymata De\",\"at\":1797387812143,\"p\":9.5,\"est\":true,\"s\":84,\"a\":34},{\"t\":\"buy\",\"k\":\"carrrneserchi\",\"n\":\"Carr rneserchi\",\"at\":1797393639067,\"p\":8,\"est\":true,\"s\":92,\"a\":26},{\"t\":\"buy\",\"k\":\"carnesecchi\",\"n\":\"Carnesecchi\",\"at\":1797393642761,\"p\":13.8,\"est\":true,\"s\":92,\"a\":26},{\"t\":\"sell\",\"k\":\"koke\",\"n\":\"Koke\",\"at\":1797421940157,\"p\":6.7,\"est\":true,\"s\":80,\"a\":34},{\"t\":\"buy\",\"k\":\"rabiot\",\"n\":\"Rabiot\",\"at\":1797421971861,\"p\":17.1,\"est\":false,\"s\":84,\"a\":31},{\"t\":\"buy\",\"k\":\"nkunku\",\"n\":\"Nkunku\",\"at\":1797429032253,\"p\":11.3,\"est\":false,\"s\":81,\"a\":29},{\"t\":\"sell\",\"k\":\"trezeguet\",\"n\":\"Trezeguet\",\"at\":1797429075456,\"p\":77,\"est\":true,\"s\":81,\"a\":32},{\"t\":\"buy\",\"k\":\"lmartinez\",\"n\":\"L. Martínez\",\"at\":1797451224721,\"p\":29.5,\"est\":false,\"s\":91,\"a\":29},{\"t\":\"sell\",\"k\":\"nkunku\",\"n\":\"Nkunku\",\"at\":1797451243761,\"p\":9.1,\"est\":true,\"s\":81,\"a\":29},{\"t\":\"buy\",\"k\":\"npaz\",\"n\":\"N. Paz\",\"at\":1797525894406,\"p\":27.4,\"est\":false,\"s\":92,\"a\":22},{\"t\":\"sell\",\"k\":\"sancet\",\"n\":\"Sancet\",\"at\":1797525902067,\"p\":10.4,\"est\":true,\"s\":82,\"a\":26},{\"t\":\"buy\",\"k\":\"kimmithde\",\"n\":\"Kimmith De\",\"at\":1797525913007,\"p\":16.7,\"est\":true,\"s\":90,\"a\":31}]",
     "lesson": {
-     "round": 18,
-     "at": 1797447341450,
+     "round": 19,
+     "at": 1797532699164,
      "avoid": [
       {
-       "formation": "",
-       "style": "Contra-ataque"
+       "formation": "4-3-3",
+       "style": "Jogar pelas alas"
       }
      ],
      "prefer": [
       {
-       "formation": "4-3-3",
+       "formation": "",
        "style": "Jogo de passe"
+      },
+      {
+       "formation": "5-3-2",
+       "style": ""
       }
      ],
-     "text": "Mantenha a formação 4-3-3 com o estilo Jogo de passe, que apresenta melhor aproveitamento histórico. Evite o estilo Contra-ataque, pois acumula menor pontuação por jogo."
+     "text": "Mantenha o Jogo de passe que apresentou bom aproveitamento e evite formações e estilos com desempenho abaixo do esperado contra humanos."
     },
     "lessontry": {
-     "round": 18,
-     "at": 1797447333023
+     "round": 19,
+     "at": 1797532696975
     },
     "lfix": {
      "alemanha3divisao|43": {
@@ -8757,14 +8927,20 @@
     },
     "lineup": {
      "n": [
+      16,
       17,
+      2,
       22,
       7,
+      23,
+      8,
+      10,
       28,
-      13
+      13,
+      15
      ],
-     "at": 1797525834859,
-     "full": false
+     "at": 1797532761049,
+     "full": true
     },
     "lres2": {
      "copa|alemanha3divisao|43": {
@@ -10715,7 +10891,7 @@
       {
        "at": 1797556320000,
        "n": 4,
-       "ts": 1797525916005
+       "ts": 1797532745354
       }
      ]
     },
@@ -25458,12 +25634,12 @@
      "at": 1797496709863
     },
     "seen": {
-     "PREGAME": 1797525916005,
+     "PREGAME": 1797532745354,
      "SQUAD": 1797525913007,
      "MARKET": 1797525883266,
      "CALENDAR": 1797455700066,
      "PREP": 1797440818568,
-     "TRAINING": 1797525862689,
+     "TRAINING": 1797532716084,
      "STADIUM": 1797496792482,
      "SPECIALISTS": 1797456737221,
      "SPONSORS": 1797335546119,
@@ -26014,39 +26190,41 @@
     "tactic": {
      "formation": "4-3-3 B",
      "playStyle": "Jogo de passe",
-     "pressure": 57,
-     "mentality": 59,
+     "pressure": 55,
+     "mentality": 56,
      "tempo": 57,
      "marking": "À zona",
      "offside": "Não",
-     "tackle": "Cuidadoso",
+     "tackle": "Normal",
      "advAttack": "Atacar apenas",
      "advMid": "Manter posições",
      "advDef": "Defender atrás",
      "rationale": [
-      "✅ Mantive a tática que vem ganhando (4-3-3 • Jogo de passe: 3V 0E 0D neste slot).",
-      "🤖 Vantagem expressiva de força de +31 (91 vs 60) jogando em casa contra rival CPU fraco na formação 4-4-2 B.",
-      "🤖 Setores muito superiores: ataque de 94 vs defesa de 61 e meio-campo de 89 vs 58 do rival.",
-      "🤖 Árbitro Rigoroso (termômetro laranja) exige rigor tático com desarme Cuidadoso e sem linha de impedimento.",
-      "🤖 Histórico e aprendizado reforçam o uso da tática base com Jogo de passe e proteção defensiva sólida.",
-      "Chance com esta tática: V 92% \/ E 4% \/ D 4% (rascunho: V 92% \/ E 4% \/ D 4%).",
-      "🧠 Aprendido nos seus 41 jogos (gols reais): Contra-ataque: gols do rival −33%; Estilo alto (controle): seus gols −21%, gols do rival −13%; Atacante a mais: seus gols −11%, gols do rival −22%; Jogo de passe: gols do rival −21%.",
-      "Base da comunidade (internet, web:osmcoach.com\/biblioteca) • trocado pelo que mais rendeu nos seus jogos (2,0 pts\/jogo em 3): 4-3-3 B • Jogo de passe • pressão 57 \/ estilo 55 \/ ritmo 57. Ajustada para este jogo: vantagem de 31: pressão total (estilo +6).",
-      "Força 31 pontos acima do rival (91 vs 60): rival bem mais fraco.",
-      "Meio-campo: 89 vs 58 do rival (vantagem de 31).",
-      "Ataque 94 vs defesa rival 61 (+33).",
-      "Árbitro Rigoroso (termômetro laranja): desarme Cuidadoso.",
-      "Aprendizado: Proteger a defesa: bloco mais compacto e sem linha de impedimento arriscada — mas os avançados ficam na frente para o contra-ataque. Mais presença na área: um atacante a mais ou \"Remate à vista\" quando a defesa rival for fraca.",
-      "Estilo Jogo de passe escolhido pelo histórico: 3V 0E 0D em 3 jogos."
+      "✅ Mantive a tática que vem ganhando (4-3-3 • Jogo de passe: 4V 0E 0D neste slot).",
+      "🤖 Mantido 4-3-3 B com Jogo de passe pois reduz gols do rival em -22% e supera amplamente o rival nos setores (ataque 94 vs 82, meio 91 vs 77).",
+      "🤖 Força superior em 11 pontos (92 vs 81) jogando com vantagem técnica para buscar a vitória fora de casa.",
+      "🤖 Árbitro com termômetro amarelo indica desarme Normal, evitando cartões desnecessários.",
+      "🤖 Atendido o aprendizado de maior presença ofensiva e aproveitamento do setor fraco do adversário.",
+      "Chance com esta tática: V 74% \/ E 15% \/ D 11% (rascunho: V 74% \/ E 15% \/ D 11%).",
+      "🧠 Aprendido nos seus 43 jogos (gols reais): Contra-ataque: gols do rival −33%; Estilo alto (controle): seus gols −21%, gols do rival −14%; Atacante a mais: seus gols −10%, gols do rival −23%; Jogo de passe: gols do rival −22%.",
+      "Base da comunidade (internet, web:osmcoach.com\/biblioteca) • trocado pelo que mais rendeu nos seus jogos (2,3 pts\/jogo em 4): 4-3-3 B • Jogo de passe • pressão 55 \/ estilo 53 \/ ritmo 57.",
+      "Força 11 pontos acima do rival (92 vs 81): rival mais fraco.",
+      "Meio-campo: 91 vs 77 do rival (vantagem de 14).",
+      "Ataque 94 vs defesa rival 82 (+12).",
+      "Árbitro Normal (termômetro amarelo): desarme Normal.",
+      "Rotação: Inao Oulai fora do XI (condição 0%, moral 7%).",
+      "Rotação: N. Paz fora do XI (condição 0%, moral 7%).",
+      "Aprendizado: Mais presença na área: um atacante a mais ou \"Remate à vista\" quando a defesa rival for fraca.",
+      "Rival humano: ele pode mudar a tática; confira o relatório antes do jogo."
      ],
      "ai": {
       "used": true,
       "by": "Gemini",
-      "secs": 2.1,
-      "why": "Vantagem expressiva de força de +31 (91 vs 60) jogando em casa contra rival CPU fraco na formação 4-4-2 B. Setores muito superiores: ataque de 94 vs defesa de 61 e meio-campo de 89 vs 58 do rival. Árbitro Rigoroso (termômetro laranja) exige rigor tático com desarme Cuidadoso e sem linha de impedimento. Histórico e aprendizado reforçam o uso da tática base com Jogo de passe e proteção defensiva sólida.",
+      "secs": 18.5,
+      "why": "Mantido 4-3-3 B com Jogo de passe pois reduz gols do rival em -22% e supera amplamente o rival nos setores (ataque 94 vs 82, meio 91 vs 77). Força superior em 11 pontos (92 vs 81) jogando com vantagem técnica para buscar a vitória fora de casa. Árbitro com termômetro amarelo indica desarme Normal, evitando cartões desnecessários. Atendido o aprendizado de maior presença ofensiva e aproveitamento do setor fraco do adversário.",
       "problem": ""
      },
-     "matchAt": 1797469920000,
+     "matchAt": 1797556320000,
      "lineup": [
       [
        {
@@ -26079,26 +26257,26 @@
       ],
       [
        {
-        "n": "Inao Oulai",
-        "s": 92,
-        "p": "MC"
-       },
-       {
         "n": "Kimmich",
         "s": 90,
         "p": "MCD"
        },
        {
+        "n": "Neymar",
+        "s": 85,
+        "p": "MCO"
+       },
+       {
         "n": "Rabiot",
         "s": 85,
-        "p": "MO"
+        "p": "MC"
        }
       ],
       [
        {
         "n": "lgor Jesus",
         "s": 100,
-        "p": "P"
+        "p": "PL"
        },
        {
         "n": "L. Martínez",
@@ -26108,41 +26286,41 @@
        {
         "n": "Osimhen",
         "s": 90,
-        "p": "PL"
+        "p": "P"
        }
       ]
      ],
-     "forRound": 19,
-     "rival": "VfB Stuttgart |l",
-     "diff": 31,
+     "forRound": 20,
+     "rival": "FC Ingolstadt",
+     "diff": 11,
      "refined": true,
      "ranking": [
       [
        "4-3-3",
-       1032
-      ],
-      [
-       "4-2-4",
-       1020
+       1002
       ],
       [
        "5-2-3",
-       1017
+       986
+      ],
+      [
+       "5-3-2",
+       980
       ],
       [
        "3-4-3",
-       1012
+       977
       ]
      ],
      "basis": {
       "rival.formation": "4-4-2 B",
       "rival.plan": "Jogar pelas alas",
-      "rival.marking": "Homem-a-homem",
+      "rival.marking": "À zona",
       "rival.offside": "Não",
       "rival.tackle": "Normal",
       "rival.secretTraining": "Não",
-      "rival.strength": "60",
-      "referee": "Rigoroso"
+      "rival.strength": "81",
+      "referee": "Normal"
      }
     },
     "tacticdone": {
@@ -26155,12 +26333,21 @@
       "label": "obra: Relvado"
      },
      "train_ATA": {
-      "at": 1797554656689,
-      "label": "treino: Igor Jesus (avançados)"
+      "at": 1797533056084,
+      "label": "treino: Igor Jesus (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1797554662689,
       "label": "treino: Angelo Stiller (médios)"
+     },
+     "train_DEF": {
+      "at": 1797554665084,
+      "label": "treino: Jarell Quansah (defesas)"
+     },
+     "train_GOL": {
+      "at": 1797554668084,
+      "label": "treino: Jonas Urbig (guarda-redes)"
      }
     },
     "tlog_R15": {
@@ -26381,6 +26568,40 @@
       "ATA": 8.5,
       "n": 8
      }
+    },
+    "tlog_R20": {
+     "round": 20,
+     "rival": "FC Ingolstadt",
+     "formation": "4-3-3 B",
+     "playStyle": "Jogo de passe",
+     "pressure": 55,
+     "mentality": 56,
+     "tempo": 57,
+     "advAttack": "Atacar apenas",
+     "advMid": "Manter posições",
+     "advDef": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "tackle": "Normal",
+     "myStrength": 92,
+     "rivalStrength": 81,
+     "human": true,
+     "home": false,
+     "battle": false,
+     "result": null,
+     "predW": 74,
+     "predE": 15,
+     "predD": 11,
+     "predPts": 2.37,
+     "rivalFormationRead": "4-4-2 B",
+     "rivalStyleRead": "Jogar pelas alas",
+     "rivalNick": "Bxnja RT",
+     "aiBy": "Gemini",
+     "aiWhy": "Mantido 4-3-3 B com Jogo de passe pois reduz gols do rival em -22% e supera amplamente o rival nos setores (ataque 94 vs 82, meio 91 vs 77). Força superior em 11 pontos (92 vs 81) jogando com vantagem técnica para buscar a vitória fora de casa. Árbitro com termômetro amarelo indica desarme Normal, e",
+     "mtype": "Liga",
+     "mid": "1|alemanha3divisao|43|20|fcingolstadt",
+     "eid": "emxjfgln91",
+     "cid": "1|emxjfgln91|Liga|R20"
     },
     "tlog_X1792297263_R25": {
      "round": 25,
@@ -28759,27 +28980,27 @@
      "UNI": {
       "name": null,
       "state": "empty",
-      "at": 1797525862689
+      "at": 1797532716084
      },
      "ATA": {
       "name": "IGOR JESUS",
       "state": "active",
-      "at": 1797525862689
+      "at": 1797532716084
      },
      "MEI": {
       "name": "ANGELO STILLER",
       "state": "active",
-      "at": 1797525862689
+      "at": 1797532716084
      },
      "DEF": {
-      "name": null,
-      "state": "empty",
-      "at": 1797525862689
+      "name": "JARELL QUANSAH",
+      "state": "active",
+      "at": 1797532716084
      },
      "GOL": {
-      "name": null,
-      "state": "empty",
-      "at": 1797525862689
+      "name": "JONAS URBIG",
+      "state": "active",
+      "at": 1797532716084
      }
     },
     "watch": {
@@ -28849,17 +29070,17 @@
     "whyalt": {
      "main": "4-3-3 B|Jogo de passe",
      "alt": {
-      "formation": "4-2-4 A",
-      "style": "Contra-ataque",
-      "pressure": 42,
-      "mentality": 71,
-      "tempo": 62,
-      "pts": 2.7953437878877008
+      "formation": "5-3-2",
+      "style": "Remate à vista",
+      "pressure": 55,
+      "mentality": 56,
+      "tempo": 69,
+      "pts": 2.756564137853742
      },
      "useful": false,
-     "gain": 0.0022462746285656365,
+     "gain": 0,
      "trigger": "",
-     "round": 19
+     "round": 20
     }
    },
    "players": [
@@ -28872,7 +29093,7 @@
      "cat": null,
      "str": null,
      "value": "20,6M",
-     "training": null,
+     "training": false,
      "forSale": false,
      "updatedAt": 1797525913007,
      "seenAt": 1797525913007
@@ -28942,7 +29163,7 @@
      "cat": "DEF",
      "str": 96,
      "value": "20,2M",
-     "training": false,
+     "training": true,
      "forSale": false,
      "updatedAt": 1797455671160,
      "seenAt": 1797525900512
@@ -29040,7 +29261,7 @@
      "cat": "GOL",
      "str": 89,
      "value": "11,2M",
-     "training": false,
+     "training": true,
      "forSale": false,
      "updatedAt": 1797525900512,
      "seenAt": 1797525900512
@@ -29068,7 +29289,7 @@
      "cat": "MEI",
      "str": 92,
      "value": "21,4M",
-     "training": null,
+     "training": false,
      "forSale": false,
      "updatedAt": 1797525894406,
      "seenAt": 1797525913007
@@ -30054,6 +30275,8 @@
     }
    ],
    "events": [
+    "1797532716084 treino: Treinos (tela de Treinamento): GOL Urbig, DEF Quansah, MEI Stiller, ATA lgor Jesus.",
+    "1797532699173 licao: Lição da IA depois da J19: Mantenha o Jogo de passe que apresentou bom aproveitamento e evite formações e estilos com desempenho abaixo do esperado contra humanos.",
     "1797525943315 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado.",
     "1797525913007 elenco: Contratação: Kimmith De.",
     "1797525913007 elenco: Nome mal lido removido: \"Kimmith De\" (lido poucas vezes; o jogador é \"Kimmich\").",
@@ -30111,9 +30334,7 @@
     "1797429682715 treino: Treinos (tela de Treinamento): GOL Carnesecchi, DEF Schlotterbeck, MEI Inao Oulai, UNI lgor Jesus.",
     "1797429668742 treino: Treinos (tela de Treinamento): GOL Carnesecchi, DEF Schlotterbeck, MEI Inao Oulai, ATA Osimhen, UNI lgor Jesus.",
     "1797429650014 treino: Treinos (tela de Treinamento): GOL Carnesecchi, DEF Schlotterbeck, MEI Inao Oulai, ATA Osimhen.",
-    "1797429075456 elenco: Vendido (estava à venda): Trezeguet.",
-    "1797429032253 elenco: Contratação: Nkunku por 11,3M.",
-    "1797422489343 treino: Treinos (tela de Treinamento): GOL Carnesecchi, DEF Schlotterbeck, MEI Inao Oulai, ATA Osimhen."
+    "1797429075456 elenco: Vendido (estava à venda): Trezeguet."
    ]
   },
   {
@@ -30129,13 +30350,13 @@
      "v": "Gibraltar",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "competitionType": {
      "v": "Liga",
      "conf": 0.7,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "home": {
      "v": "Casa",
@@ -30147,7 +30368,7 @@
      "v": "Europa Point",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "leaguePos": {
      "v": "5",
@@ -30309,13 +30530,13 @@
      "v": "11",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "roundTotal": {
      "v": "26",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "slot.state": {
      "v": "ativo",
@@ -55723,13 +55944,13 @@
      "v": "Brasileirāão Uzm",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525924281
+     "at": 1797532688555
     },
     "competitionType": {
      "v": "Liga",
      "conf": 0.7,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "home": {
      "v": "Casa",
@@ -55741,7 +55962,7 @@
      "v": "Red Bull Bragantino",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "leaguePos": {
      "v": "13",
@@ -55987,13 +56208,13 @@
      "v": "34",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "roundTotal": {
      "v": "43",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "slot.state": {
      "v": "ativo",
@@ -79548,13 +79769,13 @@
      "v": "Batalha De Grupos",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "competitionType": {
      "v": "Batalha",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "home": {
      "v": "Fora",
@@ -79566,7 +79787,7 @@
      "v": "Uzm Vs Ger",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "leaguePos": {
      "v": "4",
@@ -79728,7 +79949,7 @@
      "v": "Sim",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "rival.loginBonus": {
      "v": "+3%",
@@ -79812,13 +80033,13 @@
      "v": "4",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "roundTotal": {
      "v": "10",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797525918543
+     "at": 1797532688555
     },
     "slot.state": {
      "v": "ativo",
@@ -97918,7 +98139,7 @@
   },
   "bc": {
    "v": 119,
-   "at": 1797525911016
+   "at": 1797532733080
   },
   "coinsweb": {
    "ways": [
@@ -102182,6 +102403,12 @@
   }
  ],
  "sessions": [
+  {
+   "id": "S20261217-153750",
+   "startedAt": 1797532670402,
+   "endedAt": null,
+   "state": "recording"
+  },
   {
    "id": "S20261217-134206",
    "startedAt": 1797525726479,
@@ -106750,6 +106977,240 @@
   }
  ],
  "screens": [
+  {
+   "id": 64752,
+   "session": "S20261217-153750",
+   "at": 1797532763961,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 15,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64751,
+   "session": "S20261217-153750",
+   "at": 1797532761049,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 257,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64750,
+   "session": "S20261217-153750",
+   "at": 1797532755629,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 257,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64749,
+   "session": "S20261217-153750",
+   "at": 1797532754181,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 104,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64748,
+   "session": "S20261217-153750",
+   "at": 1797532745354,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 356,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64747,
+   "session": "S20261217-153750",
+   "at": 1797532743038,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 335,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64746,
+   "session": "S20261217-153750",
+   "at": 1797532739723,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 344,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64745,
+   "session": "S20261217-153750",
+   "at": 1797532736195,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 363,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64744,
+   "session": "S20261217-153750",
+   "at": 1797532733080,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 355,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64743,
+   "session": "S20261217-153750",
+   "at": 1797532716084,
+   "type": "TRAINING",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 540,
+   "extracted": 4,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64742,
+   "session": "S20261217-153750",
+   "at": 1797532713698,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 343,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797532713698_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64741,
+   "session": "S20261217-153750",
+   "at": 1797532710310,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 358,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797532710310_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64740,
+   "session": "S20261217-153750",
+   "at": 1797532706503,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 354,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797532706503_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64739,
+   "session": "S20261217-153750",
+   "at": 1797532702887,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 341,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797532702887_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64738,
+   "session": "S20261217-153750",
+   "at": 1797532699239,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 358,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797532699239_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64737,
+   "session": "S20261217-153750",
+   "at": 1797532696040,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 349,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797532696040_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64736,
+   "session": "S20261217-153750",
+   "at": 1797532693253,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 199,
+   "extracted": 0,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
+  {
+   "id": 64735,
+   "session": "S20261217-153750",
+   "at": 1797532688555,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 461,
+   "extracted": 0,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
   {
    "id": 64734,
    "session": "S20261217-134206",
@@ -158515,243 +158976,11 @@
    "ai": "none",
    "note": "dono do cabeçalho",
    "image": "imagens\/1797083999276_SQUAD_S1.jpg"
-  },
-  {
-   "id": 60752,
-   "session": "S20261212-105936",
-   "at": 1797083996335,
-   "type": "SQUAD",
-   "slot": 1,
-   "slotConf": 0.85,
-   "ocrChars": 273,
-   "extracted": 2,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": "imagens\/1797083996335_SQUAD_S1.jpg"
-  },
-  {
-   "id": 60751,
-   "session": "S20261212-105936",
-   "at": 1797083994071,
-   "type": "SQUAD",
-   "slot": 1,
-   "slotConf": 0.85,
-   "ocrChars": 271,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": "imagens\/1797083994071_SQUAD_S1.jpg"
-  },
-  {
-   "id": 60750,
-   "session": "S20261212-105936",
-   "at": 1797083990490,
-   "type": "SQUAD",
-   "slot": 1,
-   "slotConf": 0.85,
-   "ocrChars": 275,
-   "extracted": 4,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": "imagens\/1797083990490_SQUAD_S1.jpg"
-  },
-  {
-   "id": 60749,
-   "session": "S20261212-105936",
-   "at": 1797083984945,
-   "type": "SQUAD",
-   "slot": 1,
-   "slotConf": 0.85,
-   "ocrChars": 403,
-   "extracted": 4,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": "imagens\/1797083984945_SQUAD_S1.jpg"
-  },
-  {
-   "id": 60748,
-   "session": "S20261212-105936",
-   "at": 1797083982365,
-   "type": "PREGAME",
-   "slot": 1,
-   "slotConf": 0.95,
-   "ocrChars": 466,
-   "extracted": 0,
-   "ai": "none",
-   "note": "troca sem central",
-   "image": "imagens\/1797083982365_PREGAME_S1.jpg"
-  },
-  {
-   "id": 60747,
-   "session": "S20261212-105936",
-   "at": 1797083977214,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 470,
-   "extracted": 0,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": "imagens\/1797083977214_PREGAME_S3.jpg"
-  },
-  {
-   "id": 60746,
-   "session": "S20261212-105803",
-   "at": 1797083897527,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 474,
-   "extracted": 0,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": "imagens\/1797083897527_PREGAME_S3.jpg"
-  },
-  {
-   "id": 60745,
-   "session": "S20261212-105803",
-   "at": 1797083892270,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 369,
-   "extracted": 1,
-   "ai": "none",
-   "note": "plantel do rival do slot",
-   "image": "imagens\/1797083892270_SQUAD_S3.jpg"
-  },
-  {
-   "id": 60744,
-   "session": "S20261212-105803",
-   "at": 1797083889752,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 472,
-   "extracted": 0,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": "imagens\/1797083889752_PREGAME_S3.jpg"
-  },
-  {
-   "id": 60743,
-   "session": "S20261212-105803",
-   "at": 1797083886105,
-   "type": "HUB",
-   "slot": 0,
-   "slotConf": 1,
-   "ocrChars": 423,
-   "extracted": 1,
-   "ai": "none",
-   "note": "central",
-   "image": null
-  },
-  {
-   "id": 60742,
-   "session": "S20261212-105803",
-   "at": 1797083884405,
-   "type": "OTHER_OSM",
-   "slot": 0,
-   "slotConf": 0,
-   "ocrChars": 276,
-   "extracted": 0,
-   "ai": "none",
-   "note": "sem slot",
-   "image": null
-  },
-  {
-   "id": 60741,
-   "session": "S20261212-102709",
-   "at": 1797083821157,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 274,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60740,
-   "session": "S20261212-102709",
-   "at": 1797083813128,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 457,
-   "extracted": 0,
-   "ai": "done",
-   "note": "IA leu o pré-jogo: Adversário, Casa\/fora, Apelido do rival, Humano?, Próxima rodada, Árbitro (0 novo(s))",
-   "image": "imagens\/1797083813128_PREGAME_S3.jpg"
-  },
-  {
-   "id": 60739,
-   "session": "S20261212-102709",
-   "at": 1797083810405,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 467,
-   "extracted": 0,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": null
-  },
-  {
-   "id": 60738,
-   "session": "S20261212-102709",
-   "at": 1797083765649,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 464,
-   "extracted": 2,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": null
-  },
-  {
-   "id": 60737,
-   "session": "S20261212-102709",
-   "at": 1797083760340,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 274,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60736,
-   "session": "S20261212-102709",
-   "at": 1797083756258,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 283,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60735,
-   "session": "S20261212-102709",
-   "at": 1797083753287,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 274,
-   "extracted": 5,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
   }
  ],
  "learning": [
+  "1797532716084 S1 treino: Treinos (tela de Treinamento): GOL Urbig, DEF Quansah, MEI Stiller, ATA lgor Jesus.",
+  "1797532699173 S1 licao: Lição da IA depois da J19: Mantenha o Jogo de passe que apresentou bom aproveitamento e evite formações e estilos com desempenho abaixo do esperado contra humanos.",
   "1797525943315 S1 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado.",
   "1797525930149 S4 licao: Lição da IA depois da J4: Evite o estilo Jogar pelas alas devido ao baixo retorno histórico. Prefira manter o Jogo de passe para aproveitar melhor a posse.",
   "1797525925374 S3 licao: Lição da IA depois da J34: Evite repetir formações e estilos que perderam recentemente e prefira o Jogo de passe, que apresenta melhor média de pontos.",
@@ -161749,15 +161978,17 @@
   "1794074860899 S2 elenco: Evolução reiniciada: o time do slot mudou para Liefering.",
   "1794074860899 S2 elenco: Contratação: Hudson-Odoi.",
   "1794073243519 S1 elenco: Elenco conferido: Maquire não apareceu na leitura completa e saiu da lista.",
-  "1794072972863 S2 diretoria: Valor do plantel no fim: 57.4M.",
-  "1794072959648 S2 diretoria: Classificação: Liefering estava em 11º com 3 pts (gols 2-7).",
-  "1794072926687 S2 temporada: Competição nova detectada (rodada 6 depois de 22 jogadas): a anterior foi arquivada; o aprendizado das táticas continua."
+  "1794072972863 S2 diretoria: Valor do plantel no fim: 57.4M."
  ],
  "pipeline": [
-  "15:21:32  Dicas semanais: Ainda não é hora (próxima janela estimada).",
-  "15:21:48  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 14118 ms",
-  "15:21:50  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 1135 ms",
-  "15:22:32  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+  "16:04:09  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16:04:16  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 5091 ms",
+  "16:04:16  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 855 ms",
+  "16:05:09  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16:24:35  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 6569 ms",
+  "16:25:27  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "16:35:20  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats FALHOU em 30008 ms: IllegalArgumentException URL não autorizada: https:\/\/mpsfooytlswujoqzkppg.supabase.co\/rest\/v1\/rpc\/wf_stat",
+  "16:35:48  Dicas semanais: Ainda não é hora (próxima janela estimada)."
  ],
  "live": []
 }
