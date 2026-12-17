@@ -1,22 +1,22 @@
 DIAGNÓSTICO DO MOTOR — OSM AI Coach
-Jogos com resultado lido: 253 (de 317 registros). Só o que foi lido; sem leitura = fora.
+Jogos com resultado lido: 254 (de 317 registros). Só o que foi lido; sem leitura = fora.
 
 GERAL
-• 115V 54E 84D • 1,58 pts/jogo • aproveitamento 53%
-• Gols: 107–73 em 61 jogos com placar (média 1,75 a favor, 1,20 contra); marcou em 49, sem sofrer em 20
-• Remates (jogos com os 2 lados lidos: 153): 10,58 a favor × 9,52 contra por jogo
-• Liga: 54V 22E 27D (1,79 pts/jogo, 103 jogos)
+• 115V 54E 85D • 1,57 pts/jogo • aproveitamento 52%
+• Gols: 107–74 em 62 jogos com placar (média 1,73 a favor, 1,19 contra); marcou em 49, sem sofrer em 20
+• Remates (jogos com os 2 lados lidos: 154): 10,60 a favor × 9,52 contra por jogo
+• Liga: 54V 22E 28D (1,77 pts/jogo, 104 jogos)
 • Copa: 3V 0E 3D (1,50 pts/jogo, 6 jogos)
 • Sem marca: 50V 31E 50D (1,38 pts/jogo, 131 jogos)
 • Batalha: 8V 1E 4D (1,92 pts/jogo, 13 jogos)
 
 HUMANO × CPU
-• Contra humano: 1,25 pts/jogo (56V 40E 70D, 166 jogos) — neutro
+• Contra humano: 1,25 pts/jogo (56V 40E 71D, 167 jogos) — neutro
 • Contra CPU: 3,00 pts/jogo (36V 0E 0D, 36 jogos) — funcionando
 
 TÁTICA × RIVAL HUMANO / CPU (jogos, pts/jogo, com tática jogada confirmada)
-Contra HUMANO (166 jogos, 30 confirmados)
-• 4-3-3 A • Jogar pelas alas: 60 jogos, 1,58 pts/jogo (28V 11E 21D), 13 confirmados
+Contra HUMANO (167 jogos, 31 confirmados)
+• 4-3-3 A • Jogar pelas alas: 61 jogos, 1,56 pts/jogo (28V 11E 22D), 14 confirmados
 • 4-3-3 B • Jogo de passe: 22 jogos, 1,27 pts/jogo (7V 7E 8D), 6 confirmados
 • 4-3-3 B • Jogar pelas alas: 15 jogos, 2,00 pts/jogo (9V 3E 3D), 1 confirmado
 • 5-2-3 B • Remate à vista: 9 jogos, 0,67 pts/jogo (1V 3E 5D), 0 confirmados
@@ -64,11 +64,11 @@ Contra CPU (36 jogos, 13 confirmados)
   Rival não identificado (humano ou CPU) fica fora. Confirmado = tática jogada lida inteira neste jogo.
 
 CASA × FORA
-• Fora: 1,38 pts/jogo (49V 25E 51D, 125 jogos) — neutro
+• Fora: 1,37 pts/jogo (49V 25E 52D, 126 jogos) — neutro
 • Em casa: 1,77 pts/jogo (64V 27E 33D, 124 jogos) — neutro
 
 TÁTICAS JOGADAS (confirmadas na tela Tática)
-• 4-3-3 A • Jogar pelas alas: 2,19 pts/jogo (15V 1E 5D, 21 jogos) — funcionando
+• 4-3-3 A • Jogar pelas alas: 2,09 pts/jogo (15V 1E 6D, 22 jogos) — funcionando
 • 4-3-3 B • Jogo de passe: 1,33 pts/jogo (2V 2E 2D, 6 jogos) — neutro
 • 4-3-3 A • Jogo de passe: 3,00 pts/jogo (4V 0E 0D, 4 jogos) — funcionando
 • 3-4-3 B • Remate à vista: 3,00 pts/jogo (2V 0E 0D, 2 jogos) — poucos jogos
@@ -121,7 +121,7 @@ TÁTICAS SÓ SUGERIDAS (aplicação NÃO confirmada)
   Pode ter sido outra tática no jogo; use como pista, não como prova.
 
 MINHA FORMAÇÃO (jogada confirmada)
-• 4-3-3 A: 2,35 pts/jogo (20V 1E 5D, 26 jogos) — funcionando
+• 4-3-3 A: 2,26 pts/jogo (20V 1E 6D, 27 jogos) — funcionando
 • 4-3-3 B: 1,14 pts/jogo (2V 2E 3D, 7 jogos) — neutro
 • 5-3-2: 1,33 pts/jogo (1V 1E 1D, 3 jogos) — neutro
 • 3-4-3 B: 3,00 pts/jogo (2V 0E 0D, 2 jogos) — poucos jogos
@@ -132,7 +132,7 @@ MINHA FORMAÇÃO (jogada confirmada)
 
 CONTRA O ESTILO DO RIVAL
 • Jogar pelas alas: 1,22 pts/jogo (31V 22E 41D, 94 jogos) — neutro
-• Jogo de passe: 1,55 pts/jogo (22V 10E 17D, 49 jogos) — neutro
+• Jogo de passe: 1,52 pts/jogo (22V 10E 18D, 50 jogos) — neutro
 • Remate à vista: 2,35 pts/jogo (17V 3E 3D, 23 jogos) — funcionando
 • Contra-ataque: 1,72 pts/jogo (9V 4E 5D, 18 jogos) — neutro
 • Bola longa: 2,50 pts/jogo (10V 0E 2D, 12 jogos) — funcionando
@@ -147,12 +147,12 @@ CONTRA A FORMAÇÃO DO RIVAL
 • 4-5-1: 1,71 pts/jogo (3V 3E 1D, 7 jogos) — neutro
 • 5-3-2: 1,50 pts/jogo (3V 0E 3D, 6 jogos) — neutro
 • 5-2-3 A: 1,40 pts/jogo (2V 1E 2D, 5 jogos) — neutro
-• 3-4-3 B: 0,67 pts/jogo (0V 2E 1D, 3 jogos) — atenção
+• 3-4-3 B: 0,50 pts/jogo (0V 2E 2D, 4 jogos) — atenção
 • 4-2-4 B: 3,00 pts/jogo (2V 0E 0D, 2 jogos) — poucos jogos
 • 4-2-3-1: 2,00 pts/jogo (1V 1E 0D, 2 jogos) — poucos jogos
 
 FORÇA RELATIVA DO RIVAL
-• azarão (−9 a −3): 0,84 pts/jogo (11V 14E 31D, 56 jogos) — atenção
+• azarão (−9 a −3): 0,82 pts/jogo (11V 14E 32D, 57 jogos) — atenção
 • favorito forte (≥ +10): 2,92 pts/jogo (48V 2E 0D, 50 jogos) — funcionando
 • força desconhecida: 1,57 pts/jogo (20V 12E 14D, 46 jogos) — neutro
 • parelho (−2 a +2): 1,33 pts/jogo (16V 12E 17D, 45 jogos) — neutro
@@ -161,7 +161,7 @@ FORÇA RELATIVA DO RIVAL
 
 POR SLOT
 • Slot 1: 2,18 pts/jogo (48V 11E 12D, 71 jogos) — funcionando
-• Slot 2: 1,89 pts/jogo (36V 9E 17D, 62 jogos) — neutro
+• Slot 2: 1,86 pts/jogo (36V 9E 18D, 63 jogos) — neutro
 • Slot 3: 1,01 pts/jogo (17V 25E 33D, 75 jogos) — neutro
 • Slot 4: 1,13 pts/jogo (14V 9E 22D, 45 jogos) — neutro
 
@@ -170,7 +170,7 @@ O QUE FUNCIONOU (≥3 jogos, ≥2,0 pts/jogo)
 • 4-3-3 • Jogar pelas alas: 3,00 pts/jogo (4V 0E 0D, 4 jogos) — funcionando
 • 3-2-3-2 • Jogo de passe: 2,50 pts/jogo (3V 1E 0D, 4 jogos) — funcionando
 • 4-3-3 B • Jogar pelas alas: 2,33 pts/jogo (13V 3E 2D, 18 jogos) — funcionando
-• 4-3-3 A • Jogar pelas alas: 2,19 pts/jogo (15V 1E 5D, 21 jogos) — funcionando
+• 4-3-3 A • Jogar pelas alas: 2,09 pts/jogo (15V 1E 6D, 22 jogos) — funcionando
 
 O QUE NÃO FUNCIONOU (≥3 jogos, ≤1,0 pts/jogo)
 • 4-5-1 • Contra-ataque: 0,00 pts/jogo (0V 0E 3D, 3 jogos) — atenção
@@ -182,11 +182,11 @@ O QUE NÃO FUNCIONOU (≥3 jogos, ≤1,0 pts/jogo)
 • 5-3-2 • Remate à vista: 0,80 pts/jogo (1V 1E 3D, 5 jogos) — atenção
 
 COBERTURA DOS DADOS
-• 253 jogos com resultado • 61 com placar • 153 com remates • 43 com tática jogada confirmada
+• 254 jogos com resultado • 62 com placar • 154 com remates • 44 com tática jogada confirmada
 • 210 jogo(s) sem tática confirmada: o motor não sabe com certeza o que foi jogado neles (abra a tela Tática do OSM antes dos jogos).
 
 APRENDIZADO DO MOTOR (o que pode bonificar, punir ou vetar)
-• Entram: 42 registro(s) com partida inequívoca, resultado e tática jogada INTEIRA confirmada
+• Entram: 43 registro(s) com partida inequívoca, resultado e tática jogada INTEIRA confirmada
 • Ficam de fora (165): partida sem identidade confirmada: 131; registro legado (sem leitura da tática jogada): 16; configuração jogada só parcial: 9; tática jogada não confirmada: 9
 • Os de fora continuam no total de resultados acima (descritivo), mas não influenciam formação, estilo nem slider.
 
@@ -202,7 +202,7 @@ JOGO DECISIVO (pedidos à IA; só registro, NÃO pesa na tática até haver resu
 O QUE A IA APRENDEU (lições dos últimos jogos)
 • S1: Mantenha a formação 4-3-3 com o estilo Jogo de passe, que apresenta melhor aproveitamento histórico. Evite o estilo Contra-ataque, pois acumula menor pontuação por jogo. — evitar: {"formation":"","style":"Contra-ataque"} — preferir: {"formation":"4-3-3","style":"Jogo de passe"}
 • S2: Evite a formação 5-2-3 com contra-ataque após a última derrota. Prefira manter o 4-3-3 com Jogar pelas alas, tática que garantiu uma goleada recente contra rivais mais fracos. — evitar: {"formation":"5-2-3","style":"Contra-ataque"} — preferir: {"formation":"4-3-3","style":"Jogar pelas alas"}
-• S3: Priorize manter a bola e criar jogadas pelos flancos, usando 4‑3‑3 com passe rápido ou 3‑4‑3 para finalizações rápidas. — evitar: {"formation":"","style":"Contra-ataque"}, {"formation":"4-5-1","style":""} — preferir: {"formation":"4-3-3","style":"Jogo de passe"}, {"formation":"3-4-3","style":"Remate à vista"}
-• S4: Mantenha a 4-3-3 e o Jogo de passe, que apresentam bom desempenho e superaram o último desafio. Evite formações e estilos com pior aproveitamento histórico. — evitar: {"formation":"5-3-2","style":"Contra-ataque"} — preferir: {"formation":"4-3-3","style":"Jogo de passe"}
+• S3: Evite repetir formações e estilos que perderam recentemente e prefira o Jogo de passe, que apresenta melhor média de pontos. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"}, {"formation":"4-4-2","style":"Contra-ataque"} — preferir: {"formation":"","style":"Jogo de passe"}, {"formation":"3-4-3","style":""}
+• S4: Evite o estilo Jogar pelas alas devido ao baixo retorno histórico. Prefira manter o Jogo de passe para aproveitar melhor a posse. — evitar: {"formation":"","style":"Jogar pelas alas"} — preferir: {"formation":"","style":"Jogo de passe"}
 
 LIMITES: amostra pequena; correlação não é causa; Liga, Copa e Batalha nunca são somadas na análise do motor.
