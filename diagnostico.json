@@ -1,5 +1,5 @@
 {
- "at": 1797521376993,
+ "at": 1797532259846,
  "lastError": null,
  "app": {
   "version": "5.0.574",
@@ -33,26 +33,26 @@
    "compat",
    "openrouter"
   ],
-  "usedToday": 3,
+  "usedToday": 8,
   "blocks": {
    "gemini-3.8-flash": "20261010",
    "gemini-3.7-flash": "20261014",
    "55db6411|search:gemini-3.8-flash": "20261215",
    "gone|gemini-2.0-flash": "1795891530350",
-   "8060bc71|search:gemini-3.7-flash": "20261216",
+   "8060bc71|search:gemini-3.7-flash": "20261217",
    "a44fab9c|search:gemini-3.8-flash": "20261215",
    "ab7d712f|search:gemini-3.5-flash": "20261014",
-   "55db6411|search:gemini-3.7-flash": "20261216",
+   "55db6411|search:gemini-3.7-flash": "20261217",
    "gone|gemini-2.0-flash-lite": "1795891531129",
    "8060bc71|search:gemini-3.8-flash": "20261215",
    "gone|gemini-2.5-flash-lite": "1795891530647",
    "ab7d712f|search:gemini-3.7-flash": "20261014",
    "gone|gemini-2.5-flash": "1795891530128",
-   "a44fab9c|search:gemini-3.7-flash": "20261216",
-   "8060bc71|search:gemini-3.6-flash": "20261216",
+   "a44fab9c|search:gemini-3.7-flash": "20261217",
+   "8060bc71|search:gemini-3.6-flash": "20261217",
    "ab7d712f|search:gemini-3.8-flash": "20261014",
-   "a44fab9c|search:gemini-3.6-flash": "20261216",
-   "55db6411|search:gemini-3.6-flash": "20261216",
+   "a44fab9c|search:gemini-3.6-flash": "20261217",
+   "55db6411|search:gemini-3.6-flash": "20261217",
    "ab7d712f|search:gemini-3.6-flash": "20261014",
    "a44fab9c|search:gemini-3.5-flash": "20261215",
    "8060bc71|search:gemini-3.5-flash": "20261215",
@@ -75,7 +75,7 @@
    "labels": []
   },
   "world_clean_v1": "1",
-  "events_ok_at": "1797502867447",
+  "events_ok_at": "1797525923399",
   "news_evo1": "1",
   "gemini_model": "auto",
   "engine_tree": "content:\/\/com.android.externalstorage.documents\/tree\/primary%3ADownload%2FOSM%2FDiagn%C3%B3stico%20Motor",
@@ -96,8 +96,8 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1797415399706",
-  "diaggit_status": "Enviado 17\/12 08:03: diagnostico.json, diagnostico-motor.txt, diagnostico.zip",
-  "world_last_tick": "1797507899284",
+  "diaggit_status": "Enviado 17\/12 12:30: diagnostico.json, diagnostico.zip",
+  "world_last_tick": "1797531692335",
   "preferred_provider": "auto",
   "world_sb_key": {
    "count": 1,
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"767aeeff830597b47b8c1c4e068cd94e76374f28\",\"diagnostico-motor.txt\":\"97598c171f71c488df8a5c9a116d566b6556f983\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"fcd949f470959999178c9f336d118ba84704274f\",\"diagnostico-motor.txt\":\"97598c171f71c488df8a5c9a116d566b6556f983\"}",
   "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -127,12 +127,12 @@
   },
   "compat_model_resolved": "openai\/gpt-oss-120b",
   "diaggit_repo": "leandrozzy\/osm-coach-diagnosticos",
-  "world_sb_cursor": "1797436924908",
+  "world_sb_cursor": "1797525773993",
   "world_cloud_at": "1797495134483",
   "settings_v3": "1",
   "form_reset_v2": "1",
   "settings_v2": "1",
-  "a11y_probe": "{\"at\":1797507979972,\"package\":\"com.gamebasics.osm\",\"nodes\":86,\"withText\":53,\"withViewId\":0,\"truncated\":false,\"verdict\":\"o OSM expõe texto: 53 de 86 nós têm texto\",\"sample\":[{\"t\":\"5,1M\",\"cls\":\"TextView\",\"id\":null,\"l\":248,\"t0\":19,\"r\":411,\"b\":61},{\"t\":\"124\",\"cls\":\"TextView\",\"id\":null,\"l\":508,\"t0\":20,\"r\":585,\"b\":62},{\"t\":\"+\",\"cls\":\"TextView\",\"id\":null,\"l\":587,\"t0\":6,\"r\":610,\"b\":69},{\"t\":\"+3%\",\"cls\":\"TextView\",\"id\":null,\"l\":767,\"t0\":229,\"r\":874,\"b\":334},{\"t\":\"Fenerbahçe\",\"cls\":\"TextView\",\"id\":null,\"l\":9,\"t0\":368,\"r\":1125,\"b\":424},{\"t\":\"FalcaoSmith\",\"cls\":\"TextView\",\"id\":null,\"l\":532,\"t0\":424,\"r\":651,\"b\":467},{\"t\":\"GER\",\"cls\":\"TextView\",\"id\":null,\"l\":431,\"t0\":502,\"r\":460,\"b\":535},{\"t\":\"321 106\",\"cls\":\"TextView\",\"id\":null,\"l\":621,\"t0\":502,\"r\":735,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":474,\"t0\":528,\"r\":519,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":521,\"t0\":528,\"r\":566,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":568,\"t0\":528,\"r\":613,\"b\":573},{\"t\":\"D\",\"cls\":\"TextView\",\"id\":null,\"l\":615,\"t0\":528,\"r\":660,\"b\":573},{\"t\":\"Jornada 5\",\"cls\":\"TextView\",\"id\":null,\"l\":1134,\"t0\":107,\"r\":1314,\"b\":165},{\"t\":\"11h 30m 23s\",\"cls\":\"TextView\",\"id\":null,\"l\":1167,\"t0\":178,\"r\":1282,\"b\":218},{\"t\":\"Árbitro\",\"cls\":\"TextView\",\"id\":null,\"l\":1240,\"t0\":489,\"r\":1298,\"b\":525},{\"t\":\"+3%\",\"cls\":\"TextView\",\"id\":null,\"l\":1574,\"t0\":229,\"r\":1681,\"b\":334},{\"t\":\"Çaykur Rizespor\",\"cls\":\"TextView\",\"id\":null,\"l\":1323,\"t0\":368,\"r\":2439,\"b\":424},{\"t\":\"leandrozzy\",\"cls\":\"TextView\",\"id\":null,\"l\":1851,\"t0\":424,\"r\":1960,\"b\":467},{\"t\":\"UZM\",\"cls\":\"TextView\",\"id\":null,\"l\":1739,\"t0\":502,\"r\":1774,\"b\":535},{\"t\":\"363 638\",\"cls\":\"TextView\",\"id\":null,\"l\":1932,\"t0\":502,\"r\":2053,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1788,\"t0\":528,\"r\":1833,\"b\":573},{\"t\":\"D\",\"cls\":\"TextView\",\"id\":null,\"l\":1835,\"t0\":528,\"r\":1880,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1882,\"t0\":528,\"r\":1927,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":1929,\"t0\":528,\"r\":1974,\"b\":573},{\"t\":\"JOGO RÁPIDO\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":682,\"r\":728,\"b\":718},{\"t\":\"5d\",\"cls\":\"TextView\",\"id\":null,\"l\":768,\"t0\":656,\"r\":789,\"b\":692},{\"t\":\"17\\\/18 PONTOS\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":756,\"r\":775,\"b\":801},{\"t\":\"PREPARAÇÃO PARA O JOGO\",\"cls\":\"TextView\",\"id\":null,\"l\":969,\"t0\":682,\"r\":1590,\"b\":718},{\"t\":\"BOM\",\"cls\":\"TextView\",\"id\":null,\"l\":978,\"t0\":756,\"r\":1581,\"b\":801},{\"t\":\"6h 39m 57s\",\"cls\":\"TextView\",\"id\":null,\"l\":1787,\"t0\":774,\"r\":1882,\"b\":810},{\"t\":\"EM FORMA\",\"cls\":\"TextView\",\"id\":null,\"l\":2198,\"t0\":785,\"r\":2288,\"b\":821},{\"t\":\"3d\",\"cls\":\"TextView\",\"id\":null,\"l\":55,\"t0\":878,\"r\":75,\"b\":914},{\"t\":\"MAIS EM BREVE\",\"cls\":\"TextView\",\"id\":null,\"l\":42,\"t0\":1013,\"r\":374,\"b\":1058},{\"t\":\"1d 12h 13m 41s\",\"cls\":\"TextView\",\"id\":null,\"l\":1493,\"t0\":878,\"r\":1612,\"b\":914},{\"t\":\"VEM AÍ ALGO LENDÁRIO...\",\"cls\":\"TextView\",\"id\":null,\"l\":648,\"t0\":933,\"r\":1459,\"b\":969},{\"t\":\"2\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":861,\"r\":1690,\"b\":868},{\"t\":\"EYUPSPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":861,\"r\":2413,\"b\":862},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":861,\"r\":2422,\"b\":862},{\"t\":\"3\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":872,\"r\":1690,\"b\":917},{\"t\":\"GENÇLERBIRLIGI\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":878,\"r\":2413,\"b\":911},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":878,\"r\":2422,\"b\":911},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":921,\"r\":1690,\"b\":966},{\"t\":\"ÇAYKUR RIZESPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":927,\"r\":2413,\"b\":960},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":927,\"r\":2422,\"b\":960},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":970,\"r\":1690,\"b\":1015},{\"t\":\"KOCAELISPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":976,\"r\":2413,\"b\":1009},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":976,\"r\":2422,\"b\":1009},{\"t\":\"6\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":1019,\"r\":1690,\"b\":1064},{\"t\":\"FENERBAHÇE\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1025,\"r\":2412,\"b\":1058},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":2412,\"t0\":1025,\"r\":2422,\"b\":1058},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":1068,\"r\":1690,\"b\":1076},{\"t\":\"GALATASARAY\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1074,\"r\":2412,\"b\":1076},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":2412,\"t0\":1074,\"r\":2422,\"b\":1076}]}",
+  "a11y_probe": "{\"at\":1797525931539,\"package\":\"com.gamebasics.osm\",\"nodes\":86,\"withText\":53,\"withViewId\":0,\"truncated\":false,\"verdict\":\"o OSM expõe texto: 53 de 86 nós têm texto\",\"sample\":[{\"t\":\"11,1M\",\"cls\":\"TextView\",\"id\":null,\"l\":248,\"t0\":19,\"r\":411,\"b\":61},{\"t\":\"119\",\"cls\":\"TextView\",\"id\":null,\"l\":508,\"t0\":20,\"r\":585,\"b\":62},{\"t\":\"+\",\"cls\":\"TextView\",\"id\":null,\"l\":587,\"t0\":6,\"r\":610,\"b\":69},{\"t\":\"+3%\",\"cls\":\"TextView\",\"id\":null,\"l\":767,\"t0\":229,\"r\":874,\"b\":334},{\"t\":\"Fenerbahçe\",\"cls\":\"TextView\",\"id\":null,\"l\":9,\"t0\":368,\"r\":1125,\"b\":424},{\"t\":\"FalcaoSmith\",\"cls\":\"TextView\",\"id\":null,\"l\":532,\"t0\":424,\"r\":651,\"b\":467},{\"t\":\"GER\",\"cls\":\"TextView\",\"id\":null,\"l\":431,\"t0\":502,\"r\":460,\"b\":535},{\"t\":\"321 106\",\"cls\":\"TextView\",\"id\":null,\"l\":621,\"t0\":502,\"r\":735,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":474,\"t0\":528,\"r\":519,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":521,\"t0\":528,\"r\":566,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":568,\"t0\":528,\"r\":613,\"b\":573},{\"t\":\"D\",\"cls\":\"TextView\",\"id\":null,\"l\":615,\"t0\":528,\"r\":660,\"b\":573},{\"t\":\"Jornada 5\",\"cls\":\"TextView\",\"id\":null,\"l\":1134,\"t0\":107,\"r\":1314,\"b\":165},{\"t\":\"6h 31m 11s\",\"cls\":\"TextView\",\"id\":null,\"l\":1175,\"t0\":178,\"r\":1274,\"b\":218},{\"t\":\"Árbitro\",\"cls\":\"TextView\",\"id\":null,\"l\":1240,\"t0\":489,\"r\":1298,\"b\":525},{\"t\":\"+3%\",\"cls\":\"TextView\",\"id\":null,\"l\":1574,\"t0\":229,\"r\":1681,\"b\":334},{\"t\":\"Çaykur Rizespor\",\"cls\":\"TextView\",\"id\":null,\"l\":1323,\"t0\":368,\"r\":2439,\"b\":424},{\"t\":\"leandrozzy\",\"cls\":\"TextView\",\"id\":null,\"l\":1851,\"t0\":424,\"r\":1960,\"b\":467},{\"t\":\"UZM\",\"cls\":\"TextView\",\"id\":null,\"l\":1740,\"t0\":502,\"r\":1775,\"b\":535},{\"t\":\"362 641\",\"cls\":\"TextView\",\"id\":null,\"l\":1933,\"t0\":502,\"r\":2051,\"b\":549},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1788,\"t0\":528,\"r\":1833,\"b\":573},{\"t\":\"D\",\"cls\":\"TextView\",\"id\":null,\"l\":1835,\"t0\":528,\"r\":1880,\"b\":573},{\"t\":\"V\",\"cls\":\"TextView\",\"id\":null,\"l\":1882,\"t0\":528,\"r\":1927,\"b\":573},{\"t\":\"E\",\"cls\":\"TextView\",\"id\":null,\"l\":1929,\"t0\":528,\"r\":1974,\"b\":573},{\"t\":\"JOGO RÁPIDO\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":682,\"r\":728,\"b\":718},{\"t\":\"5d\",\"cls\":\"TextView\",\"id\":null,\"l\":768,\"t0\":656,\"r\":789,\"b\":692},{\"t\":\"17\\\/18 PONTOS\",\"cls\":\"TextView\",\"id\":null,\"l\":200,\"t0\":756,\"r\":775,\"b\":801},{\"t\":\"PREPARAÇÃO PARA O JOGO\",\"cls\":\"TextView\",\"id\":null,\"l\":969,\"t0\":682,\"r\":1590,\"b\":718},{\"t\":\"BOM\",\"cls\":\"TextView\",\"id\":null,\"l\":978,\"t0\":756,\"r\":1581,\"b\":801},{\"t\":\"1h 40m 47s\",\"cls\":\"TextView\",\"id\":null,\"l\":1788,\"t0\":774,\"r\":1880,\"b\":810},{\"t\":\"VENDER JOGADORES\",\"cls\":\"TextView\",\"id\":null,\"l\":2159,\"t0\":785,\"r\":2328,\"b\":821},{\"t\":\"3d\",\"cls\":\"TextView\",\"id\":null,\"l\":55,\"t0\":878,\"r\":75,\"b\":914},{\"t\":\"MAIS EM BREVE\",\"cls\":\"TextView\",\"id\":null,\"l\":42,\"t0\":1013,\"r\":374,\"b\":1058},{\"t\":\"1d 7h 14m 29s\",\"cls\":\"TextView\",\"id\":null,\"l\":1500,\"t0\":878,\"r\":1612,\"b\":914},{\"t\":\"VEM AÍ ALGO LENDÁRIO...\",\"cls\":\"TextView\",\"id\":null,\"l\":648,\"t0\":933,\"r\":1466,\"b\":969},{\"t\":\"2\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":861,\"r\":1690,\"b\":868},{\"t\":\"EYUPSPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":861,\"r\":2413,\"b\":862},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":861,\"r\":2422,\"b\":862},{\"t\":\"3\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":872,\"r\":1690,\"b\":917},{\"t\":\"GENÇLERBIRLIGI\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":878,\"r\":2413,\"b\":911},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":878,\"r\":2422,\"b\":911},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":921,\"r\":1690,\"b\":966},{\"t\":\"ÇAYKUR RIZESPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":927,\"r\":2413,\"b\":960},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":927,\"r\":2422,\"b\":960},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":970,\"r\":1690,\"b\":1015},{\"t\":\"KOCAELISPOR\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":976,\"r\":2413,\"b\":1009},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":2413,\"t0\":976,\"r\":2422,\"b\":1009},{\"t\":\"6\",\"cls\":\"TextView\",\"id\":null,\"l\":1680,\"t0\":1019,\"r\":1690,\"b\":1064},{\"t\":\"FENERBAHÇE\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1025,\"r\":2412,\"b\":1058},{\"t\":\"5\",\"cls\":\"TextView\",\"id\":null,\"l\":2412,\"t0\":1025,\"r\":2422,\"b\":1058},{\"t\":\"7\",\"cls\":\"TextView\",\"id\":null,\"l\":1681,\"t0\":1068,\"r\":1690,\"b\":1076},{\"t\":\"GALATASARAY\",\"cls\":\"TextView\",\"id\":null,\"l\":1761,\"t0\":1074,\"r\":2412,\"b\":1076},{\"t\":\"4\",\"cls\":\"TextView\",\"id\":null,\"l\":2412,\"t0\":1074,\"r\":2422,\"b\":1076}]}",
   "settings_v4": "1",
   "world_clean_nopro_v1": "1",
   "compat_key": {
@@ -159,20 +159,20 @@
    ]
   },
   "clock_on": "1",
-  "events_try_at": "1797502867446",
-  "coins_try_at": "1797436859623"
+  "events_try_at": "1797525923398",
+  "coins_try_at": "1797525717328"
  },
  "tacticsByOpponent": {
   "all": [
    {
     "tactic": "4-3-3 A • Jogar pelas alas",
     "rival": "humano",
-    "games": 60,
+    "games": 61,
     "w": 28,
     "e": 11,
-    "d": 21,
-    "ptsPerGame": 1.58,
-    "confirmed": 13
+    "d": 22,
+    "ptsPerGame": 1.56,
+    "confirmed": 14
    },
    {
     "tactic": "4-3-3 B • Jogo de passe",
@@ -752,12 +752,12 @@
     {
      "tactic": "4-3-3 A • Jogar pelas alas",
      "rival": "humano",
-     "games": 18,
+     "games": 19,
      "w": 8,
      "e": 5,
-     "d": 5,
-     "ptsPerGame": 1.61,
-     "confirmed": 2
+     "d": 6,
+     "ptsPerGame": 1.53,
+     "confirmed": 3
     },
     {
      "tactic": "5-3-2 • Contra-ataque",
@@ -1313,20 +1313,20 @@
    "gemini-3.7-flash": "20261014",
    "55db6411|search:gemini-3.8-flash": "20261215",
    "gone|gemini-2.0-flash": "1795891530350",
-   "8060bc71|search:gemini-3.7-flash": "20261216",
+   "8060bc71|search:gemini-3.7-flash": "20261217",
    "a44fab9c|search:gemini-3.8-flash": "20261215",
    "ab7d712f|search:gemini-3.5-flash": "20261014",
-   "55db6411|search:gemini-3.7-flash": "20261216",
+   "55db6411|search:gemini-3.7-flash": "20261217",
    "gone|gemini-2.0-flash-lite": "1795891531129",
    "8060bc71|search:gemini-3.8-flash": "20261215",
    "gone|gemini-2.5-flash-lite": "1795891530647",
    "ab7d712f|search:gemini-3.7-flash": "20261014",
    "gone|gemini-2.5-flash": "1795891530128",
-   "a44fab9c|search:gemini-3.7-flash": "20261216",
-   "8060bc71|search:gemini-3.6-flash": "20261216",
+   "a44fab9c|search:gemini-3.7-flash": "20261217",
+   "8060bc71|search:gemini-3.6-flash": "20261217",
    "ab7d712f|search:gemini-3.8-flash": "20261014",
-   "a44fab9c|search:gemini-3.6-flash": "20261216",
-   "55db6411|search:gemini-3.6-flash": "20261216",
+   "a44fab9c|search:gemini-3.6-flash": "20261217",
+   "55db6411|search:gemini-3.6-flash": "20261217",
    "ab7d712f|search:gemini-3.6-flash": "20261014",
    "a44fab9c|search:gemini-3.5-flash": "20261215",
    "8060bc71|search:gemini-3.5-flash": "20261215",
@@ -1344,7 +1344,7 @@
    "compat": "{\"img\":true,\"txt\":true,\"secs\":0.7,\"err\":\"\",\"model\":\"qwen\\\/qwen3.8-27b\",\"at\":1792034300770}"
   },
   "ai_usage": {
-   "count": "3",
+   "count": "8",
    "day": "20261217"
   },
   "collector_runtime": {
@@ -1373,53 +1373,49 @@
   },
   "formations": {},
   "health": {
-   "svc_alive": "1797508257783"
+   "svc_alive": "1797526870366"
   },
   "machine": {
    "current": "4",
-   "hub": "[{\"slot\":1,\"names\":[\"fortunadusseldorf\"],\"round\":20},{\"slot\":2,\"names\":[\"europapoint\"],\"round\":11},{\"slot\":3,\"names\":[\"redbullbragantino\"],\"round\":35},{\"slot\":4,\"names\":[\"uzmvsger\"],\"round\":5}]",
-   "session": "S20261217-083856",
+   "hub": "[{\"slot\":1,\"names\":[\"fortunadusseldorf\"],\"round\":20},{\"slot\":2,\"names\":[\"europapoint\"],\"round\":12},{\"slot\":3,\"names\":[\"redbullbragantino\"],\"round\":-1},{\"slot\":4,\"names\":[\"uzmvsger\"],\"round\":5}]",
+   "session": "S20261217-134206",
    "awaiting": "false"
   },
   "notifier": {
-   "alarm_2_pre": "1797521580000",
+   "alarm_2_pre": "1797607980000",
    "director_hash": "269864694",
    "timer_0_mission_week": "1797762343635",
-   "timer_1_train_MEI": "1797525482688",
-   "timer_2_train_UNI": "1797524689878",
+   "timer_1_train_MEI": "1797554662689",
    "timer_0_mission_new": "1797564349269",
    "tick_armed": "true",
-   "timer_3_train_ATA": "1797531932012",
-   "timer_3_train_MEI": "1797531934012",
-   "fire_log": "17\/12 11:40:13 notificação enviada: 🏋 S1 • Treino terminou: Luis Suárez (un\n17\/12 11:40:13 calendário avisou: 🏋 S1 • Treino terminou: Luis Suárez (un\n17\/12 08:46:21 monitor ativo iniciado\n17\/12 08:38:50 monitor ativo iniciado\n17\/12 08:38:42 monitor ativo iniciado\n17\/12 08:02:27 monitor ativo iniciado",
-   "timer_3_train_DEF": "1797531936012",
-   "timer_1_train_GOL": "1797525489988",
-   "alarm_2_tactic": "1797518700000",
+   "timer_3_train_ATA": "-2",
+   "timer_3_train_MEI": "-2",
+   "fire_log": "17\/12 15:29:21 monitor ativo iniciado\n17\/12 15:26:25 notificação enviada: 🏋 S4 • Treino terminou: Vahia Fofana (g\n17\/12 15:26:24 alarme recebido: timer S4\n17\/12 15:26:23 notificação enviada: 🏋 S4 • Treino terminou: Siaka Bakayoko \n17\/12 15:26:22 alarme recebido: timer S4\n17\/12 15:26:20 notificação enviada: 🏋 S4 • Treino terminou: Qazim Laci (méd",
+   "timer_3_train_DEF": "-2",
    "alarm_3_tactic": "1797547200000",
    "alarm_4_tactic": "1797545760000",
    "alarm_1_tactic": "1797552720000",
-   "timer_1_train_DEF": "1797525486988",
-   "timer_3_train_GOL": "1797531940053",
-   "timer_1_train_ATA": "1797525478855",
+   "alarm_2_tactic": "1797605100000",
+   "timer_3_train_GOL": "-2",
+   "timer_1_train_ATA": "1797554656689",
    "alarm_3_pre": "1797550080000",
    "alarm_1_result": "1797558120000",
-   "timer_1_train_UNI": "1797518293988",
-   "alarm_2_result": "1797524100000",
    "timer_2_stad_Relvado": "1797567849816",
+   "alarm_2_result": "1797610500000",
    "timer_3_stad_Capacidade": "1797572506713",
-   "timer_2_train_MEI": "1797531881878",
-   "timer_2_train_ATA": "1797531878721",
+   "timer_2_train_MEI": "-2",
+   "timer_2_train_ATA": "-2",
    "timer_1_stad_Relvado": "1797561592482",
    "alarm_4_result": "1797551160000",
-   "timer_4_train_MEI": "1797531980364",
+   "timer_4_train_MEI": "-2",
    "alarm_3_result": "1797552600000",
    "timer_4_stad_Relvado": "1797572688634",
-   "timer_4_train_ATA": "1797531976668",
+   "timer_4_train_ATA": "-2",
    "alarm_4_pre": "1797548640000",
-   "timer_2_train_GOL": "1797531885604",
-   "timer_2_train_DEF": "1797531883604",
-   "timer_4_train_DEF": "1797531982976",
-   "timer_4_train_GOL": "1797531984976",
+   "timer_2_train_GOL": "-2",
+   "timer_2_train_DEF": "-2",
+   "timer_4_train_DEF": "-2",
+   "timer_4_train_GOL": "-2",
    "fired_pre_2": "29954385",
    "fired_pre_1": "29957832",
    "alarm_1_pre": "1797555600000",
@@ -1441,100 +1437,100 @@
    "slot": 1,
    "fields": {
     "cash": {
-     "v": "4,5M",
+     "v": "3,3M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507588576
+     "at": 1797525887829
     },
     "competition": {
      "v": "Alemanha, 3° Divisão",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525924281
     },
     "competitionType": {
      "v": "Liga",
      "conf": 0.7,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "home": {
      "v": "Fora",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507588576
+     "at": 1797525916005
     },
     "hubTitle": {
      "v": "Fortuna Düsseldorf",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "leaguePos": {
      "v": "5",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797507588576
+     "at": 1797525916005
     },
     "market.selling": {
-     "v": "1\/4",
+     "v": "0\/4",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797455657307
+     "at": 1797525871963
     },
     "matchAt": {
      "v": "1797556320000",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507601246
+     "at": 1797525916005
     },
     "my.atk": {
      "v": "94",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797455660747
+     "at": 1797525890528
     },
     "my.bonus": {
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507604942
+     "at": 1797525850209
     },
     "my.def": {
      "v": "90",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797455660747
+     "at": 1797525890528
     },
     "my.form": {
      "v": "EVEVV",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507604942
+     "at": 1797525916005
     },
     "my.formation": {
      "v": "4-3-3 A",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797455660747
+     "at": 1797525890528
     },
     "my.gol": {
      "v": "95",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797455660747
+     "at": 1797525890528
     },
     "my.mid": {
-     "v": "89",
+     "v": "91",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797455660747
+     "at": 1797525890528
     },
     "my.objective": {
      "v": "1",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797455660747
+     "at": 1797525890528
     },
     "my.prep": {
      "v": "RAZOÁVEL",
@@ -1573,28 +1569,28 @@
      "at": 1797496784658
     },
     "my.strength": {
-     "v": "91",
+     "v": "92",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507588576
+     "at": 1797525890528
     },
     "my.value": {
-     "v": "268M",
+     "v": "283M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797455660747
+     "at": 1797525890528
     },
     "points": {
      "v": "37",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797507596249
+     "at": 1797525916005
     },
     "referee": {
      "v": "Normal",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507588576
+     "at": 1797525916005
     },
     "rival.atk": {
      "v": "80",
@@ -1612,7 +1608,7 @@
      "v": "VVEVV",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507604942
+     "at": 1797525916005
     },
     "rival.formation": {
      "v": "4-4-2 B",
@@ -1630,13 +1626,13 @@
      "v": "Sim",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797507588576
+     "at": 1797525916005
     },
     "rival.loginBonus": {
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507604942
+     "at": 1797525850209
     },
     "rival.marking": {
      "v": "À zona",
@@ -1654,7 +1650,7 @@
      "v": "Bxnja RT",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797507596249
+     "at": 1797525916005
     },
     "rival.offside": {
      "v": "Não",
@@ -1672,13 +1668,13 @@
      "v": "Não",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507601246
+     "at": 1797525916005
     },
     "rival.strength": {
      "v": "81",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507577811
+     "at": 1797525916005
     },
     "rival.tackle": {
      "v": "Normal",
@@ -1690,7 +1686,7 @@
      "v": "FC Ingolstadt",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507588576
+     "at": 1797525916005
     },
     "rival.trainingCamp": {
      "v": "Não",
@@ -1708,19 +1704,19 @@
      "v": "20",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507588576
+     "at": 1797525916005
     },
     "roundDone": {
      "v": "19",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "roundTotal": {
      "v": "43",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "slot.state": {
      "v": "ativo",
@@ -1738,7 +1734,7 @@
      "v": "Fortuna Düsseldorf",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507588576
+     "at": 1797525900512
     }
    },
    "matches": [
@@ -1922,7 +1918,7 @@
      "result": "D",
      "opp": "FC Ingolstadt",
      "nick": "Bxnja RT",
-     "at": 1797510668743
+     "at": 1797532224527
     },
     {
      "key": "L15",
@@ -2348,8 +2344,7 @@
      "gajic": true,
      "sangante": true,
      "heuer": true,
-     "lgorjesus": true,
-     "inaooulai": true
+     "lgorjesus": true
     },
     "clubs": {
      "list": [
@@ -3367,7 +3362,7 @@
       100
      ],
      "andersen": [
-      85,
+      100,
       100
      ],
      "eegouliala": [
@@ -3379,8 +3374,8 @@
       100
      ],
      "inaooulai": [
-      100,
-      100
+      0,
+      7
      ],
      "mensah": [
       100,
@@ -3399,7 +3394,7 @@
       100
      ],
      "murillo": [
-      100,
+      96,
       100
      ],
      "saintmaximin": [
@@ -3439,7 +3434,7 @@
       100
      ],
      "schlotterbeck": [
-      89,
+      100,
       100
      ],
      "matusiwa": [
@@ -3583,7 +3578,7 @@
       85
      ],
      "lgorjesus": [
-      89,
+      100,
       100
      ],
      "trezeguetneymar": [
@@ -3591,20 +3586,20 @@
       0
      ],
      "suarez": [
-      100,
-      100
+      3,
+      7
      ],
      "osimhen": [
-      100,
-      100
+      3,
+      0
      ],
      "koke": [
       100,
       100
      ],
      "stiller": [
-      100,
-      100
+      0,
+      0
      ],
      "kimmich": [
       100,
@@ -3633,6 +3628,18 @@
      "lmartinez": [
       100,
       100
+     ],
+     "npaz": [
+      0,
+      7
+     ],
+     "lmartinezldade": [
+      0,
+      0
+     ],
+     "kimmithde": [
+      0,
+      0
      ]
     },
     "conflicts": {},
@@ -3643,20 +3650,20 @@
     "evidence": {
      "rival.team": {
       "FC Ingolstadt": {
-       "PREGAME": 1797507604942
+       "PREGAME": 1797525916005
       }
      },
      "home": {
       "Fora": {
-       "PREGAME": 1797507604942
+       "PREGAME": 1797525916005
       }
      },
      "rival.nick": {
       "Bxnja_": {
-       "PREGAME": 1797507604942
+       "PREGAME": 1797525916005
       },
       "Bxnja RT": {
-       "PREGAME": 1797507551571,
+       "PREGAME": 1797525887829,
        "REPORT": 1797507565449,
        "SQUAD": 1797507577811
       }
@@ -3669,7 +3676,7 @@
      },
      "rival.strength": {
       "81": {
-       "PREGAME": 1797507601246,
+       "PREGAME": 1797525916005,
        "SQUAD": 1797507577811
       }
      }
@@ -3688,7 +3695,7 @@
      "round": 20,
      "my": "EVEVV",
      "rival": "VVEVV",
-     "at": 1797507604942
+     "at": 1797525916005
     },
     "fpend": {},
     "idmig": {
@@ -8536,7 +8543,7 @@
       }
      ]
     },
-    "ledger": "[{\"t\":\"buy\",\"k\":\"murillo\",\"n\":\"Murillo\",\"at\":1797082222156,\"p\":7.9,\"est\":true,\"s\":83,\"a\":30},{\"t\":\"buy\",\"k\":\"carnesecchi\",\"n\":\"Carnesecchi\",\"at\":1797082222156,\"p\":11.6,\"est\":true,\"s\":90,\"a\":26},{\"t\":\"buy\",\"k\":\"urbig\",\"n\":\"Urbig\",\"at\":1797082222156,\"p\":9.4,\"est\":true,\"s\":87,\"a\":23},{\"t\":\"buy\",\"k\":\"trezeguetneymar\",\"n\":\"Trezeguet Neymar\",\"at\":1797112821569,\"p\":7.7,\"est\":true,\"s\":80,\"a\":32},{\"t\":\"buy\",\"k\":\"neymar\",\"n\":\"Neymar\",\"at\":1797112821569,\"p\":13.1,\"est\":false,\"s\":83,\"a\":34},{\"t\":\"buy\",\"k\":\"suarez\",\"n\":\"Suárez\",\"at\":1797168572571,\"p\":15.2,\"est\":false,\"s\":82,\"a\":29},{\"t\":\"sell\",\"k\":\"hack\",\"n\":\"Hack\",\"at\":1797168596992,\"p\":5,\"est\":true,\"s\":74,\"a\":28},{\"t\":\"sell\",\"k\":\"jhonjhon\",\"n\":\"Jhon Jhon\",\"at\":1797168596992,\"p\":6.5,\"est\":true,\"s\":77,\"a\":24},{\"t\":\"buy\",\"k\":\"osimhen\",\"n\":\"Osimhen\",\"at\":1797335561526,\"p\":22.1,\"est\":false,\"s\":87,\"a\":27},{\"t\":\"buy\",\"k\":\"koke\",\"n\":\"Koke\",\"at\":1797335567027,\"p\":11,\"est\":false,\"s\":80,\"a\":34},{\"t\":\"sell\",\"k\":\"zafeiris\",\"n\":\"Zafeiris\",\"at\":1797335576883,\"p\":5.8,\"est\":true,\"s\":77,\"a\":23},{\"t\":\"buy\",\"k\":\"stiller\",\"n\":\"Stiller\",\"at\":1797364349430,\"p\":18.3,\"est\":false,\"s\":83,\"a\":25},{\"t\":\"sell\",\"k\":\"massengo\",\"n\":\"Massengo\",\"at\":1797364657722,\"p\":6.4,\"est\":true,\"s\":78,\"a\":25},{\"t\":\"sell\",\"k\":\"matusiwa\",\"n\":\"Matusiwa\",\"at\":1797387758183,\"p\":7,\"est\":true,\"s\":79,\"a\":28},{\"t\":\"buy\",\"k\":\"kimmich\",\"n\":\"Kimmich\",\"at\":1797387788274,\"p\":19.8,\"est\":false,\"s\":88,\"a\":31},{\"t\":\"buy\",\"k\":\"neymatade\",\"n\":\"Neymata De\",\"at\":1797387812143,\"p\":9.5,\"est\":true,\"s\":84,\"a\":34},{\"t\":\"buy\",\"k\":\"carrrneserchi\",\"n\":\"Carr rneserchi\",\"at\":1797393639067,\"p\":8,\"est\":true,\"s\":92,\"a\":26},{\"t\":\"buy\",\"k\":\"carnesecchi\",\"n\":\"Carnesecchi\",\"at\":1797393642761,\"p\":13.8,\"est\":true,\"s\":92,\"a\":26},{\"t\":\"sell\",\"k\":\"koke\",\"n\":\"Koke\",\"at\":1797421940157,\"p\":6.7,\"est\":true,\"s\":80,\"a\":34},{\"t\":\"buy\",\"k\":\"rabiot\",\"n\":\"Rabiot\",\"at\":1797421971861,\"p\":17.1,\"est\":false,\"s\":84,\"a\":31},{\"t\":\"buy\",\"k\":\"nkunku\",\"n\":\"Nkunku\",\"at\":1797429032253,\"p\":11.3,\"est\":false,\"s\":81,\"a\":29},{\"t\":\"sell\",\"k\":\"trezeguet\",\"n\":\"Trezeguet\",\"at\":1797429075456,\"p\":77,\"est\":true,\"s\":81,\"a\":32},{\"t\":\"buy\",\"k\":\"lmartinez\",\"n\":\"L. Martínez\",\"at\":1797451224721,\"p\":29.5,\"est\":false,\"s\":91,\"a\":29},{\"t\":\"sell\",\"k\":\"nkunku\",\"n\":\"Nkunku\",\"at\":1797451243761,\"p\":9.1,\"est\":true,\"s\":81,\"a\":29}]",
+    "ledger": "[{\"t\":\"buy\",\"k\":\"murillo\",\"n\":\"Murillo\",\"at\":1797082222156,\"p\":7.9,\"est\":true,\"s\":83,\"a\":30},{\"t\":\"buy\",\"k\":\"carnesecchi\",\"n\":\"Carnesecchi\",\"at\":1797082222156,\"p\":11.6,\"est\":true,\"s\":90,\"a\":26},{\"t\":\"buy\",\"k\":\"urbig\",\"n\":\"Urbig\",\"at\":1797082222156,\"p\":9.4,\"est\":true,\"s\":87,\"a\":23},{\"t\":\"buy\",\"k\":\"trezeguetneymar\",\"n\":\"Trezeguet Neymar\",\"at\":1797112821569,\"p\":7.7,\"est\":true,\"s\":80,\"a\":32},{\"t\":\"buy\",\"k\":\"neymar\",\"n\":\"Neymar\",\"at\":1797112821569,\"p\":13.1,\"est\":false,\"s\":83,\"a\":34},{\"t\":\"buy\",\"k\":\"suarez\",\"n\":\"Suárez\",\"at\":1797168572571,\"p\":15.2,\"est\":false,\"s\":82,\"a\":29},{\"t\":\"sell\",\"k\":\"hack\",\"n\":\"Hack\",\"at\":1797168596992,\"p\":5,\"est\":true,\"s\":74,\"a\":28},{\"t\":\"sell\",\"k\":\"jhonjhon\",\"n\":\"Jhon Jhon\",\"at\":1797168596992,\"p\":6.5,\"est\":true,\"s\":77,\"a\":24},{\"t\":\"buy\",\"k\":\"osimhen\",\"n\":\"Osimhen\",\"at\":1797335561526,\"p\":22.1,\"est\":false,\"s\":87,\"a\":27},{\"t\":\"buy\",\"k\":\"koke\",\"n\":\"Koke\",\"at\":1797335567027,\"p\":11,\"est\":false,\"s\":80,\"a\":34},{\"t\":\"sell\",\"k\":\"zafeiris\",\"n\":\"Zafeiris\",\"at\":1797335576883,\"p\":5.8,\"est\":true,\"s\":77,\"a\":23},{\"t\":\"buy\",\"k\":\"stiller\",\"n\":\"Stiller\",\"at\":1797364349430,\"p\":18.3,\"est\":false,\"s\":83,\"a\":25},{\"t\":\"sell\",\"k\":\"massengo\",\"n\":\"Massengo\",\"at\":1797364657722,\"p\":6.4,\"est\":true,\"s\":78,\"a\":25},{\"t\":\"sell\",\"k\":\"matusiwa\",\"n\":\"Matusiwa\",\"at\":1797387758183,\"p\":7,\"est\":true,\"s\":79,\"a\":28},{\"t\":\"buy\",\"k\":\"kimmich\",\"n\":\"Kimmich\",\"at\":1797387788274,\"p\":19.8,\"est\":false,\"s\":88,\"a\":31},{\"t\":\"buy\",\"k\":\"neymatade\",\"n\":\"Neymata De\",\"at\":1797387812143,\"p\":9.5,\"est\":true,\"s\":84,\"a\":34},{\"t\":\"buy\",\"k\":\"carrrneserchi\",\"n\":\"Carr rneserchi\",\"at\":1797393639067,\"p\":8,\"est\":true,\"s\":92,\"a\":26},{\"t\":\"buy\",\"k\":\"carnesecchi\",\"n\":\"Carnesecchi\",\"at\":1797393642761,\"p\":13.8,\"est\":true,\"s\":92,\"a\":26},{\"t\":\"sell\",\"k\":\"koke\",\"n\":\"Koke\",\"at\":1797421940157,\"p\":6.7,\"est\":true,\"s\":80,\"a\":34},{\"t\":\"buy\",\"k\":\"rabiot\",\"n\":\"Rabiot\",\"at\":1797421971861,\"p\":17.1,\"est\":false,\"s\":84,\"a\":31},{\"t\":\"buy\",\"k\":\"nkunku\",\"n\":\"Nkunku\",\"at\":1797429032253,\"p\":11.3,\"est\":false,\"s\":81,\"a\":29},{\"t\":\"sell\",\"k\":\"trezeguet\",\"n\":\"Trezeguet\",\"at\":1797429075456,\"p\":77,\"est\":true,\"s\":81,\"a\":32},{\"t\":\"buy\",\"k\":\"lmartinez\",\"n\":\"L. Martínez\",\"at\":1797451224721,\"p\":29.5,\"est\":false,\"s\":91,\"a\":29},{\"t\":\"sell\",\"k\":\"nkunku\",\"n\":\"Nkunku\",\"at\":1797451243761,\"p\":9.1,\"est\":true,\"s\":81,\"a\":29},{\"t\":\"buy\",\"k\":\"npaz\",\"n\":\"N. Paz\",\"at\":1797525894406,\"p\":27.4,\"est\":false,\"s\":92,\"a\":22},{\"t\":\"sell\",\"k\":\"sancet\",\"n\":\"Sancet\",\"at\":1797525902067,\"p\":10.4,\"est\":true,\"s\":82,\"a\":26},{\"t\":\"buy\",\"k\":\"kimmithde\",\"n\":\"Kimmith De\",\"at\":1797525913007,\"p\":16.7,\"est\":true,\"s\":90,\"a\":31}]",
     "lesson": {
      "round": 18,
      "at": 1797447341450,
@@ -8750,16 +8757,13 @@
     },
     "lineup": {
      "n": [
-      1,
       17,
-      18,
-      3,
       22,
       7,
       28,
       13
      ],
-     "at": 1797496696903,
+     "at": 1797525834859,
      "full": false
     },
     "lres2": {
@@ -10711,7 +10715,7 @@
       {
        "at": 1797556320000,
        "n": 4,
-       "ts": 1797507604942
+       "ts": 1797525916005
       }
      ]
     },
@@ -11784,7 +11788,8 @@
      "carrrneserchi": "q:140|UklGRk4DAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCAQAQAAEAcAnQEqMAAgAD4hDoVCIYdXMwAGAIEtQBOmXUhSd0A62DyAN5NIhAGdVr1EC5SuOxyxGpYBGNKhKQe+lrhSotAA\/v\/+Ygs5U\/+F+R3Fh7nuM+Wq0f9\/x\/hCW7wwf+9qQT\/7inj\/yaqC37ubNl\/9kH7\/2F1dll8bxqa\/30v\/A+VFrBA9eh\/\/VocZBznhcuKvcCKNjuA3E\/+8m3PWPMK2VH5M+xniuegf\/pn00yvyY4Wqo\/Z\/mzA\/x00G3tLX9PB+k\/g\/\/y5+a95rx1kZw2E\/+QUv\/kV+bNjr5gej7DSbee71reFVlBBeA664Jc4Mm7nXNk64L0v8BjXIm8t2yumSb3V7p6WJf5HFawH4k8CAAAA=",
      "rabiot": "q:207|UklGRsIDAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCEAQAAcAoAnQEqMAAgAD4lDoVCIYarfwAGAJEtQBOnKC\/M+dosPxT8QPyO5JvuB+wGVINNYYD9Jf2Z9nTJAJNAjgC6IKZA2Cr+7DLRHMU6C+Kadk0EUuVQ\/5GDKTcm69gA\/u5v\/zoP+h1xP\/\/gz95EWHPpUCrAOa5zMQvGnCFoQ6D5nJCrbblBDQElrJV2RaI5jVtFuwQ5iczPF\/FRlcECbsGesLKzl5CqiDHeDZnQVQv6UlS7h6geviHzFjmhHJ+uf7szif4dztDBdhdnyIQjbup3uCu9ql2HL4r\/o2fpYNO0sLeHzLN5QHmev\/b\/4XeNXBo+Dl1X\/wYa5YIoQlhZNaq9p1\/VIv\/icP+2H\/9JqX8uL629GjZdWzd\/XNxhE1C5WLUbOqD8yOGvzk\/Xhgv6Q\/LjyFfwgef\/HNP3jnT21mVMHQKBrJhQMHiR9JW3ea5yPH+2y\/yjK3mvqgMz+ZZ2K817jT4132A\/RfCOToTBydCGT6wjLB+\/b3xgW1Gf3w7IXAXrnOAAAA==",
      "nkunku": "q:207|UklGRsIDAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCEAQAAcAoAnQEqMAAgAD4lDoVCIYarfwAGAJEtQBOnKC\/M+dosPxT8QPyO5JvuB+wGVINNYYD9Jf2Z9nTJAJNAjgC6IKZA2Cr+7DLRHMU6C+Kadk0EUuVQ\/5GDKTcm69gA\/u5v\/zoP+h1xP\/\/gz95EWHPpUCrAOa5zMQvGnCFoQ6D5nJCrbblBDQElrJV2RaI5jVtFuwQ5iczPF\/FRlcECbsGesLKzl5CqiDHeDZnQVQv6UlS7h6geviHzFjmhHJ+uf7szif4dztDBdhdnyIQjbup3uCu9ql2HL4r\/o2fpYNO0sLeHzLN5QHmev\/b\/4XeNXBo+Dl1X\/wYa5YIoQlhZNaq9p1\/VIv\/icP+2H\/9JqX8uL629GjZdWzd\/XNxhE1C5WLUbOqD8yOGvzk\/Xhgv6Q\/LjyFfwgef\/HNP3jnT21mVMHQKBrJhQMHiR9JW3ea5yPH+2y\/yjK3mvqgMz+ZZ2K817jT4132A\/RfCOToTBydCGT6wjLB+\/b3xgW1Gf3w7IXAXrnOAAAA==",
-     "lmartinez": "q:176|UklGRtgDAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCaAQAAMAwAnQEqMAAgAD4lDoZCIYYDVaoGAJEtQBfQKC\/AOcQcfzD5QKwD51MWf+A9gH2Z+opuAP4B\/XPQA9QG8AegB0x37KfqA5J\/tAUxv\/mOtWYEiTGrWhX7MRtVZP8JFG2QKztHQeiADoIWwAD+\/3AHD4Q8d\/yZ9AQ2VMc3P\/babRqgv+KejrVGtJi2hiivh7MNKhh5UOmQ2h\/Jvx9qzn0ZN5bEmSgrPmDh2wKM1Up28j+cdjOKr4\/18bAi+fnX\/Jbk7cV+PVFooGzs\/mnUvi+pUGdFNzt5g0B79NVUF+\/91\/9gENvxdjpTGV2tPkH+Cgb7U7Am5QcVAlpMW9\/T9+v628VsrcXI2vdPy3N6Bnwv+1pfK5W8TbbbKP954gKnWK8gqdlg5EQ7Dn8Jv4fxL4Emh6e0g8UnGTDycPn7dIOmXMmfbq34bW91\/LYB4mdozBvvG9MjGCT2bwEnuFlebhZPpT4toKAn6EmYES6Er5A3avP07KwmwYsxJPA5eqke\/2K3\/XPcNWBi0BFgcE5lHwB3GlTxtZSYm4WgAAA="
+     "lmartinez": "q:176|UklGRtgDAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCaAQAAMAwAnQEqMAAgAD4lDoZCIYYDVaoGAJEtQBfQKC\/AOcQcfzD5QKwD51MWf+A9gH2Z+opuAP4B\/XPQA9QG8AegB0x37KfqA5J\/tAUxv\/mOtWYEiTGrWhX7MRtVZP8JFG2QKztHQeiADoIWwAD+\/3AHD4Q8d\/yZ9AQ2VMc3P\/babRqgv+KejrVGtJi2hiivh7MNKhh5UOmQ2h\/Jvx9qzn0ZN5bEmSgrPmDh2wKM1Up28j+cdjOKr4\/18bAi+fnX\/Jbk7cV+PVFooGzs\/mnUvi+pUGdFNzt5g0B79NVUF+\/91\/9gENvxdjpTGV2tPkH+Cgb7U7Am5QcVAlpMW9\/T9+v628VsrcXI2vdPy3N6Bnwv+1pfK5W8TbbbKP954gKnWK8gqdlg5EQ7Dn8Jv4fxL4Emh6e0g8UnGTDycPn7dIOmXMmfbq34bW91\/LYB4mdozBvvG9MjGCT2bwEnuFlebhZPpT4toKAn6EmYES6Er5A3avP07KwmwYsxJPA5eqke\/2K3\/XPcNWBi0BFgcE5lHwB3GlTxtZSYm4WgAAA=",
+     "npaz": "q:167|UklGRt4DAABXRUJQVlA4WAoAAAAgAAAALwAAHwAASUNDUBgCAAAAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANlZQOCCgAQAAEAwAnQEqMAAgAD4lDoZCIYYDVaoGAJEtQBakKC\/AOVuuxwDhv3A+Y\/Gr\/YPFA9SLcAfwD+ufsh7AHqA3gD0Hel8\/ar9QHJcYkBsHf+mLA44R0DC9wub72+kcDvcF\/g+caz66rM2sN2QAAP7\/Vi+LI4z\/kqBwmv0YcBsXYhvaH+ZeqxVw6cDUHAqyJqaHAlE\/f48b4kndDOmbQIodHLAdOD8wXZjXVt3+uYwET9fsfmtt\/vH+vjYEXz87x6O5DIg\/\/HLkWNvz04ePfk6RcFv970iseOygIwbbJ52y9L5l2YbS0PiW0AUoOpw00Eykd+ahjccDTNaCJDnmJXFJp3m5pgGPRs\/6YiSdvPWJ+PWBUNo\/tj+fw8fsmFCAALZ0y2CYudn2tE2ApDG4MrITp6hrEc43joA7qeImJ+F\/FGv7yDhCKQfDcMEA5gSTVLIEq53ONpkQBqpEXKA4luS1uZKPt7J+aWH7R74QcYWaNK+or9vrZdkCG79yw5+iQgJZRsj9\/9i1\/1lfmDReGB4\/CzoWmRIWLs9wWHAWmbc7gzsAAAA="
     },
     "nations": {
      "mthuram": "WBWWBWWBW",
@@ -11880,7 +11885,7 @@
      "andersen": "WWWWWRWRR",
      "eegouliala": "LKKLPPLYY",
      "igorjesus": "WGGWYBWGG",
-     "inaooulai": "WOWWOWWOW",
+     "inaooulai": "LLLLLLLLL",
      "mensah": "WRRWYYWYY",
      "omobamidele": "WGWWGWWGW",
      "carnesecchi": "WGWWGWWGW",
@@ -11931,18 +11936,21 @@
      "bustamante": "WRRWRRWRR",
      "charvetto": "WWWWWRWRR",
      "jerner": "LLLWYYWYG",
-     "lgorjesus": "GGGGGGGGG",
+     "lgorjesus": "WGGWYBWGG",
      "trezeguetneymar": "LLLLLLLLL",
-     "suarez": "WYYWYYWRR",
-     "osimhen": "WGWWGWWGW",
+     "suarez": "LBBLGGLBB",
+     "osimhen": "LLLLLLLLL",
      "koke": "WRRWRRWRR",
-     "stiller": "WKKWRRWYY",
+     "stiller": "LLLLBYLBL",
      "kimmich": "WKKWRRWYY",
      "osimhenkimmichldade": "LLLLLLLLL",
      "neymatade": "LLLLLLLLL",
      "rabiot": "WBWWBWWBW",
      "nkunku": "WBWWBWWBW",
-     "lmartinez": "LLLWWWLLL"
+     "lmartinez": "WWWWWWWLL",
+     "npaz": "LLLLLLLLL",
+     "lmartinezldade": "LLLLLLLLL",
+     "kimmithde": "LLLLBBLKK"
     },
     "natiso": {
      "depay": "nl",
@@ -12394,7 +12402,8 @@
      "carrrneserchi": "it",
      "rabiot": "fr",
      "nkunku": "fr",
-     "lmartinez": "ar"
+     "lmartinez": "ar",
+     "npaz": "ar"
     },
     "natreps": {
      "reps": [
@@ -12506,7 +12515,7 @@
      "barrios": "ffffffe5a3a1ce322fce322fce322fce322fce322fce322ffffffff6c297ed8530ed8530ec8530ed8530ed8530ed8530ffffffffec98ffd931d3ae2aa67d30dcba29ffd931ffd931ffffffffea94ffd62ac98523a36349dbb950ffd62affd62affffffeeac8edf591edd581ed95620da561fdf591edf591e",
      "sucic": "ffffffeba8a7dc3e3cdc3e3cdc3e3cdb3c3adc3d3bdc3e3cfffffff59b9aeb3836eb3836ae818363707b797581df4746fffffffffffffffffffffffffad3d2f4918ff4918ffffffffffffffffffffffffffffffffacecef59391f38f8dffffffffffff8c90ae1a215e1a215e19215e5e3b624545761a215e",
      "zalazar": "fffffff1f1f1e4e3dde4e2dbccd1dba2b0cba2b0cba2b0cbfffffffffef9fce543fbe440d6dfe98da8d48da8d48da8d4fffffffffffefff3aafff5bdc3d0e8587cbf587cbf587cbfffffffc3cfe6879fcd879fcd879fcd879fcd879fcd879fcdffffffbfcae28095c68095c68095c68095c68095c68095c6",
-     "neymar": "ffffffadd6c516875a16875a17875a1f895816875a16875affffff87cdae0f9b5c0f9b5c5caf50a6a66294a85d2da357ffffff85cbaa1a9a54bec538a29c665f80b95273b6b0b14dffffff84c8a757a542f7d12a938f683455ab375ca6c6b252ffffff83c3a3088847118b466ea23b838e5684975c39963f",
+     "neymar": "ffffff89cfb112a16412a26512a16448ae5a23a56112a164ffffff86cdad0e9b5b119b5a99bd4594947292947245a852ffffff85caa94aa64ae2cd32b3b174476baf5378b1bfae52ffffff84c7a6309947c4c130a29a693757aa3959adcec34effffff83c1a108874608874649993c768f525e8c4f218e42",
      "vandeven": "ffffffdca3a4ba3436ba3437ba3437ba3436ba3437ba3437ffffffdf9697c02d2fc02d2fc02d2fc02d2fc02d2fc02d2ffffffffefcfcfdfafafdfafafdfafafdfafafdfafafdfafaffffffffffffffffffffffffffffffffffffffffffffffffffffff90a4c522498b22498b22498b22498b22498b22498b",
      "tapsoba": "fffffffea19dff433bff433bff433bff433bff433bff433bffffffff9e9aff3d35ff3d35ff3d35ff3e35ff3d35ff3d35fffffff29f98e54031e54031e53f31f39f2ff0662fe54031ffffff85cea70c9d500c9d500c9d503aaa4844ad460c9d50ffffff84c5a10a93470a93470a92460a92460a93470a9246",
      "stones": "fffffffefefeffffffffffffffffffeb5b60f29094ffffffffffffffffffffffffffffffffffffea575cf18e92fffffffffffff5b0b3eb6267eb6267eb6267e42b31e63d43eb6267fffffff7c4c6ef8a8def8a8def8a8de33238e74f54ef8a8dfffffffafafafdfdfdfdfdfdfdfdfde44e52ec878afdfdfd",
@@ -12584,7 +12593,7 @@
      "andersen": "fffffff4d0d3f3a0a8f3a0a8fdf4f5f3a0a8f3a0a8f3a0a8fffffff29ca3e53a48e53a48fce9eae53a48e53a48e53a48fffffff5bbc0ec7781ec7781fdf0f1ec7781ec7781ec7781fffffff7c9ccef949aef949afdf3f3ef949aef949aef949affffffeb9197dd2531dd2431fbe7e8dc2431dc2431dc2431",
      "eegouliala": "6e89a1546f873b566e3b566e3b566e3b566e3b566e3b566e6e89a13a556d07223a07223a07223a07223a07223a07223a6e89a15d5b734c2e454c2e454c2e454c2e454c2e454c2e456e89a16a5e746733476733476733476733476733476733476e89a16b7f726c7a446c7a446c7a446c7a446c7a446c7a44",
      "igorjesus": "ffffffb9dfcf53ae8853ae8853ae8856ae8753ae8853ae88ffffff87cdae0f9c5d0f9c5d4dab53aeb0579cb05525a159ffffff85caaa4aa74bcbc836a9a4665679b4476fabb3b04fffffff84c6a5098d4b9cb635b2a353284aa43253a8b9b744ffffff83bc9e077d40077d402e883a799837759a350d7e3f",
-     "inaooulai": "fffffffae1c8efb983efb983efd6bcefefefefefef92cfbcffffffffcb9bff9737ff9737ffcea2ffffffffffff57c19effffffffc796ff902eff902effcb9effffffffffff53bd98ffffffffc393ff8728ff8728ffc79affffffffffff50b891fffffff3b98ff27921f27921f2ba90f2f2f2f2f2f24ba984",
+     "inaooulai": "4a719447647d4a59664a59664a667e4a71944a719422637e4a71944a647b4a57634a57634a657d4a71944a719421617c4a71944a637b4a56624a56624a647c4a71944a719420617b4a71944a627a4a54604a54604a637b4a71944a7194205f7a4a71944961794a535f4a535f4a627b4a71944a71941f5e78",
      "mensah": "ffffffe7adadc63939c63939c63939c63939c63939c63939fffffff09a9ae13636e13636e13636e13636e13636e13636fffffffeef97fee030fee030fbde2fa79721e7d02cfee030ffffffffef94ffe02affe02affe02a897d198a7a18ffe02affffff81ae9d035d3c035d3c035d3c035d3c035d3c035d3c",
      "omobamidele": "ffffff80d3ba00a97500a9758dd7bfffffffffffffffb281ffffff7fd1b600a46d00a46d8dd5bcffffffffffffffad7bffffff7fceb2009e66009e668cd2b9ffffffffffffffa976ffffff7fccaf00995f00995f8bd0b5ffffffffffffffa571ffffff7fc5aa0090570090578bccb1fefefefefefefe9e6c",
      "carnesecchi": "ffffff99d1ba12976012976086c0a7e4e4e4e4e4e4d36c6fffffff87cdad0e9b5c0e9b5c93d1b4ffffffffffffe97073ffffff85cbaa0c97550c975591cfb1ffffffffffffe96b6effffff84c7a60a904e0a904e90ccadffffffffffffe7676affffff83c3a20888470888478ec8aaffffffffffffe46265",
@@ -12635,18 +12644,21 @@
      "bustamante": "ffffffe5adacba2e2bba2e2bba2e2bba2e2bba2e2bba2e2bfffffff5c097ec8230ec8230ec8230ec8230ec8230ec8230ffffffffec98ffd931e2bf2ca7842ad9b829ffd931ffd931ffffffffea94ffd62ac98624a66146dbb84dffd62affd62affffffefad8ee05b1edb591ed65422d75620e05b1ee05b1e",
      "charvetto": "fffffff1f1f1e4e4e4e4e4e4e3dededfadacdfb0aee3e3e3fffffffffffffffffffffffff0b8b6b25250bf7573fffefefffffffffffffffffffffffff58d8aeb2622ea2521fbd7d5ffffffffffffffffffffffffdf898791270ea61614fbd9d8fffffff49291ea2625ea2625ea2625ed481eea2625ea2625",
      "jerner": "ffffff94b8cd186b9b186b9bf3d33f558880186b9b186b9bffffff89b0ca146296146296fed93755837b146296146296ffffffc4cdaf8a9b5f8a9b5ffed730abac528a9b5f8a9b5fffffffcbcda9979c54979c54fed42bb4ac48979c54979c54ffffff85a5bf0c4c810c4c81fece254f71670c4c810c4c81",
-     "lgorjesus": "14a16613a46713a46712a46747b15d13a46713a46713a4670e9b5b0e9b5b44a85299aa5b9896718caa581a9d590e9b5b0d965492b93efdd52d4e72b35175b24b69a0f3d22f5aaa480a8f4e84af3afdd1262d4ea7294ba55d7a9cf0ce2951a2430886460888462a91416394477c8e545a96450b8845088846",
+     "lgorjesus": "ffffff88cfb1129f6212a06312a0624bad582ca55d12a062ffffff86cdad0e9b5b149c5aa1bd459093739193734caa50ffffff85caa94ea749e9cf30b3b3724f74b05177afbead52ffffff84c7a6299748c2c030a99f6a3d5cad4361b1cdc450ffffff83c0a108864508864542963c73904f5f8e4c1f8c41",
      "trezeguetneymar": "55748d55748d50546e50546e50546e50546e50546e50546e597b97597b97503a57503a57503a57503a57503a57503a575d82a15d82a1596c8b596c8b596c8b596c8a596b83596c8b5d82a15d82a15d82a15d82a15d82a15d7e8c5d7b705d81a05d82a15d82a11e42621e42621e42621e42621e425f1e4262",
-     "suarez": "ffffffefe8b8c2b134c2b134c2b134c2b134c2b134c2b134fffffffff19bffe438ffe438ffe438ffe438ffe438ffe438fffffffff198ffe332ffe332ffe332ffe332ffe332ffe332ffffff889dc8123a91123a91123a91123a91123a91123a91ffffffc895a3922c47922c47922c47922c47922c47922c47",
-     "osimhen": "ffffffabd6c7178a65178a657bae9ccdcdcdcdcdcd4c9d83ffffff7fc8ad00925c00925c8bccb3ffffffffffff48b08affffff7fc5aa008c55008c558acab0ffffffffffff48ac85ffffff7fc2a600864e00864e8ac7acffffffffffff47a880ffffff7fbea2007d46007d4689c2a8ffffffffffff47a179",
+     "suarez": "4a7194496f884a6e7d4a6e7d4a6e7d4a6e7d4a6e7d4a6e7d4a71944a6d7c4a6a644a6a644a6a644a6a644a6a644a6a644a7194476c7c4567644567644567644567644567644567644a71942e59861242781242781242781242781242781242784a71943d567c343d64343d64343d64343d64343d64343d64",
+     "osimhen": "4a71943a6a8a2b64812b64813c6b8b4a71944a71943467864a71942b64800d576d0d576d2e64824a71944a71941e5e784a71942b637f0d556b0d556b2e64814a71944a71941e5c764a71942b627e0d53690d53692e63804a71944a71941e5b754a71942b607d0d50670d50672d617e4970934970931d5973",
      "koke": "ffffffe59e9cd83431d83431d83431d83431d83431d83431fffffff6c297ed8530ed8530ec8430ed8530ed8530ed8530ffffffffec97ffd930d2ab28a37231ddbb29ffd930ffd930ffffffffea94ffd62aca8523a1654adbb952ffd62affd62affffffeeab8edf591ede581edc571fdc571fdf591edf591e",
-     "stiller": "ffffffc2c2c2858585858585858585858585858585858585ffffff8484840a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0affffffd79291b02624b02624b02624b02624b02624b02624fffffff69c94ee3a29ee3a29ee3a29ee3a29ee3a29ee3a29fffffff6e790fbdb24fbdb24fbdb24fbdb24fbdb24fbdb24",
-     "kimmich": "ffffffb6b6b6474847474847474847474847474847474847ffffff8484840a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0affffffee9695dd2e2cdd2e2cdd2e2cdd2e2cdd2e2cdd2e2cfffffff8b293f26528f26528f26528f26528f26528f26528fffffff2e38feecf22eecf22eecf22eecf22eecf22eecf22",
+     "stiller": "4a71942d547710375a10375a10375a10375a10375a10375a42637f24456207284507284507284507284507284507284549708f3a55732b3a582b3a582b3a582b3a582b3a582b3a585180a24e66884c4d6f4c4d6f4c4d6f4c4d6f4c4d6f4c4d6f5180a24f71884e626e4e626e4e626e4e626e4e626e4e626e",
+     "kimmich": "ffffff8686860c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0cffffff848484090909090909090909090909090909090909fffffff69897ee312fee312fee312fee312fee312fee312ffffffff59594ec2c29ec2c29ec2c29ec2c29ec2c29ec2c29fffffffcec91ffde25ffde25ffde25ffde25ffde25ffde25",
      "osimhenkimmichldade": "40607b22536804475604475624546940607b40607b154d60446887265a73084d60084d60295b7544688744688719546b4970932b627e0d546a0d546a2d63804970934970931d5b754970932b617e0d52690d52692d627f4970934970931d5a754970932b607c0d50670d50672c617e486f92486f921d5973",
      "neymatade": "456886295c740f5568115a6f115a6f1c5c6c105a6f115a6f456886285c720e536510586c2c5e683057713057701a5a6a456886285b721a55613e6263345a711b4a80205080395d694669872d61791d59663d61622f556f16457d15447d3d61684a71942b617d0f53680f53682158642a556a23546a165566",
-     "rabiot": "ffffffbcc3db4c5e9a4c5e9a98a0bbd5d5d5d5d5d5d5887cffffff95a1ce2b449d2b449da1acd3ffffffffffffff8374ffffff929ecb253d98253d989ea9d1ffffffffffffff7e6fffffff8f9ac82036922036929ca6cfffffffffffffff796affffff8d97c41c30891c308999a3cbffffffffffffff7365",
+     "rabiot": "ffffffa4aed130499930499996a1c5e8e8e8e8e8e8e88071ffffff95a1ce2b449d2b449da1abd3ffffffffffffff8273ffffff929dcb253c97253c979ea8d1ffffffffffffff7d6effffff8f9ac82036912036919ba5ceffffffffffffff796affffff8d97c31c30891c308999a2caffffffffffffff7365",
      "nkunku": "fbfcfe9ca9cf314ca0314ca09ba7ceeff0f2eff0f2ef8477fbfcfe92a0cd2a439d2a449d9ea9d3fbfcfefbfcfefb8175fbfcfe8f9ccb233b98233c989ba7d0fbfcfefbfcfefb7c6ffbfcfe8d99c81f36921f369299a4cdfbfcfefbfcfefb786bfbfcfe8b96c31b30891c308a97a1cafbfcfefbfcfefb7266",
-     "lmartinez": "86bbe987beee87beee87beee87beee87beee87beee87beee7db9ed7db9ed7db9ed7db9ed7db9ed7db9ed7db9ed7db9edfffffffffffffffffffef7e8f4d08ffffefdfffffffffffffffffffffffffffffffef9ebf6d7a3fffefeffffffffffff66a7e568a8e868a8e868a8e868a8e868a8e868a8e868a8e8"
+     "lmartinez": "ffffffc1def682bcee82bcee82bcee82bcee82bcee82bceeffffffc4dff789bfef89bfef89bfef89bfef89bfef89bfeffffffffffffffffffffffffffffffff2d197fae6c5fffffffffffffffffffffffffffffffffffffae5c3fbf0e2ffffffffffffb0cfed66a7e666a7e666a7e666a7e666a7e666a7e6",
+     "npaz": "4a6f8c3b668b2e62902e62902e62902e62902e62902e62904a6f8c3a678d2a608f2a608f2a608f2a608f2a608f2a608f4a6f8c4a70904a71944a71944a7194496a81486c8a4a71944a6f8c4a70904a71944a71944a719448697f486b894a71944a6f8c37658c255c8e255c8e255c8e255c8e255c8e255c8e",
+     "lmartinezldade": "4a71943b69912c61902c61902c61902c61902c61902c61904a71943b69922d61902d61902d61902d61902d61902d61904a71944a71944a71944a71944a719446657a486a854a71944a71944a71944a71944a71944a7194486a85496d8c4a71944a719437658f255c8d255c8d255c8d255c8d255c8d255c8d",
+     "kimmithde": "4a71942d54770f365a0f365a0f365a0f365a0f365a0f365a4a71942c53760f36590f36590f36590f36590f36590f36594a719448587b463f62463f62463f62463f62463f62463f624a719447577a453e61453e61453e61453e61453e61453e614a7194496c794a685f4a685f4a685f4a685f4a685f4a685f"
     },
     "old_X1792297263_board": {
      "items": [
@@ -23033,6 +23045,10 @@
      "nkunku": {
       "g": 0,
       "at": 1797429101940
+     },
+     "npaz": {
+      "g": 0,
+      "at": 1797525906663
      }
     },
     "phist": {
@@ -23072,6 +23088,12 @@
        100,
        36,
        0
+      ],
+      [
+       1797525890528,
+       100,
+       36,
+       1
       ]
      ],
      "trezeguet": [
@@ -23370,6 +23392,12 @@
        88,
        10.3,
        0
+      ],
+      [
+       1797525900512,
+       89,
+       11.2,
+       0
       ]
      ],
      "trezeguetneymar": [
@@ -23391,6 +23419,12 @@
        1797335567027,
        84,
        9.5,
+       0
+      ],
+      [
+       1797525894406,
+       85,
+       10.2,
        0
       ]
      ],
@@ -23417,6 +23451,12 @@
        1797451235020,
        83,
        11,
+       0
+      ],
+      [
+       1797525890528,
+       84,
+       11.9,
        0
       ]
      ],
@@ -23460,6 +23500,12 @@
        83,
        10.6,
        0
+      ],
+      [
+       1797525894406,
+       85,
+       12.2,
+       1
       ]
      ],
      "kimmich": [
@@ -23539,6 +23585,30 @@
        1797455660747,
        92,
        20.6,
+       0
+      ]
+     ],
+     "npaz": [
+      [
+       1797525894406,
+       92,
+       21.4,
+       0
+      ]
+     ],
+     "lmartinezldade": [
+      [
+       1797525913007,
+       null,
+       20.6,
+       0
+      ]
+     ],
+     "kimmithde": [
+      [
+       1797525913007,
+       90,
+       16.7,
        0
       ]
      ]
@@ -24752,6 +24822,15 @@
        "sell": 10.2439365071612,
        "ratio": 2.5,
        "at": 1797496656326
+      },
+      "npaz": {
+       "n": "N. Paz",
+       "price": 27.4,
+       "sell": 43.56702037078513,
+       "ratio": 2.5,
+       "at": 1797525874715,
+       "bought": 27.4,
+       "boughtAt": 1797525894406
       }
      },
      "done": []
@@ -25379,12 +25458,12 @@
      "at": 1797496709863
     },
     "seen": {
-     "PREGAME": 1797507604942,
-     "SQUAD": 1797455671160,
-     "MARKET": 1797455657307,
+     "PREGAME": 1797525916005,
+     "SQUAD": 1797525913007,
+     "MARKET": 1797525883266,
      "CALENDAR": 1797455700066,
      "PREP": 1797440818568,
-     "TRAINING": 1797496696903,
+     "TRAINING": 1797525862689,
      "STADIUM": 1797496792482,
      "SPECIALISTS": 1797456737221,
      "SPONSORS": 1797335546119,
@@ -25520,7 +25599,8 @@
      "osimhenkimmichldade": 1797393814383,
      "koke": 1797421940157,
      "trezeguet": 1797429075456,
-     "nkunku": 1797451243761
+     "nkunku": 1797451243761,
+     "sancet": 1797525902067
     },
     "squadmiss": {},
     "squadmissat": {},
@@ -25532,7 +25612,7 @@
      "wirtz": 104,
      "xhaka": 63,
      "barrios": 14,
-     "neymar": 75,
+     "neymar": 78,
      "sucic": 26,
      "zalazar": 18,
      "vandeven": 106,
@@ -25584,7 +25664,7 @@
      "goncalves": 19,
      "arden": 24,
      "anhari": 14,
-     "quansah": 207,
+     "quansah": 208,
      "oberdorf": 72,
      "heintz": 54,
      "eegouli": 42,
@@ -25599,22 +25679,22 @@
      "lord": 19,
      "czako": 19,
      "massengo": 116,
-     "urbig": 85,
+     "urbig": 86,
      "rischbateurbig": 1,
      "riede": 1,
      "rischrie": 1,
      "rieaa": 1,
      "rischldaderie": 1,
      "trezeguet": 133,
-     "andersen": 167,
+     "andersen": 168,
      "eegouliala": 1,
      "igorjesus": 65,
-     "inaooulai": 138,
+     "inaooulai": 142,
      "mensah": 78,
-     "omobamidele": 152,
-     "carnesecchi": 84,
+     "omobamidele": 153,
+     "carnesecchi": 85,
      "lqorjesus": 1,
-     "murillo": 115,
+     "murillo": 116,
      "saintmaximin": 89,
      "franco": 56,
      "rmartinez": 6,
@@ -25624,12 +25704,12 @@
      "vitinhoi": 17,
      "carnesecchianbuirnumero": 1,
      "costinha": 3,
-     "schlotterbeck": 105,
+     "schlotterbeck": 106,
      "matusiwa": 61,
      "hack": 45,
      "gray": 5,
      "grau": 1,
-     "cubarsi": 62,
+     "cubarsi": 63,
      "murillowed": 1,
      "urbigatribuirnimero": 1,
      "jhonjhon": 23,
@@ -25660,19 +25740,22 @@
      "bustamante": 3,
      "charvetto": 3,
      "jerner": 3,
-     "lgorjesus": 38,
+     "lgorjesus": 41,
      "trezeguetneymar": 1,
-     "suarez": 49,
-     "osimhen": 34,
+     "suarez": 54,
+     "osimhen": 39,
      "koke": 20,
-     "stiller": 33,
-     "kimmich": 30,
+     "stiller": 37,
+     "kimmich": 33,
      "osimhenkimmichldade": 1,
      "neymatade": 1,
      "carrrneserchi": 1,
-     "rabiot": 20,
+     "rabiot": 21,
      "nkunku": 14,
-     "lmartinez": 5
+     "lmartinez": 8,
+     "npaz": 4,
+     "lmartinezldade": 1,
+     "kimmithde": 1
     },
     "squadseen": {
      "mbeumo": 1792118918532,
@@ -25691,7 +25774,7 @@
      "frimpong": 1792118927903,
      "encerrarunde": 1791551937407,
      "jtimber": 1791946614445,
-     "quansah": 1797455671160,
+     "quansah": 1797525900512,
      "williams": 1791458676589,
      "kelleher": 1792118924541,
      "kounde": 1792118927903,
@@ -25787,7 +25870,7 @@
      "stonesdet": 1794147007769,
      "zalazaralade": 1794311612509,
      "christensen": 1795089061502,
-     "neymar": 1797455666821,
+     "neymar": 1797525908622,
      "lukebakio": 1795435043602,
      "lookmanafa": 1794416541241,
      "antony": 1795000567405,
@@ -25836,22 +25919,22 @@
      "rie": 1796222199760,
      "lord": 1796171419369,
      "massengo": 1797335587480,
-     "urbig": 1797455671160,
+     "urbig": 1797525900512,
      "rischbateurbig": 1796147411088,
      "riede": 1796147411088,
      "rischrie": 1796147412773,
      "rieaa": 1796147412773,
      "rischldaderie": 1796147415928,
      "trezeguet": 1797422003530,
-     "andersen": 1797455671160,
+     "andersen": 1797525900512,
      "eegouliala": 1796170782595,
      "igorjesus": 1796989875705,
-     "inaooulai": 1797455666821,
+     "inaooulai": 1797525913007,
      "mensah": 1796934728895,
-     "omobamidele": 1797455671160,
-     "carnesecchi": 1797455671160,
+     "omobamidele": 1797525900512,
+     "carnesecchi": 1797525900512,
      "lqorjesus": 1796222188069,
-     "murillo": 1797455671160,
+     "murillo": 1797525900512,
      "saintmaximin": 1797168605941,
      "franco": 1796955396515,
      "rmartinez": 1796413305037,
@@ -25861,12 +25944,12 @@
      "vitinhoi": 1796835748845,
      "carnesecchianbuirnumero": 1796565895124,
      "costinha": 1796654429742,
-     "schlotterbeck": 1797455671160,
+     "schlotterbeck": 1797525900512,
      "matusiwa": 1797364378312,
      "hack": 1797112833841,
      "gray": 1796918862686,
      "grau": 1796918770772,
-     "cubarsi": 1797455671160,
+     "cubarsi": 1797525900512,
      "murillowed": 1796934629770,
      "urbigatribuirnimero": 1796934629770,
      "jhonjhon": 1797092840053,
@@ -25897,19 +25980,22 @@
      "bustamante": 1797020212233,
      "charvetto": 1797020212233,
      "jerner": 1797020212233,
-     "lgorjesus": 1797455660747,
+     "lgorjesus": 1797525908622,
      "trezeguetneymar": 1797112821569,
-     "suarez": 1797455664870,
-     "osimhen": 1797455664870,
+     "suarez": 1797525913007,
+     "osimhen": 1797525913007,
      "koke": 1797393639067,
-     "stiller": 1797455669070,
-     "kimmich": 1797455666821,
+     "stiller": 1797525913007,
+     "kimmich": 1797525908622,
      "osimhenkimmichldade": 1797387812143,
      "neymatade": 1797387812143,
      "carrrneserchi": 1797393639067,
-     "rabiot": 1797455666821,
+     "rabiot": 1797525894406,
      "nkunku": 1797429117867,
-     "lmartinez": 1797455660747
+     "lmartinez": 1797525908622,
+     "npaz": 1797525913007,
+     "lmartinezldade": 1797525913007,
+     "kimmithde": 1797525913007
     },
     "tacmounted": {
      "playStyle": "Jogar pelas alas",
@@ -26064,29 +26150,17 @@
      "sig": "19|1797469920000|4-3-3 A|Jogar pelas alas|Cuidadoso|À zona|Não|Atacar apenas|Manter posições|Defender atrás|P65|M65|T60"
     },
     "timers": {
-     "train_ATA": {
-      "at": 1797525478855,
-      "label": "treino: Igor Jesus (avançados)"
-     },
-     "train_MEI": {
-      "at": 1797525482688,
-      "label": "treino: Angelo Stiller (médios)"
-     },
-     "train_UNI": {
-      "at": 1797518293988,
-      "label": "treino: Luis Suárez (universal)"
-     },
-     "train_DEF": {
-      "at": 1797525486988,
-      "label": "treino: Jarell Quansah (defesas)"
-     },
-     "train_GOL": {
-      "at": 1797525489988,
-      "label": "treino: Marco Carnesecchi (guarda-redes)"
-     },
      "stad_Relvado": {
       "at": 1797561592482,
       "label": "obra: Relvado"
+     },
+     "train_ATA": {
+      "at": 1797554656689,
+      "label": "treino: Igor Jesus (avançados)"
+     },
+     "train_MEI": {
+      "at": 1797554662689,
+      "label": "treino: Angelo Stiller (médios)"
      }
     },
     "tlog_R15": {
@@ -28683,29 +28757,29 @@
     },
     "trainscreen": {
      "UNI": {
-      "name": "LUIS SUÁREZ",
-      "state": "active",
-      "at": 1797496696903
+      "name": null,
+      "state": "empty",
+      "at": 1797525862689
      },
      "ATA": {
       "name": "IGOR JESUS",
       "state": "active",
-      "at": 1797496696903
+      "at": 1797525862689
      },
      "MEI": {
       "name": "ANGELO STILLER",
       "state": "active",
-      "at": 1797496696903
+      "at": 1797525862689
      },
      "DEF": {
-      "name": "JARELL QUANSAH",
-      "state": "active",
-      "at": 1797496696903
+      "name": null,
+      "state": "empty",
+      "at": 1797525862689
      },
      "GOL": {
-      "name": "MARCO CARNESECCHI",
-      "state": "active",
-      "at": 1797496696903
+      "name": null,
+      "state": "empty",
+      "at": 1797525862689
      }
     },
     "watch": {
@@ -28771,7 +28845,7 @@
       }
      ]
     },
-    "weekly": "[{\"w\":202650,\"at\":1797168605941,\"val\":197,\"cash\":18.2,\"xi\":88,\"v\":0,\"e\":1,\"d\":0},{\"w\":202651,\"at\":1797455671160,\"val\":268,\"cash\":3.8,\"xi\":91.45454545454545,\"v\":1,\"e\":1,\"d\":0}]",
+    "weekly": "[{\"w\":202650,\"at\":1797168605941,\"val\":197,\"cash\":18.2,\"xi\":88,\"v\":0,\"e\":1,\"d\":0},{\"w\":202651,\"at\":1797525913007,\"val\":283,\"cash\":3.3,\"xi\":92.45454545454545,\"v\":2,\"e\":1,\"d\":0}]",
     "whyalt": {
      "main": "4-3-3 B|Jogo de passe",
      "alt": {
@@ -28791,17 +28865,31 @@
    "players": [
     {
      "owner": "MY",
+     "key": "lmartinezldade",
+     "name": "L Martínez ldade:",
+     "age": 29,
+     "pos": "H",
+     "cat": null,
+     "str": null,
+     "value": "20,6M",
+     "training": null,
+     "forSale": false,
+     "updatedAt": 1797525913007,
+     "seenAt": 1797525913007
+    },
+    {
+     "owner": "MY",
      "key": "lgorjesus",
      "name": "lgor Jesus",
      "age": 25,
-     "pos": "P",
+     "pos": "PL",
      "cat": "ATA",
      "str": 100,
      "value": "36,0M",
      "training": true,
      "forSale": false,
-     "updatedAt": 1797455660747,
-     "seenAt": 1797455660747
+     "updatedAt": 1797525902977,
+     "seenAt": 1797525908622
     },
     {
      "owner": "MY",
@@ -28811,39 +28899,39 @@
      "pos": "PL",
      "cat": "ATA",
      "str": 92,
-     "value": "20,6M",
+     "value": "20.6M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797455660747,
-     "seenAt": 1797455660747
+     "updatedAt": 1797525902977,
+     "seenAt": 1797525908622
     },
     {
      "owner": "MY",
      "key": "osimhen",
      "name": "Osimhen",
      "age": 27,
-     "pos": "PL",
+     "pos": "P",
      "cat": "ATA",
      "str": 90,
      "value": "18,5M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797455660747,
-     "seenAt": 1797455664870
+     "updatedAt": 1797525913007,
+     "seenAt": 1797525913007
     },
     {
      "owner": "MY",
      "key": "suarez",
      "name": "Suárez",
      "age": 29,
-     "pos": "FD",
+     "pos": "ED",
      "cat": "ATA",
-     "str": 83,
-     "value": "11,0M",
-     "training": true,
+     "str": 84,
+     "value": "11,9M",
+     "training": false,
      "forSale": false,
-     "updatedAt": 1797455664870,
-     "seenAt": 1797455664870
+     "updatedAt": 1797525890528,
+     "seenAt": 1797525913007
     },
     {
      "owner": "MY",
@@ -28854,10 +28942,10 @@
      "cat": "DEF",
      "str": 96,
      "value": "20,2M",
-     "training": true,
+     "training": false,
      "forSale": false,
      "updatedAt": 1797455671160,
-     "seenAt": 1797455671160
+     "seenAt": 1797525900512
     },
     {
      "owner": "MY",
@@ -28871,7 +28959,7 @@
      "training": false,
      "forSale": false,
      "updatedAt": 1797451240695,
-     "seenAt": 1797455671160
+     "seenAt": 1797525900512
     },
     {
      "owner": "MY",
@@ -28885,7 +28973,7 @@
      "training": false,
      "forSale": false,
      "updatedAt": 1797455671160,
-     "seenAt": 1797455671160
+     "seenAt": 1797525900512
     },
     {
      "owner": "MY",
@@ -28899,7 +28987,7 @@
      "training": false,
      "forSale": false,
      "updatedAt": 1797455671160,
-     "seenAt": 1797455671160
+     "seenAt": 1797525900512
     },
     {
      "owner": "MY",
@@ -28913,7 +29001,7 @@
      "training": false,
      "forSale": false,
      "updatedAt": 1797455671160,
-     "seenAt": 1797455671160
+     "seenAt": 1797525900512
     },
     {
      "owner": "MY",
@@ -28927,7 +29015,7 @@
      "training": false,
      "forSale": false,
      "updatedAt": 1797451240695,
-     "seenAt": 1797455671160
+     "seenAt": 1797525900512
     },
     {
      "owner": "MY",
@@ -28938,10 +29026,10 @@
      "cat": "GOL",
      "str": 95,
      "value": "19,0M",
-     "training": true,
+     "training": false,
      "forSale": false,
      "updatedAt": 1797455671160,
-     "seenAt": 1797455671160
+     "seenAt": 1797525900512
     },
     {
      "owner": "MY",
@@ -28950,12 +29038,12 @@
      "age": 23,
      "pos": "GR",
      "cat": "GOL",
-     "str": 88,
-     "value": "10,3M",
+     "str": 89,
+     "value": "11,2M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797168594986,
-     "seenAt": 1797455671160
+     "updatedAt": 1797525900512,
+     "seenAt": 1797525900512
     },
     {
      "owner": "MY",
@@ -28968,8 +29056,22 @@
      "value": "21,9M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797455664870,
-     "seenAt": 1797455666821
+     "updatedAt": 1797525913007,
+     "seenAt": 1797525913007
+    },
+    {
+     "owner": "MY",
+     "key": "npaz",
+     "name": "N. Paz",
+     "age": 22,
+     "pos": "MCO",
+     "cat": "MEI",
+     "str": 92,
+     "value": "21,4M",
+     "training": null,
+     "forSale": false,
+     "updatedAt": 1797525894406,
+     "seenAt": 1797525913007
     },
     {
      "owner": "MY",
@@ -28983,21 +29085,7 @@
      "training": false,
      "forSale": false,
      "updatedAt": 1797451238058,
-     "seenAt": 1797455666821
-    },
-    {
-     "owner": "MY",
-     "key": "rabiot",
-     "name": "Rabiot",
-     "age": 31,
-     "pos": "MO",
-     "cat": "MEI",
-     "str": 85,
-     "value": "11,9M",
-     "training": false,
-     "forSale": false,
-     "updatedAt": 1797455666821,
-     "seenAt": 1797455666821
+     "seenAt": 1797525908622
     },
     {
      "owner": "MY",
@@ -29006,12 +29094,26 @@
      "age": 34,
      "pos": "MCO",
      "cat": "MEI",
-     "str": 84,
-     "value": "9.5M",
+     "str": 85,
+     "value": "10.2M",
      "training": false,
      "forSale": false,
-     "updatedAt": 1797455666821,
-     "seenAt": 1797455666821
+     "updatedAt": 1797525902977,
+     "seenAt": 1797525908622
+    },
+    {
+     "owner": "MY",
+     "key": "rabiot",
+     "name": "Rabiot",
+     "age": 31,
+     "pos": "MC",
+     "cat": "MEI",
+     "str": 85,
+     "value": "11,9M",
+     "training": false,
+     "forSale": false,
+     "updatedAt": 1797525894406,
+     "seenAt": 1797525894406
     },
     {
      "owner": "MY",
@@ -29020,26 +29122,12 @@
      "age": 25,
      "pos": "MCD",
      "cat": "MEI",
-     "str": 83,
-     "value": "10,6M",
+     "str": 85,
+     "value": "12,2M",
      "training": true,
      "forSale": false,
-     "updatedAt": 1797451238058,
-     "seenAt": 1797455669070
-    },
-    {
-     "owner": "MY",
-     "key": "sancet",
-     "name": "Sancet",
-     "age": 26,
-     "pos": "MCO",
-     "cat": "MEI",
-     "str": 82,
-     "value": "10,4M",
-     "training": false,
-     "forSale": true,
-     "updatedAt": 1797451250485,
-     "seenAt": 1797455669070
+     "updatedAt": 1797525894406,
+     "seenAt": 1797525913007
     }
    ],
    "squadCount": {
@@ -29047,8 +29135,8 @@
     "MEI": 6,
     "DEF": 6,
     "GOL": 2,
-    "semSetor": 0,
-    "total": 18
+    "semSetor": 1,
+    "total": 19
    },
    "listings": [
     {
@@ -29145,10 +29233,10 @@
      "pos": "EE",
      "cat": "ATA",
      "str": 79,
-     "price": "13,0M",
-     "club": "lpswich Town",
+     "price": "12,4M",
+     "club": "Ipswich Town",
      "seller": null,
-     "seenAt": 1797451221814
+     "seenAt": 1797525871963
     },
     {
      "name": "Courtois",
@@ -29160,6 +29248,17 @@
      "club": "Liverpool FC",
      "seller": null,
      "seenAt": 1797335362101
+    },
+    {
+     "name": "C. Palmer",
+     "age": 24,
+     "pos": "MCO",
+     "cat": "MEI",
+     "str": 101,
+     "price": "69,0M",
+     "club": "Chelsea",
+     "seller": null,
+     "seenAt": 1797525883266
     },
     {
      "name": "D. Costa",
@@ -29288,10 +29387,10 @@
      "pos": "MCO",
      "cat": "MEI",
      "str": 75,
-     "price": "7,9M",
+     "price": "7.3M",
      "club": "New England Revolution",
      "seller": null,
-     "seenAt": 1797421954025
+     "seenAt": 1797525883266
     },
     {
      "name": "Giménez",
@@ -29303,6 +29402,17 @@
      "club": "Preußen Münster",
      "seller": "lamineperez2007",
      "seenAt": 1797335359204
+    },
+    {
+     "name": "G nçalves",
+     "age": 28,
+     "pos": "EE",
+     "cat": "ATA",
+     "str": 81,
+     "price": "12.3M",
+     "club": "Fiorentina",
+     "seller": null,
+     "seenAt": 1797525871963
     },
     {
      "name": "Gnnçalves",
@@ -29325,17 +29435,6 @@
      "club": "Fiorentina",
      "seller": null,
      "seenAt": 1797451221814
-    },
-    {
-     "name": "Gordon",
-     "age": 25,
-     "pos": "EE",
-     "cat": "ATA",
-     "str": 88,
-     "price": "42,1M",
-     "club": "Preußen Münster",
-     "seller": "lamineperez2007",
-     "seenAt": 1797261164969
     },
     {
      "name": "Gravenberch",
@@ -29393,17 +29492,6 @@
      "seenAt": 1797451212506
     },
     {
-     "name": "J. Müller",
-     "age": 26,
-     "pos": "MCD",
-     "cat": "MEI",
-     "str": 62,
-     "price": "3,3M",
-     "club": "Waldhof Mannheim",
-     "seller": "mimimaus88",
-     "seenAt": 1797261171436
-    },
-    {
      "name": "Jndav",
      "age": 30,
      "pos": "PL",
@@ -29448,15 +29536,15 @@
      "seenAt": 1797387768542
     },
     {
-     "name": "Koke",
+     "name": "Lee Jae-sung",
      "age": 34,
-     "pos": "MC",
+     "pos": "MCO",
      "cat": "MEI",
-     "str": 80,
-     "price": "11,0M",
-     "club": "Atlético Madrid",
+     "str": 76,
+     "price": "6,9M",
+     "club": "1. FSV Mainz 05",
      "seller": null,
-     "seenAt": 1797261171436
+     "seenAt": 1797525883266
     },
     {
      "name": "L. Martínez",
@@ -29536,17 +29624,6 @@
      "seenAt": 1797451211019
     },
     {
-     "name": "Musa",
-     "age": 28,
-     "pos": "PL",
-     "cat": "ATA",
-     "str": 78,
-     "price": "9.5M",
-     "club": "FC Dallas",
-     "seller": null,
-     "seenAt": 1797261166704
-    },
-    {
      "name": "Neuer",
      "age": 40,
      "pos": "GR",
@@ -29585,10 +29662,10 @@
      "pos": "MCO",
      "cat": "MEI",
      "str": 92,
-     "price": "29,7M",
+     "price": "27,4M",
      "club": "Como",
      "seller": null,
-     "seenAt": 1797421954025
+     "seenAt": 1797525874108
     },
     {
      "name": "Olise",
@@ -29600,6 +29677,17 @@
      "club": "FC Bayern München",
      "seller": null,
      "seenAt": 1797364327803
+    },
+    {
+     "name": "Olmo",
+     "age": 28,
+     "pos": "MCO",
+     "cat": "MEI",
+     "str": 86,
+     "price": "18,6M",
+     "club": "Barcelona",
+     "seller": null,
+     "seenAt": 1797525883266
     },
     {
      "name": "Onana",
@@ -29651,10 +29739,10 @@
      "pos": "MCD",
      "cat": "MEI",
      "str": 97,
-     "price": "41,1M",
-     "club": "FC Bayern München",
+     "price": "38,0M",
+     "club": "FCBayern München",
      "seller": null,
-     "seenAt": 1797421951979
+     "seenAt": 1797525883266
     },
     {
      "name": "Pohjanpalo",
@@ -29662,10 +29750,10 @@
      "pos": "PL",
      "cat": "ATA",
      "str": 76,
-     "price": "7,7M",
+     "price": "74M",
      "club": "Palermo FC",
      "seller": null,
-     "seenAt": 1797451221814
+     "seenAt": 1797525871963
     },
     {
      "name": "Porro",
@@ -29728,10 +29816,10 @@
      "pos": "MCD",
      "cat": "MEI",
      "str": 89,
-     "price": "22.3M",
-     "club": "Barcelona",
-     "seller": null,
-     "seenAt": 1797421954025
+     "price": "38,0M",
+     "club": "1.FC Saarbrücken",
+     "seller": "MrBebe_1",
+     "seenAt": 1797525883266
     },
     {
      "name": "R phinha",
@@ -29778,6 +29866,17 @@
      "seenAt": 1797335359204
     },
     {
+     "name": "Sierra",
+     "age": 22,
+     "pos": "ED",
+     "cat": "ATA",
+     "str": null,
+     "price": "1,2M",
+     "club": "Alemannia Aachen",
+     "seller": "Mandiolo",
+     "seenAt": 1797525871963
+    },
+    {
      "name": "Siller",
      "age": 25,
      "pos": "MCD",
@@ -29811,26 +29910,15 @@
      "seenAt": 1797387766541
     },
     {
-     "name": "Stiller",
-     "age": 25,
-     "pos": "MCD",
-     "cat": "MEI",
-     "str": 83,
-     "price": "18,3M",
-     "club": "VfB Stuttgart",
-     "seller": null,
-     "seenAt": 1797261176533
-    },
-    {
      "name": "Szoboszlai",
      "age": 26,
      "pos": "MCO",
      "cat": "MEI",
      "str": 105,
-     "price": "78,3M",
+     "price": "2,3M",
      "club": "Liverpool FC",
      "seller": null,
-     "seenAt": 1797421951979
+     "seenAt": 1797525883266
     },
     {
      "name": "Talisca",
@@ -29864,17 +29952,6 @@
      "club": "1.FC Saarbrücken",
      "seller": "MrBebe 1",
      "seenAt": 1797335341182
-    },
-    {
-     "name": "Ulbricht",
-     "age": 27,
-     "pos": "P",
-     "cat": null,
-     "str": null,
-     "price": "3,1M",
-     "club": "Waldhof Mannheim",
-     "seller": "mimimaus88",
-     "seenAt": 1797261166704
     },
     {
      "name": "Undav",
@@ -29977,6 +30054,14 @@
     }
    ],
    "events": [
+    "1797525943315 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado.",
+    "1797525913007 elenco: Contratação: Kimmith De.",
+    "1797525913007 elenco: Nome mal lido removido: \"Kimmith De\" (lido poucas vezes; o jogador é \"Kimmich\").",
+    "1797525902067 elenco: Vendido (estava à venda): Sancet.",
+    "1797525894406 elenco: Contratação: N. Paz por 27,4M.",
+    "1797525862689 treino: Treinos (tela de Treinamento): MEI Stiller, ATA lgor Jesus.",
+    "1797525841848 treino: Treinos (tela de Treinamento): nenhum treinando.",
+    "1797525832945 treino: Treinos (tela de Treinamento): GOL Carnesecchi (concluído, falta reclamar), DEF Quansah (concluído, falta reclamar), MEI Stiller (concluído, falta reclamar), ATA lgor Jesus, UNI Suárez.",
     "1797496693988 treino: Treinos (tela de Treinamento): GOL Carnesecchi, DEF Quansah, MEI Stiller, ATA lgor Jesus, UNI Suárez.",
     "1797496682688 treino: Treinos (tela de Treinamento): MEI Stiller, ATA lgor Jesus.",
     "1797496679855 treino: Treinos (tela de Treinamento): ATA lgor Jesus.",
@@ -30028,55 +30113,47 @@
     "1797429650014 treino: Treinos (tela de Treinamento): GOL Carnesecchi, DEF Schlotterbeck, MEI Inao Oulai, ATA Osimhen.",
     "1797429075456 elenco: Vendido (estava à venda): Trezeguet.",
     "1797429032253 elenco: Contratação: Nkunku por 11,3M.",
-    "1797422489343 treino: Treinos (tela de Treinamento): GOL Carnesecchi, DEF Schlotterbeck, MEI Inao Oulai, ATA Osimhen.",
-    "1797422475587 treino: Treinos (tela de Treinamento): ATA Osimhen.",
-    "1797422420139 treino: Treinos (tela de Treinamento): GOL Carnesecchi (concluído, falta reclamar), DEF Schlotterbeck (concluído, falta reclamar), MEI Inao Oulai (concluído, falta reclamar), ATA lgor Jesus (concluído, falta reclamar).",
-    "1797421971861 elenco: Contratação: Rabiot por 17,1M.",
-    "1797421940157 elenco: Vendido (estava à venda): Koke.",
-    "1797421939038 elenco: Nome mal lido removido: \"Carr rneserchi\" (agora lido como \"Carnesecchi\").",
-    "1797393814383 elenco: Elenco conferido: Osimhen Kimmich ldade: sumiu de 2 leituras completas seguidas e saiu da lista (sem venda confirmada: não entra no caixa).",
-    "1797393642761 elenco: Contratação: Carnesecchi.",
-    "1797393639067 elenco: Contratação: Carr rneserchi."
+    "1797422489343 treino: Treinos (tela de Treinamento): GOL Carnesecchi, DEF Schlotterbeck, MEI Inao Oulai, ATA Osimhen."
    ]
   },
   {
    "slot": 2,
    "fields": {
     "cash": {
-     "v": "5,1M",
+     "v": "20,1M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507677895
+     "at": 1797525809754
     },
     "competition": {
      "v": "Gibraltar",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "competitionType": {
      "v": "Liga",
      "conf": 0.7,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "home": {
-     "v": "Fora",
+     "v": "Casa",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507677895
+     "at": 1797525809754
     },
     "hubTitle": {
      "v": "Europa Point",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "leaguePos": {
-     "v": "3",
-     "conf": 0.85,
+     "v": "5",
+     "conf": 0.8,
      "src": "ocr",
-     "at": 1797507677895
+     "at": 1797525809754
     },
     "market.selling": {
      "v": "2\/4",
@@ -30085,10 +30162,10 @@
      "at": 1797507650985
     },
     "matchAt": {
-     "v": "1797522300000",
-     "conf": 0.95,
+     "v": "1797608700000",
+     "conf": 0.8,
      "src": "ocr",
-     "at": 1797507690762
+     "at": 1797525809754
     },
     "my.atk": {
      "v": "86",
@@ -30100,7 +30177,7 @@
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507701006
+     "at": 1797525809754
     },
     "my.def": {
      "v": "86",
@@ -30109,10 +30186,10 @@
      "at": 1797502951784
     },
     "my.form": {
-     "v": "EVVDV",
+     "v": "VVDVD",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507707363
+     "at": 1797525809754
     },
     "my.formation": {
      "v": "4-3-3 A",
@@ -30190,139 +30267,55 @@
      "v": "16",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797507677895
+     "at": 1797525809754
     },
     "referee": {
-     "v": "Muito brando",
+     "v": "Rigoroso",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507677895
-    },
-    "rival.atk": {
-     "v": "86",
-     "conf": 0.85,
-     "src": "ocr",
-     "at": 1797507622351
-    },
-    "rival.def": {
-     "v": "86",
-     "conf": 0.85,
-     "src": "ocr",
-     "at": 1797507622351
+     "at": 1797525809754
     },
     "rival.form": {
-     "v": "VEVDV",
+     "v": "EVDDD",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507707363
-    },
-    "rival.formation": {
-     "v": "3-4-3 B",
-     "conf": 0.9,
-     "src": "ocr",
-     "at": 1797507622351
-    },
-    "rival.gol": {
-     "v": "100",
-     "conf": 0.85,
-     "src": "ocr",
-     "at": 1797507622351
+     "at": 1797525809754
     },
     "rival.human": {
      "v": "Sim",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797507677895
-    },
-    "rival.loginBonus": {
-     "v": "+0%",
-     "conf": 0.8,
-     "src": "ocr",
-     "at": 1797507701006
-    },
-    "rival.marking": {
-     "v": "À zona",
-     "conf": 0.9,
-     "src": "ocr",
-     "at": 1797507632551
-    },
-    "rival.mid": {
-     "v": "82",
-     "conf": 0.85,
-     "src": "ocr",
-     "at": 1797507622351
+     "at": 1797525809754
     },
     "rival.nick": {
-     "v": "uisiwiw_5",
+     "v": "Ali Matrod",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797507677895
-    },
-    "rival.offside": {
-     "v": "Não",
-     "conf": 0.9,
-     "src": "ocr",
-     "at": 1797507632551
-    },
-    "rival.plan": {
-     "v": "Jogo de passe",
-     "conf": 0.9,
-     "src": "ocr",
-     "at": 1797507632551
-    },
-    "rival.secretTraining": {
-     "v": "Não",
-     "conf": 0.9,
-     "src": "ocr",
-     "at": 1797507677895
-    },
-    "rival.strength": {
-     "v": "86",
-     "conf": 0.9,
-     "src": "ocr",
-     "at": 1797507677895
-    },
-    "rival.tackle": {
-     "v": "Cuidadoso",
-     "conf": 0.85,
-     "src": "ocr",
-     "at": 1797507629975
+     "at": 1797525809754
     },
     "rival.team": {
-     "v": "Glacis United",
+     "v": "St Joseph's",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507677895
-    },
-    "rival.trainingCamp": {
-     "v": "Não",
-     "conf": 0.85,
-     "src": "ocr",
-     "at": 1797507629975
-    },
-    "rival.value": {
-     "v": "169M",
-     "conf": 0.85,
-     "src": "ocr",
-     "at": 1797507622351
+     "at": 1797525809754
     },
     "round": {
-     "v": "11",
-     "conf": 0.9,
-     "src": "ocr",
-     "at": 1797507677895
+     "v": "12",
+     "conf": 0.8,
+     "src": "sync",
+     "at": 1797525753178
     },
     "roundDone": {
-     "v": "10",
+     "v": "11",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "roundTotal": {
      "v": "26",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "slot.state": {
      "v": "ativo",
@@ -30340,7 +30333,7 @@
      "v": "Europa Point",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507677895
+     "at": 1797525809754
     }
    },
    "matches": [
@@ -30481,11 +30474,11 @@
      "date": "17\/12\/26",
      "time": "12:45",
      "home": false,
-     "score": null,
-     "result": null,
+     "score": "0-1",
+     "result": "D",
      "opp": "Glacis United",
      "nick": "uisiwiw 5",
-     "at": 1797455992599
+     "at": 1797525769228
     },
     {
      "key": "L12",
@@ -31184,34 +31177,18 @@
     },
     "evidence": {
      "rival.team": {
-      "Glacis United": {
-       "PREGAME": 1797507707363,
-       "CALENDAR": 1797456000345
+      "St Joseph's": {
+       "PREGAME": 1797525809754
       }
      },
      "home": {
-      "Fora": {
-       "PREGAME": 1797507707363,
-       "CALENDAR": 1797456000345
+      "Casa": {
+       "PREGAME": 1797525809754
       }
      },
      "rival.nick": {
-      "uisiwiw_5": {
-       "PREGAME": 1797507707363,
-       "SQUAD": 1797507622351,
-       "CALENDAR": 1797456000345
-      }
-     },
-     "rival.formation": {
-      "3-4-3 B": {
-       "REPORT": 1797507632551,
-       "SQUAD": 1797507622351
-      }
-     },
-     "rival.strength": {
-      "86": {
-       "PREGAME": 1797507707363,
-       "SQUAD": 1797507622351
+      "Ali Matrod": {
+       "PREGAME": 1797525809754
       }
      }
     },
@@ -31229,11 +31206,11 @@
      "snap": {}
     },
     "formread": {
-     "tag": "11|glacisunited",
-     "round": 11,
-     "my": "EVVDV",
-     "rival": "VEVDV",
-     "at": 1797507707363
+     "tag": "12|stjosephs",
+     "round": 12,
+     "my": "VVDVD",
+     "rival": "EVDDD",
+     "at": 1797525809754
     },
     "fpend": {},
     "idmig": {
@@ -35855,28 +35832,13 @@
     },
     "lineup": {
      "n": [
-      32,
       1,
-      34,
       2,
-      3,
-      4,
-      5,
-      6,
-      7,
       8,
-      9,
-      11,
-      12,
-      13,
-      16,
-      17,
-      20,
-      21,
-      31
+      9
      ],
-     "at": 1797503089878,
-     "full": true
+     "at": 1797525819813,
+     "full": false
     },
     "lres2": {
      "gibraltar|26": {
@@ -36452,9 +36414,9 @@
     "matchvote": {
      "l": [
       {
-       "at": 1797522300000,
-       "n": 4,
-       "ts": 1797507707363
+       "at": 1797608700000,
+       "n": 2,
+       "ts": 1797525809754
       }
      ]
     },
@@ -36581,6 +36543,139 @@
       ],
       [
        "J. Peacock",
+       5
+      ]
+     ]
+    },
+    "mr_R11": {
+     "round": 11,
+     "homeTeam": "Glacis United",
+     "awayTeam": "Europa Point",
+     "homeNick": "uisiwiw 5",
+     "awayNick": "leandrozzy",
+     "sh": 1,
+     "sa": 0,
+     "referee": "Israel David Fosela Del Poyo",
+     "tip": "Todos os especialistas estavam a fazer o que era esperado dos mesmos. O mérito vai para o treinador!",
+     "advice": "Esta lesão pode ser o resultado das entradas imprudentes dos jogadores.",
+     "mineHome": false,
+     "stats": {
+      "remates": [
+       "10",
+       "15"
+      ],
+      "precisao": [
+       "10%",
+       "0%"
+      ],
+      "cantos": [
+       "5",
+       "8"
+      ],
+      "faltas": [
+       "6",
+       "15"
+      ],
+      "formacao": [
+       "3-4-3 B",
+       "4-3-3 A"
+      ],
+      "posse de bola": [
+       "38%",
+       "62%"
+      ]
+     },
+     "events": [
+      "3' (visitante) cartão amarelo de Dias",
+      "8' (visitante) cartão amarelo de Salah",
+      "17' (casa) gol de M. Cunha",
+      "67' (casa) lance de Sallai",
+      "74' (visitante) cartão vermelho de Estupiñán",
+      "74' (visitante) substituição: entra Gajic, sai Est"
+     ],
+     "obsAt": 1797525768709,
+     "eid": "emxjbya7m2",
+     "mtype": "Liga",
+     "cid": "2|emxjbya7m2|Liga|R11",
+     "mom": "Zaire-Emery",
+     "zones": [
+      29,
+      48,
+      23
+     ],
+     "rh": [
+      [
+       "J. García",
+       7
+      ],
+      [
+       "Udol",
+       8
+      ],
+      [
+       "Guéhi",
+       8
+      ],
+      [
+       "Price",
+       8
+      ],
+      [
+       "Zaire-Emery",
+       9
+      ],
+      [
+       "Maddison",
+       8
+      ],
+      [
+       "M. Thuram",
+       8
+      ],
+      [
+       "M. Cunha",
+       8
+      ],
+      [
+       "Otorbi",
+       8
+      ],
+      [
+       "Sallai",
+       8
+      ]
+     ],
+     "ra": [
+      [
+       "Alisson",
+       6
+      ],
+      [
+       "Dias",
+       6
+      ],
+      [
+       "Kuzyaev",
+       6
+      ],
+      [
+       "Golovin",
+       6
+      ],
+      [
+       "Tah",
+       7
+      ],
+      [
+       "Murillo",
+       6
+      ],
+      [
+       "N. Williams",
+       5
+      ],
+      [
+       "Salah",
        5
       ]
      ]
@@ -50252,6 +50347,27 @@
        "sell": 48.07323773799376,
        "ratio": 2.5,
        "at": 1797502961068
+      },
+      "gvardiol": {
+       "n": "Gvardiol",
+       "price": 17.2,
+       "sell": 28.894060344557616,
+       "ratio": 2.5,
+       "at": 1797525753485
+      },
+      "dimarco": {
+       "n": "Dimarco",
+       "price": 16.1,
+       "sell": 24.016256347689353,
+       "ratio": 2.5,
+       "at": 1797525753485
+      },
+      "havertz": {
+       "n": "Havertz",
+       "price": 17.8,
+       "sell": 24.632643151808338,
+       "ratio": 2.5,
+       "at": 1797525753485
       }
      },
      "done": []
@@ -50825,8 +50941,8 @@
      "at": 1797468674753
     },
     "seen": {
-     "PREGAME": 1797507707363,
-     "TRAINING": 1797503089878,
+     "PREGAME": 1797525809754,
+     "TRAINING": 1797525819813,
      "LAWYER": 1797083062786,
      "DOCTOR": 1797083055587,
      "PREP": 1797507676708,
@@ -50839,7 +50955,7 @@
      "SCOUT": 1793236688606,
      "REPORT": 1797507632551,
      "SPECIALISTS": 1797503018671,
-     "RESULT": 1797436993206,
+     "RESULT": 1797525768709,
      "DEALS": 1794419597620
     },
     "spec": {
@@ -51230,23 +51346,23 @@
     "timers": {
      "train_ATA": {
       "at": 1797531878721,
-      "label": "treino: Bil Nsongo (avançados)"
+      "label": "treino: Bil Nsongo (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1797531881878,
-      "label": "treino: Marcus Tavernier (médios)"
+      "label": "treino: Marcus Tavernier (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1797531883604,
-      "label": "treino: Milan Gajic (defesas)"
+      "label": "treino: Milan Gajic (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1797531885604,
-      "label": "treino: Daniel Heuer Fernandes (guarda-redes)"
-     },
-     "train_UNI": {
-      "at": 1797524689878,
-      "label": "treino: Car Höjlund (universal)"
+      "label": "treino: Daniel Heuer Fernandes (guarda-redes)",
+      "fired": true
      },
      "stad_Relvado": {
       "at": 1797567849816,
@@ -51339,7 +51455,7 @@
      "human": true,
      "home": false,
      "battle": false,
-     "result": null,
+     "result": "D",
      "predW": 38,
      "predE": 28,
      "predD": 34,
@@ -51352,7 +51468,42 @@
      "mtype": "Liga",
      "mid": "2|gibraltar|26|11|glacisunited",
      "eid": "emxjbya7m2",
-     "cid": "2|emxjbya7m2|Liga|R11"
+     "cid": "2|emxjbya7m2|Liga|R11",
+     "scoreMine": 0,
+     "scoreOpp": 1,
+     "sug": {
+      "formation": "4-3-3 A",
+      "playStyle": "Jogar pelas alas",
+      "pressure": "62",
+      "mentality": "65",
+      "tempo": "58",
+      "marking": "À zona",
+      "offside": "Não",
+      "tackle": "Extremo",
+      "advAttack": "Atacar apenas",
+      "advMid": "Manter posições",
+      "advDef": "Defender atrás"
+     },
+     "usage": "seguiu",
+     "appliedFull": true,
+     "usageDiffs": [],
+     "usageUnknown": [],
+     "deviated": false,
+     "usageLogged": true,
+     "switchChecked": true,
+     "mom": "Zaire-Emery",
+     "myFouls": 15,
+     "myShots": 15,
+     "oppShots": 10,
+     "myPossession": 62,
+     "oppFormation": "3-4-3 B",
+     "secRate": {
+      "MEI": 6,
+      "DEF": 6.3,
+      "GOL": 6,
+      "ATA": 5,
+      "n": 8
+     }
     },
     "tlog_R7": {
      "round": 7,
@@ -54017,29 +54168,29 @@
     },
     "trainscreen": {
      "UNI": {
-      "name": "05CAR HÖJLUND",
-      "state": "active",
-      "at": 1797503089878
+      "name": null,
+      "state": "empty",
+      "at": 1797525819813
      },
      "ATA": {
       "name": "BIL NSONGO",
       "state": "active",
-      "at": 1797503089878
+      "at": 1797525819813
      },
      "MEI": {
       "name": "MARCUS TAVERNIER",
       "state": "active",
-      "at": 1797503089878
+      "at": 1797525819813
      },
      "DEF": {
       "name": "MILAN GAJIC",
       "state": "active",
-      "at": 1797503089878
+      "at": 1797525819813
      },
      "GOL": {
       "name": "DANIEL HEUER FERNANDES",
       "state": "active",
-      "at": 1797503089878
+      "at": 1797525819813
      }
     },
     "watch": {
@@ -54476,7 +54627,7 @@
      "cat": "MEI",
      "str": 76,
      "value": "5,9M",
-     "training": true,
+     "training": false,
      "forSale": false,
      "updatedAt": 1797502985732,
      "seenAt": 1797502985732
@@ -55497,6 +55648,10 @@
     }
    ],
    "events": [
+    "1797525815517 treino: Treinos (tela de Treinamento): GOL Heuer Fernandes, DEF Gajic, MEI Tavernier, ATA Nsongo, UNI Højlund (concluído, falta reclamar).",
+    "1797525753178 resultado: Tática 4-3-3 A (Jogar pelas alas) na J11 → D 0-1 (análise do jogo)",
+    "1797525753178 resultado: Na J11 a tática jogada não foi confirmada (1 campo(s) sem leitura): o resultado não é atribuído à sugerida.",
+    "1797525751159 rival: Rival mudou de Glacis United para St Joseph's: dados do rival anterior foram descartados.",
     "1797503089878 treino: Treinos (tela de Treinamento): GOL Heuer Fernandes, DEF Gajic, MEI Tavernier, ATA Nsongo, UNI Højlund.",
     "1797503085604 treino: Treinos (tela de Treinamento): GOL Heuer Fernandes, DEF Gajic, MEI Tavernier, ATA Nsongo.",
     "1797503081707 treino: Treinos (tela de Treinamento): MEI Tavernier, ATA Nsongo.",
@@ -55552,11 +55707,7 @@
     "1797422261238 elenco: Contratação: M. Edvaiads De.",
     "1797422261238 elenco: Nome mal lido removido: \"M. Edvaiads De\" (lido poucas vezes; o jogador é \"M. Edwards\").",
     "1797422247121 elenco: Contratação: Pedraza Alisson ldade.",
-    "1797422239280 elenco: Contratação: Alisson por 11,2M.",
-    "1797422219393 elenco: Contratação: N. Williams por 15,0M.",
-    "1797422168107 elenco: Vendido (estava à venda): Flemmings, Tobio Burgos, Versini.",
-    "1797422082194 treino: Treinos (tela de Treinamento): GOL Heuer Fernandes, DEF Murill0 Santiago Costa Do5 San..., MEI Højlund, ATA Pablo Felipe Pereira De Jesus.",
-    "1797422076289 treino: Treinos (tela de Treinamento): MEI Højlund, ATA Pablo Felipe Pereira De Jesus."
+    "1797422239280 elenco: Contratação: Alisson por 11,2M."
    ]
   },
   {
@@ -55566,37 +55717,37 @@
      "v": "96,6M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507752953
+     "at": 1797525921129
     },
     "competition": {
      "v": "Brasileirāão Uzm",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525924281
     },
     "competitionType": {
      "v": "Liga",
      "conf": 0.7,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "home": {
      "v": "Casa",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507752953
+     "at": 1797525921129
     },
     "hubTitle": {
      "v": "Red Bull Bragantino",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "leaguePos": {
      "v": "13",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797507752953
+     "at": 1797525921129
     },
     "market.selling": {
      "v": "0\/4",
@@ -55608,7 +55759,7 @@
      "v": "1797550800000",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507752953
+     "at": 1797525921129
     },
     "my.atk": {
      "v": "88",
@@ -55632,7 +55783,7 @@
      "v": "EDVVE",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507782828
+     "at": 1797525921129
     },
     "my.formation": {
      "v": "4-3-3 B",
@@ -55662,7 +55813,7 @@
      "v": "BOM",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507772924
+     "at": 1797525921129
     },
     "my.stadium": {
      "v": "Relvado 3 • Capacidade 1 • Treino 3",
@@ -55698,7 +55849,7 @@
      "v": "89",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507752953
+     "at": 1797525921129
     },
     "my.value": {
      "v": "251M",
@@ -55710,13 +55861,13 @@
      "v": "37",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797507761932
+     "at": 1797525921129
     },
     "referee": {
      "v": "Muito brando",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507752953
+     "at": 1797525921129
     },
     "rival.atk": {
      "v": "87",
@@ -55734,7 +55885,7 @@
      "v": "VDDED",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507782828
+     "at": 1797525921129
     },
     "rival.formation": {
      "v": "4-3-3 A",
@@ -55752,7 +55903,7 @@
      "v": "Sim",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797507752953
+     "at": 1797525921129
     },
     "rival.loginBonus": {
      "v": "+1%",
@@ -55776,7 +55927,7 @@
      "v": "daniel200521",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797507752953
+     "at": 1797525921129
     },
     "rival.offside": {
      "v": "Sim",
@@ -55794,13 +55945,13 @@
      "v": "Não",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507761932
+     "at": 1797525921129
     },
     "rival.strength": {
      "v": "86",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507772924
+     "at": 1797525921129
     },
     "rival.tackle": {
      "v": "Extremo",
@@ -55812,7 +55963,7 @@
      "v": "Coritiba",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507752953
+     "at": 1797525921129
     },
     "rival.trainingCamp": {
      "v": "Não",
@@ -55830,19 +55981,19 @@
      "v": "35",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507752953
+     "at": 1797525921129
     },
     "roundDone": {
      "v": "34",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "roundTotal": {
      "v": "43",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "slot.state": {
      "v": "ativo",
@@ -55860,7 +56011,7 @@
      "v": "Red Bull Bragantino",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507752953
+     "at": 1797525921129
     }
    },
    "matches": [
@@ -56426,8 +56577,8 @@
    ],
    "plans": {
     "autogen": {
-     "sig": "34|Atlético Paranaense|Treinador pebas|88|89|4-4-2 B|Jogar pelas alas||||À zona|Não|Cuidadoso|Não|Rigoroso|Fora",
-     "at": 1797437099029
+     "sig": "35|Coritiba|daniel200521|86|89|4-3-3 A|Jogar pelas alas||||À zona|Sim|Extremo|Não|Muito brando|Casa",
+     "at": 1797525945884
     },
     "board": {
      "items": [
@@ -57374,17 +57525,17 @@
     "evidence": {
      "rival.team": {
       "Coritiba": {
-       "PREGAME": 1797507782828
+       "PREGAME": 1797525921129
       }
      },
      "home": {
       "Casa": {
-       "PREGAME": 1797507782828
+       "PREGAME": 1797525921129
       }
      },
      "rival.nick": {
       "daniel200521": {
-       "PREGAME": 1797507782828
+       "PREGAME": 1797525921129
       }
      },
      "rival.formation": {
@@ -57395,18 +57546,18 @@
      },
      "rival.strength": {
       "86": {
-       "PREGAME": 1797507782828,
+       "PREGAME": 1797525921129,
        "SQUAD": 1797507738532
       }
      }
     },
     "evoteam": "Red Bull Bragantino",
     "expwhy": {
-     "at": 1797437085240,
-     "round": 34,
-     "rival": "Atlético Paranaense",
+     "at": 1797525925595,
+     "round": 35,
+     "rival": "Coritiba",
      "explore": false,
-     "why": "diferença entre as 2 melhores = 0,58 pts (> 0.04)"
+     "why": "diferença entre as 2 melhores = 0,05 pts (> 0.04)"
     },
     "finalcheck": {
      "matchAt": 1797464400000,
@@ -57424,7 +57575,7 @@
      "round": 35,
      "my": "EDVVE",
      "rival": "VDDED",
-     "at": 1797507782828
+     "at": 1797525921129
     },
     "idmig": {
      "v": 1,
@@ -57436,30 +57587,29 @@
      "at": 1797112943842
     },
     "lab_rec": {
-     "formation": "4-3-3 B",
+     "formation": "4-2-3-1",
      "playStyle": "Jogo de passe",
-     "pressure": 56,
-     "mentality": 51,
-     "tempo": 57,
+     "pressure": 52,
+     "mentality": 48,
+     "tempo": 69,
      "marking": "À zona",
      "offside": "Não",
-     "tackle": "Cuidadoso",
+     "tackle": "Extremo",
      "advAttack": "Atacar apenas",
-     "advMid": "Ajudar a defesa",
+     "advMid": "Manter posições",
      "advDef": "Defender atrás",
      "rationale": [],
      "objective": "vitoria",
-     "win": 36,
-     "draw": 32,
-     "loss": 32,
-     "value": 0.625032138728717,
-     "worst": 0.36,
+     "win": 69,
+     "draw": 16,
+     "loss": 15,
+     "value": 0.8273859911830905,
+     "worst": 0.69,
      "scenarios": 4,
      "emergency": false,
      "notes": [
       "Objetivo: chance de vitória",
       "Leitura do rival: Força atual, Formação atual, Estilo atual, Desarme atual, Marcação atual, Fora-de-jogo atual",
-      "Árbitro Rigoroso: desarme limitado a Cuidadoso.",
       "Nota = 50% média + 50% pior cenário (jogo equilibrado\/incerto) em 4 cenário(s) do rival."
      ],
      "version": "lab-1",
@@ -57469,80 +57619,80 @@
       {
        "f": "Força",
        "s": "ATUAL",
-       "v": "88",
+       "v": "86",
        "h": 0
       },
       {
        "f": "Formação",
        "s": "ATUAL",
-       "v": "4-4-2 B",
-       "h": 12
+       "v": "4-3-3 A",
+       "h": 5
       },
       {
        "f": "Estilo",
        "s": "ATUAL",
        "v": "Jogar pelas alas",
-       "h": 12
+       "h": 5
       },
       {
        "f": "Desarme",
        "s": "ATUAL",
-       "v": "Cuidadoso",
-       "h": 12
+       "v": "Extremo",
+       "h": 5
       },
       {
        "f": "Marcação",
        "s": "ATUAL",
        "v": "À zona",
-       "h": 12
+       "h": 5
       },
       {
        "f": "Fora-de-jogo",
        "s": "ATUAL",
-       "v": "Não",
-       "h": 12
+       "v": "Sim",
+       "h": 5
       }
      ],
-     "round": 34,
-     "at": 1797437085240
+     "round": 35,
+     "at": 1797525925595
     },
     "labcand": {
-     "sig": "-1019544326",
-     "at": 1797437085240,
-     "recorte": "Liga • humano • Fora • parelho • 4-4-2 B • Jogar pelas alas",
+     "sig": "-1905204378",
+     "at": 1797525925595,
+     "recorte": "Liga • humano • Casa • parelho • 4-3-3 A • Jogar pelas alas",
      "focus": false,
      "criteria": "mesmos cenários plausíveis (leitura atual, variação razoável das incertas); média + pior caso; empate técnico mantém o plano base",
      "entries": [
       {
        "role": "Plano base (referência)",
-       "formation": "4-3-3 B",
+       "formation": "4-2-3-1",
        "style": "Jogo de passe",
-       "main": 1.4271377268811765,
-       "worst": 1.4100269211689322,
+       "main": 2.224476829590884,
+       "worst": 2.224476829590884,
        "note": "o que o app recomenda hoje"
       },
       {
        "role": "Outra família válida",
        "formation": "4-4-2 B",
        "style": "Jogo de passe",
-       "main": 1.3918391146198101,
-       "worst": 1.3872141337886172,
-       "note": "famílias distintas, mesma regra"
-      },
-      {
-       "role": "Outra família válida",
-       "formation": "4-2-3-1",
-       "style": "Jogo de passe",
-       "main": 1.3338551806286432,
-       "worst": 1.3338551806286432,
+       "main": 2.1718076929253582,
+       "worst": 2.1704186924124507,
        "note": "famílias distintas, mesma regra"
       },
       {
        "role": "Outra família válida",
        "formation": "4-3-3 B",
-       "style": "Remate à vista",
-       "main": 1.250165628678078,
-       "worst": 1.2331615094308965,
+       "style": "Jogo de passe",
+       "main": 2.1204860699132686,
+       "worst": 2.1037633405168847,
+       "note": "famílias distintas, mesma regra"
+      },
+      {
+       "role": "Outra família válida",
+       "formation": "4-2-3-1",
+       "style": "Contra-ataque",
+       "main": 2.2955044879923476,
+       "worst": 2.2955044879923476,
        "note": "famílias distintas, mesma regra"
       }
      ]
@@ -60501,6 +60651,178 @@
       }
      }
     },
+    "labfreeze_d365bc17": {
+     "id": "3|brasileiraaouzm|43|35|coritiba",
+     "round": 35,
+     "rival": "Coritiba",
+     "frozenAt": 1797525925595,
+     "kickoff": 1797550800000,
+     "snap": "-1905204378",
+     "revisions": 0,
+     "versions": {
+      "std": "std-1",
+      "lab": "lab-1"
+     },
+     "ctx": {
+      "battle": false,
+      "rivalFormation": "4-3-3 A",
+      "rivalStyle": "Jogar pelas alas",
+      "readState": "atual",
+      "home": true,
+      "human": true,
+      "diff": 3,
+      "bucket": "favorito (+3 a +9)"
+     },
+     "objective": "vitoria",
+     "evidence": [
+      {
+       "f": "Força",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Formação",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Estilo",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Desarme",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Marcação",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Fora-de-jogo",
+       "s": "ATUAL"
+      }
+     ],
+     "std": {
+      "formation": "4-2-3-1",
+      "playStyle": "Jogo de passe",
+      "pressure": 52,
+      "mentality": 48,
+      "tempo": 69,
+      "marking": "À zona",
+      "offside": "Não",
+      "tackle": "Extremo",
+      "advAttack": "Atacar apenas",
+      "advMid": "Manter posições",
+      "advDef": "Defender atrás",
+      "rationale": [
+       "Simulação: 4-2-3-1 • Jogo de passe rende 2,64 pontos esperados contra 2,39 da regra.",
+       "Seus jogos reais contra humanos (30 jogos, média 1,5 pts\/jogo) — Jogo de passe: 1,6 pts\/jogo em 9 (-0,1 vs o esperado pela força).",
+       "🧠 Lição do último jogo: Evite repetir formações e estilos que perderam recentemente e prefira o Jogo de passe, que apresenta melhor média de pontos.",
+       "Rival humano: testada contra 3 táticas que ele pode usar (as dele já vistas ou as mais comuns entre humanos), não só a atual.",
+       "Base da comunidade (internet, web:osmcoach.com\/contra-4-3-3) • confirmado\/ajustado com 11 jogo(s) seus: 4-2-3-1 • Jogo de passe • pressão 52 \/ estilo 47 \/ ritmo 57. Ajustada para este jogo: vantagem curta de 3: sem se expor (estilo −6).",
+       "Força 3 pontos acima do rival (89 vs 86): confronto parelho.",
+       "Rival joga com 3 atacantes: priorizei controle do meio-campo.",
+       "Meio-campo: 91 vs 88 do rival (vantagem de 3).",
+       "Ataque 88 vs defesa rival 83 (+5).",
+       "Árbitro Muito brando (termômetro azul): desarme Agressivo ou Extremo.",
+       "Aprendizado: Proteger a defesa: bloco mais compacto e sem linha de impedimento arriscada — mas os avançados ficam na frente para o contra-ataque. Disciplina: as faltas passaram de 16 por jogo. O desarme segue o árbitro, mas cuidado com cartões.",
+       "Atenção: muitas faltas nos últimos jogos com desarme forte.",
+       "Rival humano: ele pode mudar a tática; confira o relatório antes do jogo."
+      ]
+     },
+     "lab": {
+      "formation": "4-2-3-1",
+      "playStyle": "Jogo de passe",
+      "pressure": 52,
+      "mentality": 48,
+      "tempo": 69,
+      "marking": "À zona",
+      "offside": "Não",
+      "tackle": "Extremo",
+      "advAttack": "Atacar apenas",
+      "advMid": "Manter posições",
+      "advDef": "Defender atrás",
+      "rationale": [],
+      "objective": "vitoria",
+      "win": 69,
+      "draw": 16,
+      "loss": 15,
+      "value": 0.8273859911830905,
+      "worst": 0.69,
+      "scenarios": 4,
+      "emergency": false,
+      "notes": [
+       "Objetivo: chance de vitória",
+       "Leitura do rival: Força atual, Formação atual, Estilo atual, Desarme atual, Marcação atual, Fora-de-jogo atual",
+       "Nota = 50% média + 50% pior cenário (jogo equilibrado\/incerto) em 4 cenário(s) do rival."
+      ],
+      "version": "lab-1",
+      "lineupOk": true,
+      "existsInOsm": true,
+      "evidence": [
+       {
+        "f": "Força",
+        "s": "ATUAL",
+        "v": "86",
+        "h": 0
+       },
+       {
+        "f": "Formação",
+        "s": "ATUAL",
+        "v": "4-3-3 A",
+        "h": 5
+       },
+       {
+        "f": "Estilo",
+        "s": "ATUAL",
+        "v": "Jogar pelas alas",
+        "h": 5
+       },
+       {
+        "f": "Desarme",
+        "s": "ATUAL",
+        "v": "Extremo",
+        "h": 5
+       },
+       {
+        "f": "Marcação",
+        "s": "ATUAL",
+        "v": "À zona",
+        "h": 5
+       },
+       {
+        "f": "Fora-de-jogo",
+        "s": "ATUAL",
+        "v": "Sim",
+        "h": 5
+       }
+      ]
+     },
+     "preds": {
+      "std": {
+       "stdTactic": {
+        "W": 69,
+        "D": 17,
+        "L": 14
+       },
+       "labTactic": {
+        "W": 69,
+        "D": 17,
+        "L": 14
+       }
+      },
+      "lab": {
+       "stdTactic": {
+        "W": 69,
+        "D": 17,
+        "L": 14
+       },
+       "labTactic": {
+        "W": 69,
+        "D": 17,
+        "L": 14
+       }
+      }
+     }
+    },
     "labfreeze_e52d2878": {
      "id": "3|brasileiraaouzm|43|29|eccruzeirobelohorizonte",
      "round": 29,
@@ -62050,33 +62372,33 @@
     },
     "ledger": "[{\"t\":\"buy\",\"k\":\"cresswell\",\"n\":\"Cresswell\",\"at\":1796836237973,\"p\":6.5,\"est\":true,\"s\":81,\"a\":24},{\"t\":\"buy\",\"k\":\"hurtado\",\"n\":\"Hurtado\",\"at\":1796836237973,\"p\":6,\"est\":true,\"s\":80,\"a\":24},{\"t\":\"buy\",\"k\":\"alix\",\"n\":\"Alix\",\"at\":1796836237973,\"p\":5.5,\"est\":true,\"s\":80,\"a\":27},{\"t\":\"buy\",\"k\":\"dodo\",\"n\":\"Dodô\",\"at\":1796836237973,\"p\":5.7,\"est\":true,\"s\":80,\"a\":28},{\"t\":\"buy\",\"k\":\"grodriguez\",\"n\":\"G. Rodríguez\",\"at\":1796836237973,\"p\":2.9,\"est\":true,\"s\":73,\"a\":26},{\"t\":\"buy\",\"k\":\"roefs\",\"n\":\"Roefs\",\"at\":1796836237973,\"p\":19.7,\"est\":true,\"s\":95,\"a\":23},{\"t\":\"buy\",\"k\":\"maximiano\",\"n\":\"Maximiano\",\"at\":1797083719742,\"p\":2.9,\"est\":false,\"s\":74,\"a\":27}]",
     "lesson": {
-     "round": 33,
-     "at": 1797437084852,
+     "round": 34,
+     "at": 1797525925351,
      "avoid": [
       {
-       "formation": "",
-       "style": "Contra-ataque"
+       "formation": "4-3-3",
+       "style": "Jogar pelas alas"
       },
       {
-       "formation": "4-5-1",
-       "style": ""
+       "formation": "4-4-2",
+       "style": "Contra-ataque"
       }
      ],
      "prefer": [
       {
-       "formation": "4-3-3",
+       "formation": "",
        "style": "Jogo de passe"
       },
       {
        "formation": "3-4-3",
-       "style": "Remate à vista"
+       "style": ""
       }
      ],
-     "text": "Priorize manter a bola e criar jogadas pelos flancos, usando 4‑3‑3 com passe rápido ou 3‑4‑3 para finalizações rápidas."
+     "text": "Evite repetir formações e estilos que perderam recentemente e prefira o Jogo de passe, que apresenta melhor média de pontos."
     },
     "lessontry": {
-     "round": 33,
-     "at": 1797437082017
+     "round": 34,
+     "at": 1797525923445
     },
     "lfix": {
      "brasileiraouzm|43": {
@@ -64642,12 +64964,7 @@
       {
        "at": 1797550800000,
        "n": 4,
-       "ts": 1797507782828
-      },
-      {
-       "at": 1797514800000,
-       "n": 2,
-       "ts": 1797507758178
+       "ts": 1797525921129
       }
      ]
     },
@@ -74864,7 +75181,7 @@
      "at": 1797467976835
     },
     "seen": {
-     "PREGAME": 1797507782828,
+     "PREGAME": 1797525921129,
      "REPORT": 1797507720074,
      "DOCTOR": 1797112943842,
      "LAWYER": 1797083650592,
@@ -75157,41 +75474,39 @@
      "offside": "Não"
     },
     "tactic": {
-     "formation": "4-3-3 B",
+     "formation": "4-2-3-1",
      "playStyle": "Jogo de passe",
-     "pressure": 56,
-     "mentality": 51,
-     "tempo": 57,
-     "marking": "Homem-a-homem",
+     "pressure": 52,
+     "mentality": 48,
+     "tempo": 69,
+     "marking": "À zona",
      "offside": "Não",
-     "tackle": "Cuidadoso",
+     "tackle": "Extremo",
      "advAttack": "Atacar apenas",
      "advMid": "Manter posições",
      "advDef": "Defender atrás",
      "rationale": [
-      "🤖 Simulação aponta 4-3-3 B com Jogo de passe como a melhor alternativa com 37% de vitória e 2,20 pontos esperados.",
-      "🤖 Força global parelha (89 vs 88) e meio-campo equilibrado (89 vs 88) com meias em 'Manter posições' para reter a posse.",
-      "🤖 Ataque rival forte (92) contra nossa defesa (87) exige marcação individual rigorosa para anular investidas.",
-      "🤖 Árbitro Rigoroso com termômetro laranja: mantido o desarme Cuidadoso para evitar cartões e expulsões.",
-      "Chance com esta tática: V 35% \/ E 31% \/ D 34% (rascunho: V 35% \/ E 31% \/ D 34%).",
-      "🧠 Aprendido nos seus 39 jogos (gols reais): Contra-ataque: gols do rival −34%; Atacante a mais: seus gols −11%, gols do rival −26%; Jogo de passe: gols do rival −30%; Estilo alto (controle): seus gols −19%, gols do rival −13%.",
-      "Base da comunidade (internet, web:osmcoach.com\/contra-4-4-2) • confirmado\/ajustado com 9 jogo(s) seus: 4-3-3 B • Jogo de passe • pressão 56 \/ estilo 53 \/ ritmo 57. Ajustada para este jogo: ataque dele 92 x sua defesa 87: marcação homem a homem.",
-      "Força 1 pontos acima do rival (89 vs 88): confronto parelho.",
-      "Meio-campo: 89 vs 88 do rival (vantagem de 1).",
-      "Ataque 87 vs defesa rival 86 (+1).",
-      "Árbitro Rigoroso (termômetro laranja): desarme Cuidadoso.",
-      "Ataque do rival (92) supera sua defesa (87): marcação homem a homem.",
-      "Aprendizado: Reforçar o meio-campo: formação com mais meias e meias em \"Manter posições\" para não perder a posse de novo. Proteger a defesa: bloco mais compacto e sem linha de impedimento arriscada — mas os avançados ficam na frente para o contra-ataque. Mais presença na área: um atacante a mais ou \"Remate à vista\" quando a defesa rival for fraca. Disciplina: as faltas passaram de 16 por jogo. O desarme segue o árbitro, mas cuidado com cartões.",
+      "A IA manteve o rascunho, mas a simulação achou opção bem melhor: apliquei a melhor.",
+      "Chance com esta tática: V 69% \/ E 17% \/ D 14% (rascunho: V 69% \/ E 16% \/ D 15%).",
+      "🧠 Aprendido nos seus 43 jogos (gols reais): Contra-ataque: gols do rival −33%; Estilo alto (controle): seus gols −21%, gols do rival −14%; Atacante a mais: seus gols −10%, gols do rival −23%; Jogo de passe: gols do rival −22%.",
+      "Base da comunidade (internet, web:osmcoach.com\/contra-4-3-3) • confirmado\/ajustado com 11 jogo(s) seus: 4-2-3-1 • Jogo de passe • pressão 52 \/ estilo 47 \/ ritmo 57. Ajustada para este jogo: vantagem curta de 3: sem se expor (estilo −6).",
+      "Força 3 pontos acima do rival (89 vs 86): confronto parelho.",
+      "Rival joga com 3 atacantes: priorizei controle do meio-campo.",
+      "Meio-campo: 91 vs 88 do rival (vantagem de 3).",
+      "Ataque 88 vs defesa rival 83 (+5).",
+      "Árbitro Muito brando (termômetro azul): desarme Agressivo ou Extremo.",
+      "Aprendizado: Proteger a defesa: bloco mais compacto e sem linha de impedimento arriscada — mas os avançados ficam na frente para o contra-ataque. Disciplina: as faltas passaram de 16 por jogo. O desarme segue o árbitro, mas cuidado com cartões.",
+      "Atenção: muitas faltas nos últimos jogos com desarme forte.",
       "Rival humano: ele pode mudar a tática; confira o relatório antes do jogo."
      ],
      "ai": {
-      "used": true,
+      "used": false,
       "by": "Gemini",
-      "secs": 2.6,
-      "why": "Simulação aponta 4-3-3 B com Jogo de passe como a melhor alternativa com 37% de vitória e 2,20 pontos esperados. Força global parelha (89 vs 88) e meio-campo equilibrado (89 vs 88) com meias em 'Manter posições' para reter a posse. Ataque rival forte (92) contra nossa defesa (87) exige marcação individual rigorosa para anular investidas. Árbitro Rigoroso com termômetro laranja: mantido o desarme Cuidadoso para evitar cartões e expulsões.",
-      "problem": ""
+      "secs": 6.6,
+      "why": "Mantido o 4-2-3-1 do rascunho com Jogo de passe para dominar o meio-campo (91 vs 88) contra o 4-3-3 A do rival humano. Força global ligeiramente superior (89 vs 86) e vantagem de +5 no ataque frente à defesa rival. Árbitro muito brando (termômetro azul) permite desarme Extremo sem alto risco de expulsão. Bloco compacto defensivo sem linha de impedimento para proteger a defesa e explorar os contra-ataques.",
+      "problem": "a IA repetiu o rascunho, mas a simulação achou bem melhor (2,64 x 2,39)"
      },
-     "matchAt": 1797464400000,
+     "matchAt": 1797550800000,
      "lineup": [
       [
        {
@@ -75229,11 +75544,6 @@
         "p": "MO"
        },
        {
-        "n": "Christie",
-        "s": 86,
-        "p": "MC"
-       },
-       {
         "n": "Luis Henrique",
         "s": 95,
         "p": "MD"
@@ -75241,38 +75551,45 @@
       ],
       [
        {
-        "n": "McNeil",
-        "s": 83,
-        "p": "EE"
+        "n": "Christie",
+        "s": 86,
+        "p": "MC"
        },
+       {
+        "n": "Comesaña",
+        "s": 85,
+        "p": "MC"
+       },
+       {
+        "n": "Milla",
+        "s": 83,
+        "p": "MO"
+       }
+      ],
+      [
        {
         "n": "Lucas Barbosa",
-        "s": 91,
-        "p": "ED"
-       },
-       {
-        "n": "Johnson",
-        "s": 87,
+        "s": 92,
         "p": "ED"
        }
       ]
      ],
-     "forRound": 34,
-     "rival": "Atlético Paranaense",
-     "diff": 1,
-     "refined": true,
+     "forRound": 35,
+     "rival": "Coritiba",
+     "diff": 3,
+     "refined": false,
      "ranking": [
-      [
-       "4-3-3",
-       970
-      ],
-      [
-       "4-4-2",
-       975
-      ],
       [
        "4-2-3-1",
        971
+      ],
+      [
+       "4-4-2",
+       977
+      ],
+      [
+       "4-3-3",
+       972
       ],
       [
        "4-5-1",
@@ -75280,14 +75597,14 @@
       ]
      ],
      "basis": {
-      "rival.formation": "4-4-2 B",
+      "rival.formation": "4-3-3 A",
       "rival.plan": "Jogar pelas alas",
       "rival.marking": "À zona",
-      "rival.offside": "Não",
-      "rival.tackle": "Cuidadoso",
+      "rival.offside": "Sim",
+      "rival.tackle": "Extremo",
       "rival.secretTraining": "Não",
-      "rival.strength": "88",
-      "referee": "Rigoroso"
+      "rival.strength": "86",
+      "referee": "Muito brando"
      }
     },
     "tacticdone": {
@@ -75301,19 +75618,23 @@
      },
      "train_ATA": {
       "at": 1797531932012,
-      "label": "treino: Lucas Henrique Barbosa (avançados)"
+      "label": "treino: Lucas Henrique Barbosa (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1797531934012,
-      "label": "treino: Mathias Jensen (médios)"
+      "label": "treino: Mathias Jensen (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1797531936012,
-      "label": "treino: Emerson (defesas)"
+      "label": "treino: Emerson (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1797531940053,
-      "label": "treino: Luís Maximiano (guarda-redes)"
+      "label": "treino: Luís Maximiano (guarda-redes)",
+      "fired": true
      }
     },
     "tlog_R27": {
@@ -75734,6 +76055,38 @@
       "ATA": 8,
       "n": 9
      }
+    },
+    "tlog_R35": {
+     "round": 35,
+     "rival": "Coritiba",
+     "formation": "4-2-3-1",
+     "playStyle": "Jogo de passe",
+     "pressure": 52,
+     "mentality": 48,
+     "tempo": 69,
+     "advAttack": "Atacar apenas",
+     "advMid": "Manter posições",
+     "advDef": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "tackle": "Extremo",
+     "myStrength": 89,
+     "rivalStrength": 86,
+     "human": true,
+     "home": true,
+     "battle": false,
+     "result": null,
+     "predW": 69,
+     "predE": 17,
+     "predD": 14,
+     "predPts": 2.24,
+     "rivalFormationRead": "4-3-3 A",
+     "rivalStyleRead": "Jogar pelas alas",
+     "rivalNick": "daniel200521",
+     "mtype": "Liga",
+     "mid": "3|brasileiraaouzm|43|35|coritiba",
+     "eid": "emxeq8jnv3",
+     "cid": "3|emxeq8jnv3|Liga|R35"
     },
     "tlog_X1793629958_R10": {
      "round": 10,
@@ -77857,19 +78210,19 @@
     },
     "weekly": "[{\"w\":202650,\"at\":1797095882841,\"val\":245,\"cash\":71.9,\"xi\":88.18181818181819,\"v\":0,\"e\":1,\"d\":2},{\"w\":202651,\"at\":1797456319444,\"val\":251,\"cash\":96.3,\"xi\":89.27272727272727,\"v\":1,\"e\":1,\"d\":3}]",
     "whyalt": {
-     "main": "4-3-3 B|Jogo de passe",
+     "main": "4-2-3-1|Jogo de passe",
      "alt": {
       "formation": "4-4-2 B",
       "style": "Jogo de passe",
-      "pressure": 56,
-      "mentality": 51,
+      "pressure": 52,
+      "mentality": 48,
       "tempo": 69,
-      "pts": 1.6233582998620424
+      "pts": 2.5833013618815
      },
      "useful": false,
      "gain": 0,
      "trigger": "",
-     "round": 34
+     "round": 35
     }
    },
    "players": [
@@ -79120,6 +79473,7 @@
     }
    ],
    "events": [
+    "1797525925374 licao: Lição da IA depois da J34: Evite repetir formações e estilos que perderam recentemente e prefira o Jogo de passe, que apresenta melhor média de pontos.",
     "1797507780053 treino: Treinos (tela de Treinamento): GOL Maximiano, DEF Emerson, MEI Jensen, ATA Lucas Henrique Barbosa.",
     "1797503136012 treino: Treinos (tela de Treinamento): DEF Emerson, MEI Jensen, ATA Lucas Henrique Barbosa.",
     "1797503121194 treino: Treinos (tela de Treinamento): GOL Maximiano (concluído, falta reclamar), DEF Emerson (concluído, falta reclamar), MEI Jensen (concluído, falta reclamar), ATA Lucas Henrique Barbosa (concluído, falta reclamar).",
@@ -79178,42 +79532,41 @@
     "1797112913954 treino: Treinos (tela de Treinamento): GOL Ozer (concluído, falta reclamar), DEF Weah (concluído, falta reclamar), MEI Christie (concluído, falta reclamar), ATA Johnson (concluído, falta reclamar).",
     "1797095987137 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado.",
     "1797093523604 treino: Treinos (tela de Treinamento): GOL Ozer, DEF Weah, MEI Christie, ATA Johnson.",
-    "1797093071520 licao: Lição da IA depois da J29: Evite repetir formações e estilos que perderam recentemente contra rivais fortes. Prefira o estilo Contra-ataque, que apresentou melhor aproveitamento real nos dados.",
-    "1797084311007 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado."
+    "1797093071520 licao: Lição da IA depois da J29: Evite repetir formações e estilos que perderam recentemente contra rivais fortes. Prefira o estilo Contra-ataque, que apresentou melhor aproveitamento real nos dados."
    ]
   },
   {
    "slot": 4,
    "fields": {
     "cash": {
-     "v": "5,1M",
+     "v": "11,1M",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507949675
+     "at": 1797525926213
     },
     "competition": {
      "v": "Batalha De Grupos",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "competitionType": {
      "v": "Batalha",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "home": {
      "v": "Fora",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507975685
+     "at": 1797525926213
     },
     "hubTitle": {
      "v": "Uzm Vs Ger",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "leaguePos": {
      "v": "4",
@@ -79231,7 +79584,7 @@
      "v": "1797549360000",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507978729
+     "at": 1797525926213
     },
     "my.atk": {
      "v": "77",
@@ -79243,7 +79596,7 @@
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507978729
+     "at": 1797525929350
     },
     "my.def": {
      "v": "79",
@@ -79255,7 +79608,7 @@
      "v": "VDVE",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507978729
+     "at": 1797525929350
     },
     "my.formation": {
      "v": "4-3-3 B",
@@ -79285,7 +79638,7 @@
      "v": "BOM",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507975685
+     "at": 1797525926213
     },
     "my.stadium": {
      "v": "Relvado 1 • Capacidade 1 • Treino 1",
@@ -79321,7 +79674,7 @@
      "v": "79",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507975685
+     "at": 1797525926213
     },
     "my.value": {
      "v": "108M",
@@ -79333,13 +79686,13 @@
      "v": "7",
      "conf": 0.9,
      "src": "fim",
-     "at": 1797507975685
+     "at": 1797525929350
     },
     "referee": {
      "v": "Normal",
      "conf": 0.8,
      "src": "ocr",
-     "at": 1797507975685
+     "at": 1797525926213
     },
     "rival.atk": {
      "v": "85",
@@ -79357,7 +79710,7 @@
      "v": "VEED",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507978729
+     "at": 1797525929350
     },
     "rival.formation": {
      "v": "4-3-3 A",
@@ -79375,13 +79728,13 @@
      "v": "Sim",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797507975685
+     "at": 1797525918543
     },
     "rival.loginBonus": {
      "v": "+3%",
      "conf": 0.85,
      "src": "ocr",
-     "at": 1797507978729
+     "at": 1797525929350
     },
     "rival.marking": {
      "v": "À zona",
@@ -79399,7 +79752,7 @@
      "v": "FalcaoSmith",
      "conf": 0.9,
      "src": "evidencia",
-     "at": 1797507975685
+     "at": 1797525926213
     },
     "rival.offside": {
      "v": "Sim",
@@ -79417,13 +79770,13 @@
      "v": "Não",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507975685
+     "at": 1797525926213
     },
     "rival.strength": {
      "v": "84",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507975685
+     "at": 1797525926213
     },
     "rival.tackle": {
      "v": "Agressivo",
@@ -79435,7 +79788,7 @@
      "v": "Fenerbahçe",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507975685
+     "at": 1797525926213
     },
     "rival.trainingCamp": {
      "v": "Não",
@@ -79453,19 +79806,19 @@
      "v": "5",
      "conf": 0.9,
      "src": "ocr",
-     "at": 1797507975685
+     "at": 1797525926213
     },
     "roundDone": {
      "v": "4",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "roundTotal": {
      "v": "10",
      "conf": 0.8,
      "src": "hub",
-     "at": 1797507785237
+     "at": 1797525918543
     },
     "slot.state": {
      "v": "ativo",
@@ -79620,8 +79973,8 @@
    ],
    "plans": {
     "autogen": {
-     "sig": "4|Eyupspor|Sweet666m|74|79|4-3-3 A|Jogo de passe||||À zona|Não|Cuidadoso|Não|Muito rigoroso|Casa",
-     "at": 1797437139490
+     "sig": "5|Fenerbahçe|FalcaoSmith|84|79|4-3-3 A|Jogo de passe||||À zona|Sim|Agressivo|Não|Normal|Fora",
+     "at": 1797525943776
     },
     "battle": {
      "leandrozzy~partizanitirana": {
@@ -81223,17 +81576,17 @@
     "evidence": {
      "rival.team": {
       "Fenerbahçe": {
-       "PREGAME": 1797507978729
+       "PREGAME": 1797525929350
       }
      },
      "home": {
       "Fora": {
-       "PREGAME": 1797507978729
+       "PREGAME": 1797525929350
       }
      },
      "rival.nick": {
       "FalcaoSmith": {
-       "PREGAME": 1797507978729,
+       "PREGAME": 1797525929350,
        "SQUAD": 1797507825327
       }
      },
@@ -81245,25 +81598,25 @@
      },
      "rival.strength": {
       "84": {
-       "PREGAME": 1797507975685,
+       "PREGAME": 1797525926213,
        "SQUAD": 1797507825327
       }
      }
     },
     "evoteam": "Çaykur Rizespor",
     "expwhy": {
-     "at": 1797437129844,
-     "round": 4,
-     "rival": "Eyupspor",
+     "at": 1797525930441,
+     "round": 5,
+     "rival": "Fenerbahçe",
      "explore": false,
-     "why": "jogo de Batalha (decisivo); diferença entre as 2 melhores = 0,61 pts (> 0.04)"
+     "why": "jogo de Batalha (decisivo)"
     },
     "formread": {
      "tag": "5|fenerbahce",
      "round": 5,
      "my": "VDVE",
      "rival": "VEED",
-     "at": 1797507978729
+     "at": 1797525929350
     },
     "idmig": {
      "v": 1,
@@ -81275,30 +81628,30 @@
      "at": 1797169751979
     },
     "lab_rec": {
-     "formation": "4-3-3 B",
+     "formation": "4-5-1",
      "playStyle": "Jogo de passe",
-     "pressure": 59,
+     "pressure": 50,
      "mentality": 48,
-     "tempo": 69,
-     "marking": "Homem-a-homem",
-     "offside": "Sim",
-     "tackle": "Cuidadoso",
+     "tempo": 74,
+     "marking": "À zona",
+     "offside": "Não",
+     "tackle": "Normal",
      "advAttack": "Atacar apenas",
-     "advMid": "Manter posições",
+     "advMid": "Ajudar a defesa",
      "advDef": "Defender atrás",
      "rationale": [],
      "objective": "vitoria",
-     "win": 70,
-     "draw": 19,
-     "loss": 11,
-     "value": 0.9632831891488851,
-     "worst": 0.7,
+     "win": 31,
+     "draw": 24,
+     "loss": 45,
+     "value": 0.4379217054688048,
+     "worst": 0.3,
      "scenarios": 3,
      "emergency": false,
      "notes": [
       "Objetivo: chance de vitória • batalha: rival tratado como humano",
       "Leitura do rival: Força atual, Formação atual, Estilo atual, Desarme atual, Marcação atual, Fora-de-jogo atual",
-      "Árbitro Muito rigoroso: desarme limitado a Cuidadoso.",
+      "Árbitro Normal: desarme limitado a Normal.",
       "Nota = 50% média + 50% pior cenário (jogo equilibrado\/incerto) em 3 cenário(s) do rival."
      ],
      "version": "lab-1",
@@ -81308,80 +81661,80 @@
       {
        "f": "Força",
        "s": "ATUAL",
-       "v": "73",
+       "v": "84",
        "h": 0
       },
       {
        "f": "Formação",
        "s": "ATUAL",
        "v": "4-3-3 A",
-       "h": 12
+       "h": 5
       },
       {
        "f": "Estilo",
        "s": "ATUAL",
        "v": "Jogo de passe",
-       "h": 12
+       "h": 5
       },
       {
        "f": "Desarme",
        "s": "ATUAL",
-       "v": "Cuidadoso",
-       "h": 12
+       "v": "Agressivo",
+       "h": 5
       },
       {
        "f": "Marcação",
        "s": "ATUAL",
        "v": "À zona",
-       "h": 12
+       "h": 5
       },
       {
        "f": "Fora-de-jogo",
        "s": "ATUAL",
-       "v": "Não",
-       "h": 12
+       "v": "Sim",
+       "h": 5
       }
      ],
-     "round": 4,
-     "at": 1797437129844
+     "round": 5,
+     "at": 1797525942857
     },
     "labcand": {
-     "sig": "-541720881",
-     "at": 1797437129844,
-     "recorte": "Batalha • humano • Casa • superior • 4-3-3 A • Jogo de passe",
+     "sig": "573928366",
+     "at": 1797525930441,
+     "recorte": "Batalha • humano • Fora • inferior • 4-3-3 A • Jogo de passe",
      "focus": false,
      "criteria": "mesmos cenários plausíveis (leitura atual, variação razoável das incertas); média + pior caso; empate técnico mantém o plano base",
      "entries": [
       {
        "role": "Plano base (referência)",
-       "formation": "4-3-3 B",
+       "formation": "4-5-1",
        "style": "Jogo de passe",
-       "main": 2.1967684150984508,
-       "worst": 2.179142620841466,
+       "main": 1.0042790549037237,
+       "worst": 1.0042790549037237,
        "note": "o que o app recomenda hoje"
       },
       {
        "role": "Outra família válida",
-       "formation": "3-4-3 B",
+       "formation": "3-2-3-2",
        "style": "Jogo de passe",
-       "main": 2.1381006357689003,
-       "worst": 2.1199819065243077,
+       "main": 0.9909208613692018,
+       "worst": 0.9865827781111398,
        "note": "famílias distintas, mesma regra"
       },
       {
        "role": "Outra família válida",
-       "formation": "4-3-3 B",
-       "style": "Remate à vista",
-       "main": 2.099196402909093,
-       "worst": 2.0800047249873996,
-       "note": "famílias distintas, mesma regra"
-      },
-      {
-       "role": "Outra família válida",
-       "formation": "4-3-3 A",
+       "formation": "4-5-1",
        "style": "Contra-ataque",
-       "main": 2.1655494221228047,
-       "worst": 2.1477076554990258,
+       "main": 1.2200312896029544,
+       "worst": 1.2200312896029544,
+       "note": "famílias distintas, mesma regra"
+      },
+      {
+       "role": "Outra família válida",
+       "formation": "3-2-3-2",
+       "style": "Contra-ataque",
+       "main": 1.173872774246089,
+       "worst": 1.169329467720798,
        "note": "famílias distintas, mesma regra"
       }
      ]
@@ -83245,6 +83598,170 @@
       }
      }
     },
+    "labfreeze_f0ed5a74": {
+     "id": "4|batalhadegruposbatalha|10|5|fenerbahce",
+     "round": 5,
+     "rival": "Fenerbahçe",
+     "frozenAt": 1797525942857,
+     "kickoff": 1797549360000,
+     "snap": "573928366",
+     "revisions": 1,
+     "versions": {
+      "std": "std-1",
+      "lab": "lab-1"
+     },
+     "ctx": {
+      "battle": true,
+      "rivalFormation": "4-3-3 A",
+      "rivalStyle": "Jogo de passe",
+      "readState": "atual",
+      "home": false,
+      "human": true,
+      "diff": -5,
+      "bucket": "azarão (−9 a −3)"
+     },
+     "objective": "vitoria",
+     "evidence": [
+      {
+       "f": "Força",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Formação",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Estilo",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Desarme",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Marcação",
+       "s": "ATUAL"
+      },
+      {
+       "f": "Fora-de-jogo",
+       "s": "ATUAL"
+      }
+     ],
+     "std": {
+      "formation": "4-5-1",
+      "playStyle": "Jogo de passe",
+      "pressure": 48,
+      "mentality": 48,
+      "tempo": 48,
+      "marking": "À zona",
+      "offside": "Não",
+      "tackle": "Normal",
+      "advAttack": "Apoiar meio-campo",
+      "advMid": "Manter posições",
+      "advDef": "Defender atrás",
+      "rationale": [
+       "Rival mais forte fora de casa (84 vs 79): adotado 4-5-1 com Jogo de passe para equilibrar a posse e neutralizar o meio-campo rival (85).",
+       "Simulação aponta 4-5-1 com Jogo de passe como a melhor opção em pontos esperados (1,42) e aproveitamento (V 30% \/ E 24%).",
+       "Aprendizado histórico: Jogo de passe reduz gols sofridos (-22%) e o estilo de controle moderado protege a defesa em desvantagem.",
+       "Árbitro Normal (termômetro amarelo): desarme Normal mantido para evitar cartões e suspensões."
+      ]
+     },
+     "lab": {
+      "formation": "4-5-1",
+      "playStyle": "Jogo de passe",
+      "pressure": 50,
+      "mentality": 48,
+      "tempo": 74,
+      "marking": "À zona",
+      "offside": "Não",
+      "tackle": "Normal",
+      "advAttack": "Atacar apenas",
+      "advMid": "Ajudar a defesa",
+      "advDef": "Defender atrás",
+      "rationale": [],
+      "objective": "vitoria",
+      "win": 31,
+      "draw": 24,
+      "loss": 45,
+      "value": 0.4379217054688048,
+      "worst": 0.3,
+      "scenarios": 3,
+      "emergency": false,
+      "notes": [
+       "Objetivo: chance de vitória • batalha: rival tratado como humano",
+       "Leitura do rival: Força atual, Formação atual, Estilo atual, Desarme atual, Marcação atual, Fora-de-jogo atual",
+       "Árbitro Normal: desarme limitado a Normal.",
+       "Nota = 50% média + 50% pior cenário (jogo equilibrado\/incerto) em 3 cenário(s) do rival."
+      ],
+      "version": "lab-1",
+      "lineupOk": true,
+      "existsInOsm": true,
+      "evidence": [
+       {
+        "f": "Força",
+        "s": "ATUAL",
+        "v": "84",
+        "h": 0
+       },
+       {
+        "f": "Formação",
+        "s": "ATUAL",
+        "v": "4-3-3 A",
+        "h": 5
+       },
+       {
+        "f": "Estilo",
+        "s": "ATUAL",
+        "v": "Jogo de passe",
+        "h": 5
+       },
+       {
+        "f": "Desarme",
+        "s": "ATUAL",
+        "v": "Agressivo",
+        "h": 5
+       },
+       {
+        "f": "Marcação",
+        "s": "ATUAL",
+        "v": "À zona",
+        "h": 5
+       },
+       {
+        "f": "Fora-de-jogo",
+        "s": "ATUAL",
+        "v": "Sim",
+        "h": 5
+       }
+      ]
+     },
+     "preds": {
+      "std": {
+       "stdTactic": {
+        "W": 29,
+        "D": 24,
+        "L": 47
+       },
+       "labTactic": {
+        "W": 30,
+        "D": 24,
+        "L": 46
+       }
+      },
+      "lab": {
+       "stdTactic": {
+        "W": 29,
+        "D": 24,
+        "L": 47
+       },
+       "labTactic": {
+        "W": 30,
+        "D": 24,
+        "L": 46
+       }
+      }
+     }
+    },
     "labfreeze_f1dc4687": {
      "id": "4|batalhadegrupos|10|1|partizanitirana",
      "round": 1,
@@ -83936,25 +84453,25 @@
     },
     "ledger": "[{\"t\":\"buy\",\"k\":\"bakayoko\",\"n\":\"Bakayoko\",\"at\":1797169731578,\"p\":2.5,\"est\":true,\"s\":71,\"a\":21},{\"t\":\"buy\",\"k\":\"sagnan\",\"n\":\"Sagnan\",\"at\":1797169733941,\"p\":2.1,\"est\":true,\"s\":70,\"a\":27},{\"t\":\"buy\",\"k\":\"mocsi\",\"n\":\"Mocsi\",\"at\":1797169733941,\"p\":2,\"est\":true,\"s\":70,\"a\":26},{\"t\":\"buy\",\"k\":\"ariss\",\"n\":\"Ariss\",\"at\":1797169733941,\"p\":2.5,\"est\":true,\"s\":70,\"a\":22},{\"t\":\"buy\",\"k\":\"alikulov\",\"n\":\"Alikulov\",\"at\":1797169733941,\"p\":1.7,\"est\":true,\"s\":67,\"a\":27},{\"t\":\"buy\",\"k\":\"sanuc\",\"n\":\"Sanuç\",\"at\":1797169733941,\"p\":1.5,\"est\":true,\"s\":66,\"a\":26},{\"t\":\"buy\",\"k\":\"uerdem\",\"n\":\"U.. Erdem\",\"at\":1797169738459,\"p\":6,\"est\":true,\"s\":62,\"a\":22},{\"t\":\"buy\",\"k\":\"ayan\",\"n\":\"Ayan\",\"at\":1797169738459,\"p\":0.97,\"est\":true,\"s\":50,\"a\":18},{\"t\":\"buy\",\"k\":\"fofana\",\"n\":\"Fofana\",\"at\":1797169738459,\"p\":3,\"est\":true,\"s\":76,\"a\":26},{\"t\":\"buy\",\"k\":\"gorgen\",\"n\":\"Görgen\",\"at\":1797169738459,\"p\":1.1,\"est\":true,\"s\":66,\"a\":26},{\"t\":\"buy\",\"k\":\"dogan\",\"n\":\"Doğan\",\"at\":1797169738459,\"p\":0.603,\"est\":true,\"s\":56,\"a\":22},{\"t\":\"buy\",\"k\":\"done\",\"n\":\"Döne\",\"at\":1797169738459,\"p\":0.457,\"est\":true,\"s\":50,\"a\":16},{\"t\":\"buy\",\"k\":\"douvikas\",\"n\":\"Douvikas\",\"at\":1797263117284,\"p\":14.3,\"est\":false,\"s\":81,\"a\":27},{\"t\":\"sell\",\"k\":\"ebulut\",\"n\":\"E. Bulut\",\"at\":1797263147156,\"p\":2.4,\"est\":true,\"s\":67,\"a\":24},{\"t\":\"sell\",\"k\":\"mebude\",\"n\":\"Mebude\",\"at\":1797263147156,\"p\":2.6,\"est\":true,\"s\":68,\"a\":22},{\"t\":\"sell\",\"k\":\"tosun\",\"n\":\"Tosun\",\"at\":1797263147156,\"p\":1.1,\"est\":true,\"s\":56,\"a\":17},{\"t\":\"sell\",\"k\":\"alikulov\",\"n\":\"Alikulov\",\"at\":1797336737540,\"p\":1.7,\"est\":true,\"s\":67,\"a\":27},{\"t\":\"sell\",\"k\":\"doicaru\",\"n\":\"Doicaru\",\"at\":1797336737540,\"p\":2.7,\"est\":true,\"s\":68,\"a\":19},{\"t\":\"sell\",\"k\":\"eyilmaz\",\"n\":\"E. Yilmaz\",\"at\":1797336737540,\"p\":0.755,\"est\":true,\"s\":53,\"a\":22},{\"t\":\"sell\",\"k\":\"sowe\",\"n\":\"Sowe\",\"at\":1797336891467,\"p\":2.7,\"est\":true,\"s\":70,\"a\":32},{\"t\":\"buy\",\"k\":\"trubin\",\"n\":\"Trubin\",\"at\":1797336960338,\"p\":9,\"est\":false,\"s\":81,\"a\":25},{\"t\":\"sell\",\"k\":\"diakite\",\"n\":\"Diakité\",\"at\":1797340095332,\"p\":1.6,\"est\":true,\"s\":66,\"a\":23},{\"t\":\"sell\",\"k\":\"uerdem\",\"n\":\"U.. Erdem\",\"at\":1797340095332,\"p\":1.6,\"est\":true,\"s\":62,\"a\":22},{\"t\":\"buy\",\"k\":\"pavard\",\"n\":\"Pavard\",\"at\":1797340160563,\"p\":12.7,\"est\":false,\"s\":83,\"a\":30},{\"t\":\"buy\",\"k\":\"brazhko\",\"n\":\"Brazhko\",\"at\":1797350997780,\"p\":73,\"est\":false,\"s\":75,\"a\":24},{\"t\":\"buy\",\"k\":\"olawoyinafade\",\"n\":\"Olawoyin Afa De\",\"at\":1797351010552,\"p\":2.7,\"est\":true,\"s\":70,\"a\":29},{\"t\":\"sell\",\"k\":\"ayan\",\"n\":\"Ayan\",\"at\":1797364644582,\"p\":0.97,\"est\":true,\"s\":50,\"a\":18},{\"t\":\"sell\",\"k\":\"gorgen\",\"n\":\"Görgen\",\"at\":1797364644582,\"p\":1.3,\"est\":true,\"s\":67,\"a\":26},{\"t\":\"sell\",\"k\":\"ariss\",\"n\":\"Ariss\",\"at\":1797367946950,\"p\":2.5,\"est\":true,\"s\":70,\"a\":22},{\"t\":\"buy\",\"k\":\"murillo\",\"n\":\"Murillo\",\"at\":1797367994517,\"p\":11.8,\"est\":false,\"s\":83,\"a\":24},{\"t\":\"buy\",\"k\":\"sahinalader\",\"n\":\"Şahin Ala Der\",\"at\":1797368002487,\"p\":3.3,\"est\":true,\"s\":73,\"a\":26},{\"t\":\"sell\",\"k\":\"dogan\",\"n\":\"Doğan\",\"at\":1797422775799,\"p\":0.603,\"est\":true,\"s\":56,\"a\":22},{\"t\":\"sell\",\"k\":\"sanuc\",\"n\":\"Sanuç\",\"at\":1797422775799,\"p\":1.5,\"est\":true,\"s\":66,\"a\":26},{\"t\":\"sell\",\"k\":\"antalyal\",\"n\":\"Antalyalı\",\"at\":1797456430313,\"p\":1.5,\"est\":true,\"s\":67,\"a\":31},{\"t\":\"buy\",\"k\":\"haraldsson\",\"n\":\"Haraldsson\",\"at\":1797456472944,\"p\":10.6,\"est\":false,\"s\":79,\"a\":23},{\"t\":\"buy\",\"k\":\"kovacic\",\"n\":\"Kovacic\",\"at\":1797507885177,\"p\":17.8,\"est\":false,\"s\":85,\"a\":32},{\"t\":\"sell\",\"k\":\"olawoyin\",\"n\":\"Olawoyin\",\"at\":1797507891872,\"p\":3.1,\"est\":true,\"s\":71,\"a\":29},{\"t\":\"sell\",\"k\":\"sahin\",\"n\":\"Şahin\",\"at\":1797507891872,\"p\":3.3,\"est\":true,\"s\":73,\"a\":26},{\"t\":\"sell\",\"k\":\"varesanovic\",\"n\":\"Varesanovic\",\"at\":1797507891872,\"p\":2.1,\"est\":true,\"s\":68,\"a\":25}]",
     "lesson": {
-     "round": 3,
-     "at": 1797437129560,
+     "round": 4,
+     "at": 1797525930142,
      "avoid": [
       {
-       "formation": "5-3-2",
-       "style": "Contra-ataque"
+       "formation": "",
+       "style": "Jogar pelas alas"
       }
      ],
      "prefer": [
       {
-       "formation": "4-3-3",
+       "formation": "",
        "style": "Jogo de passe"
       }
      ],
-     "text": "Mantenha a 4-3-3 e o Jogo de passe, que apresentam bom desempenho e superaram o último desafio. Evite formações e estilos com pior aproveitamento histórico."
+     "text": "Evite o estilo Jogar pelas alas devido ao baixo retorno histórico. Prefira manter o Jogo de passe para aproveitar melhor a posse."
     },
     "lessontry": {
-     "round": 3,
-     "at": 1797437128187
+     "round": 4,
+     "at": 1797525928310
     },
     "lineup": {
      "n": [
@@ -83981,12 +84498,7 @@
       {
        "at": 1797549360000,
        "n": 4,
-       "ts": 1797507978729
-      },
-      {
-       "at": 1797513360000,
-       "n": 3,
-       "ts": 1797507823075
+       "ts": 1797525929350
       },
       {
        "at": 1797547560000,
@@ -92085,7 +92597,7 @@
      "at": 1797468168871
     },
     "seen": {
-     "PREGAME": 1797507978729,
+     "PREGAME": 1797525929350,
      "DOCTOR": 1797169751979,
      "LAWYER": 1795651581613,
      "PREP": 1797507953548,
@@ -92675,73 +93187,90 @@
      "offside": "Não"
     },
     "tactic": {
-     "formation": "4-3-3 B",
+     "formation": "4-5-1",
      "playStyle": "Jogo de passe",
-     "pressure": 59,
-     "mentality": 60,
-     "tempo": 57,
+     "pressure": 48,
+     "mentality": 48,
+     "tempo": 48,
      "marking": "À zona",
      "offside": "Não",
-     "tackle": "Cuidadoso",
-     "advAttack": "Atacar apenas",
+     "tackle": "Normal",
+     "advAttack": "Apoiar meio-campo",
      "advMid": "Manter posições",
      "advDef": "Defender atrás",
      "rationale": [
-      "🤖 Vantagem de força de +5 contra o rival (78 vs 73) jogando em casa, mantendo a 4-3-3 B e o Jogo de passe com alta eficácia comprovada.",
-      "🤖 Controle do meio-campo garantido com 76 vs 71 e meio-campo alinhado em 'Manter posições' para evitar perda de posse registrada no histórico.",
-      "🤖 Árbitro Muito rigoroso (termômetro vermelho): desarme rigorosamente Cuidadoso para evitar cartões e expulsões.",
-      "🤖 Estilo e mentalidade ajustados conforme aprendizado dos 39 jogos para reduzir gols sofridos (-30%) e manter solidez defensiva.",
-      "Chance com esta tática: V 69% \/ E 19% \/ D 12% (rascunho: V 69% \/ E 19% \/ D 12%).",
-      "🧠 Aprendido nos seus 39 jogos (gols reais): Contra-ataque: gols do rival −34%; Atacante a mais: seus gols −11%, gols do rival −26%; Jogo de passe: gols do rival −30%; Estilo alto (controle): seus gols −19%, gols do rival −13%.",
+      "🤖 Rival mais forte fora de casa (84 vs 79): adotado 4-5-1 com Jogo de passe para equilibrar a posse e neutralizar o meio-campo rival (85).",
+      "🤖 Simulação aponta 4-5-1 com Jogo de passe como a melhor opção em pontos esperados (1,42) e aproveitamento (V 30% \/ E 24%).",
+      "🤖 Aprendizado histórico: Jogo de passe reduz gols sofridos (-22%) e o estilo de controle moderado protege a defesa em desvantagem.",
+      "🤖 Árbitro Normal (termômetro amarelo): desarme Normal mantido para evitar cartões e suspensões.",
+      "Chance com esta tática: V 29% \/ E 24% \/ D 47% (rascunho: V 21% \/ E 19% \/ D 60%).",
+      "🧠 Aprendido nos seus 43 jogos (gols reais): Contra-ataque: gols do rival −33%; Estilo alto (controle): seus gols −21%, gols do rival −14%; Atacante a mais: seus gols −10%, gols do rival −23%; Jogo de passe: gols do rival −22%.",
       "⚔ Batalha: priorizo a vitória (preferência; empate só basta se a regra e os outros jogos confirmarem) — estilo 60.",
-      "Base da comunidade (internet, web:osmcoach.com\/contra-4-3-3) • confirmado\/ajustado com 14 jogo(s) seus: 4-3-3 B • Jogo de passe • pressão 59 \/ estilo 58 \/ ritmo 57. Ajustada para este jogo: vantagem curta de 5: sem se expor (estilo −6).",
-      "Força 5 pontos acima do rival (78 vs 73): rival mais fraco.",
+      "Base da comunidade (internet, web:osmcoach.com\/contra-4-3-3) • confirmado\/ajustado com 16 jogo(s) seus: 4-5-1 • Remate à vista • pressão 42 \/ estilo 32 \/ ritmo 62. Ajustada para este jogo: diferença de só 5: bloco médio (estilo +10, pressão +8); ataque dele 85 x sua defesa 79: marcação homem a homem.",
+      "Força -5 pontos abaixo do rival (79 vs 84): rival mais forte.",
       "Rival joga com 3 atacantes: priorizei controle do meio-campo.",
-      "Meio-campo: 76 vs 71 do rival (vantagem de 5).",
-      "Ataque 76 vs defesa rival 72 (+4).",
-      "Árbitro Muito rigoroso (termômetro vermelho): desarme Cuidadoso.",
-      "Aprendizado: Reforçar o meio-campo: formação com mais meias e meias em \"Manter posições\" para não perder a posse de novo. Proteger a defesa: bloco mais compacto e sem linha de impedimento arriscada — mas os avançados ficam na frente para o contra-ataque. Mais presença na área: um atacante a mais ou \"Remate à vista\" quando a defesa rival for fraca. Disciplina: as faltas passaram de 16 por jogo. O desarme segue o árbitro, mas cuidado com cartões.",
+      "Meio-campo: 81 vs 85 do rival (desvantagem de 4).",
+      "Ataque 77 vs defesa rival 81 (-4).",
+      "Árbitro Normal (termômetro amarelo): desarme Normal.",
+      "Ataque do rival (85) supera sua defesa (79): marcação homem a homem.",
+      "Aprendizado: Disciplina: as faltas passaram de 16 por jogo. O desarme segue o árbitro, mas cuidado com cartões.",
+      "Estilo Jogar pelas alas escolhido pelo histórico: 4V 0E 2D em 6 jogos.",
       "Rival humano: ele pode mudar a tática; confira o relatório antes do jogo."
      ],
      "ai": {
       "used": true,
       "by": "Gemini",
-      "secs": 3.8,
-      "why": "Vantagem de força de +5 contra o rival (78 vs 73) jogando em casa, mantendo a 4-3-3 B e o Jogo de passe com alta eficácia comprovada. Controle do meio-campo garantido com 76 vs 71 e meio-campo alinhado em 'Manter posições' para evitar perda de posse registrada no histórico. Árbitro Muito rigoroso (termômetro vermelho): desarme rigorosamente Cuidadoso para evitar cartões e expulsões. Estilo e mentalidade ajustados conforme aprendizado dos 39 jogos para reduzir gols sofridos (-30%) e manter solidez defensiva.",
+      "secs": 7.3,
+      "why": "Rival mais forte fora de casa (84 vs 79): adotado 4-5-1 com Jogo de passe para equilibrar a posse e neutralizar o meio-campo rival (85). Simulação aponta 4-5-1 com Jogo de passe como a melhor opção em pontos esperados (1,42) e aproveitamento (V 30% \/ E 24%). Aprendizado histórico: Jogo de passe reduz gols sofridos (-22%) e o estilo de controle moderado protege a defesa em desvantagem. Árbitro Normal (termômetro amarelo): desarme Normal mantido para evitar cartões e suspensões.",
       "problem": ""
      },
-     "matchAt": 1797462960000,
+     "matchAt": 1797549360000,
      "lineup": [
       [
        {
         "n": "Trubin",
-        "s": 81,
+        "s": 84,
         "p": "GR"
        }
       ],
       [
        {
         "n": "Murillo",
-        "s": 83,
+        "s": 84,
         "p": "DO"
        },
        {
         "n": "Pavard",
-        "s": 83,
-        "p": "DO"
+        "s": 84,
+        "p": "DC"
+       },
+       {
+        "n": "Bakayoko",
+        "s": 72,
+        "p": "DC"
        },
        {
         "n": "Pala",
-        "s": 74,
-        "p": "DD"
-       },
-       {
-        "n": "Şahin",
-        "s": 73,
+        "s": 75,
         "p": "DD"
        }
       ],
       [
+       {
+        "n": "Kovacic",
+        "s": 85,
+        "p": "H"
+       },
+       {
+        "n": "Haraldsson",
+        "s": 80,
+        "p": "MCO"
+       },
+       {
+        "n": "Brazhko",
+        "s": 78,
+        "p": "MCD"
+       },
        {
         "n": "Samardžit",
         "s": 78,
@@ -92749,64 +93278,49 @@
        },
        {
         "n": "Laci",
-        "s": 76,
-        "p": "MC"
-       },
-       {
-        "n": "Brazhko",
-        "s": 75,
-        "p": "MCD"
+        "s": 77,
+        "p": "MO"
        }
       ],
       [
        {
         "n": "Douvikas",
-        "s": 82,
+        "s": 83,
         "p": "PL"
-       },
-       {
-        "n": "Borrelli",
-        "s": 74,
-        "p": "PL"
-       },
-       {
-        "n": "Mihäilă",
-        "s": 73,
-        "p": "FE"
        }
       ]
      ],
-     "forRound": 4,
-     "rival": "Eyupspor",
-     "diff": 5,
+     "forRound": 5,
+     "rival": "Fenerbahçe",
+     "diff": -5,
      "refined": true,
      "ranking": [
       [
+       "4-5-1",
+       873
+      ],
+      [
        "4-3-3",
-       871
+       888
       ],
       [
-       "5-2-3",
-       857
+       "3-2-3-2",
+       882
       ],
       [
-       "3-4-3",
-       855
-      ],
-      [
-       "4-4-2",
-       855
+       "3-3-2-2",
+       882
       ]
      ],
      "basis": {
       "rival.formation": "4-3-3 A",
       "rival.plan": "Jogo de passe",
       "rival.marking": "À zona",
-      "rival.offside": "Não",
-      "rival.tackle": "Cuidadoso",
+      "rival.offside": "Sim",
+      "rival.tackle": "Agressivo",
       "rival.secretTraining": "Não",
-      "rival.strength": "73",
-      "referee": "Muito rigoroso"
+      "rival.strength": "84",
+      "referee": "Normal"
      }
     },
     "tacticdone": {
@@ -92816,19 +93330,23 @@
     "timers": {
      "train_ATA": {
       "at": 1797531976668,
-      "label": "treino: Anastasios Douvikas (avançados)"
+      "label": "treino: Anastasios Douvikas (avançados)",
+      "fired": true
      },
      "train_MEI": {
       "at": 1797531980364,
-      "label": "treino: Qazim Laci (médios)"
+      "label": "treino: Qazim Laci (médios)",
+      "fired": true
      },
      "train_DEF": {
       "at": 1797531982976,
-      "label": "treino: Siaka Bakayoko (defesas)"
+      "label": "treino: Siaka Bakayoko (defesas)",
+      "fired": true
      },
      "train_GOL": {
       "at": 1797531984976,
-      "label": "treino: Vahia Fofana (guarda-redes)"
+      "label": "treino: Vahia Fofana (guarda-redes)",
+      "fired": true
      },
      "stad_Relvado": {
       "at": 1797572688634,
@@ -92967,6 +93485,40 @@
       "ATA": 6.5,
       "n": 3
      }
+    },
+    "tlog_R5": {
+     "round": 5,
+     "rival": "Fenerbahçe",
+     "formation": "4-5-1",
+     "playStyle": "Jogo de passe",
+     "pressure": 48,
+     "mentality": 48,
+     "tempo": 48,
+     "advAttack": "Apoiar meio-campo",
+     "advMid": "Manter posições",
+     "advDef": "Defender atrás",
+     "marking": "À zona",
+     "offside": "Não",
+     "tackle": "Normal",
+     "myStrength": 79,
+     "rivalStrength": 84,
+     "human": true,
+     "home": false,
+     "battle": true,
+     "result": null,
+     "predW": 29,
+     "predE": 24,
+     "predD": 47,
+     "predPts": 1.11,
+     "rivalFormationRead": "4-3-3 A",
+     "rivalStyleRead": "Jogo de passe",
+     "rivalNick": "FalcaoSmith",
+     "aiBy": "Gemini",
+     "aiWhy": "Rival mais forte fora de casa (84 vs 79): adotado 4-5-1 com Jogo de passe para equilibrar a posse e neutralizar o meio-campo rival (85). Simulação aponta 4-5-1 com Jogo de passe como a melhor opção em pontos esperados (1,42) e aproveitamento (V 30% \/ E 24%). Aprendizado histórico: Jogo de passe redu",
+     "mtype": "Batalha",
+     "mid": "4|batalhadegruposbatalha|10|5|fenerbahce",
+     "eid": "emxjfh1hi4",
+     "cid": "4|emxjfh1hi4|Batalha|R5"
     },
     "tlog_X1792069650_R10": {
      "round": 10,
@@ -94836,19 +95388,19 @@
     },
     "weekly": "[{\"w\":202650,\"at\":1797169738459,\"val\":67.7,\"cash\":6.3,\"xi\":72.0909090909091,\"v\":0,\"e\":0,\"d\":0},{\"w\":202651,\"at\":1797507973408,\"val\":108,\"cash\":5.1,\"xi\":80.54545454545455,\"v\":1,\"e\":1,\"d\":0}]",
     "whyalt": {
-     "main": "4-3-3 B|Jogo de passe",
+     "main": "4-5-1|Jogo de passe",
      "alt": {
-      "formation": "3-4-3 B",
+      "formation": "3-2-3-2",
       "style": "Jogo de passe",
-      "pressure": 59,
+      "pressure": 50,
       "mentality": 48,
-      "tempo": 69,
-      "pts": 2.3561104243825044
+      "tempo": 62,
+      "pts": 1.4010040994472264
      },
      "useful": false,
      "gain": 0,
      "trigger": "",
-     "round": 4
+     "round": 5
     }
    },
    "players": [
@@ -96799,6 +97351,7 @@
     }
    ],
    "events": [
+    "1797525930149 licao: Lição da IA depois da J4: Evite o estilo Jogar pelas alas devido ao baixo retorno histórico. Prefira manter o Jogo de passe para aproveitar melhor a posse.",
     "1797507891872 elenco: Vendido (estava à venda): Olawoyin, Şahin, Varesanovic.",
     "1797507885177 elenco: Contratação: Kovacic por 17,8M.",
     "1797503184976 treino: Treinos (tela de Treinamento): GOL Fofana, DEF Bakayoko, MEI Laci, ATA Douvikas.",
@@ -96857,8 +97410,7 @@
     "1797367907449 treino: Treinos (tela de Treinamento): GOL Fofana (concluído, falta reclamar), DEF Şahin (concluído, falta reclamar), MEI Olawoyin (concluído, falta reclamar), ATA Borrelli (concluído, falta reclamar).",
     "1797364644582 elenco: Vendido (estava à venda): Ayan, Görgen.",
     "1797364614486 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado.",
-    "1797351010552 elenco: Contratação: Olawoyin Afa De.",
-    "1797351010552 elenco: Nome mal lido removido: \"Olawoyin Afa De\" (lido poucas vezes; o jogador é \"Olawoyin\")."
+    "1797351010552 elenco: Contratação: Olawoyin Afa De."
    ]
   }
  ],
@@ -97365,58 +97917,57 @@
    "at": 1795651678930
   },
   "bc": {
-   "v": 124,
-   "at": 1797507965422
+   "v": 119,
+   "at": 1797525911016
   },
   "coinsweb": {
    "ways": [
     {
-     "title": "Login diário com streak",
-     "how": "Abra o app, faça login todos os dias e clique em “claim reward” no bônus diário.",
+     "title": "Recompensas diárias ao fazer login",
+     "how": "Abra o app, faça login todos os dias e clique para coletar a recompensa diária que inclui Boss Coins.",
      "speed": 2,
-     "source": "forum.onlinesoccermanager.com\/topic\/76821\/boss-coins\/2"
+     "source": "https:\/\/www.osmtactic.com\/tips\/boss-coins-what-are-they-and-"
     },
     {
      "title": "Completar metas e conquistas",
-     "how": "Acesse a aba de Metas, cumpra os requisitos (vitórias, gols etc.) e receba o Boss Coin ao concluir.",
-     "speed": 2,
-     "source": "osmtactic.com\/tips\/boss-coins-what-are-they-and-how-to-easil"
-    },
-    {
-     "title": "Assistir anúncios",
-     "how": "Vá à loja de Boss Coins, escolha “watch ads for Boss Coins”, assista ao vídeo e ganhe a recompensa.",
-     "speed": 3,
-     "source": "osmtactic.com\/tips\/boss-coins-what-are-they-and-how-to-easil"
-    },
-    {
-     "title": "Participar de eventos e competições",
-     "how": "Confira a página de Eventos, entre no evento ativo, alcance a posição indicada e reivindique o Boss Coin ganho.",
-     "speed": 2,
-     "source": "osmtactic.com\/tips\/boss-coins-what-are-they-and-how-to-easil"
-    },
-    {
-     "title": "Ofertas do Business Club",
-     "how": "Abra o Business Club, complete as ofertas disponíveis e receba Boss Coins como recompensa.",
-     "speed": 2,
-     "source": "gamebasics.nl\/en\/faq"
-    },
-    {
-     "title": "Recompensa por subir de divisão",
-     "how": "Vença partidas para avançar de divisão; ao alcançar uma nova divisão, receba um Boss Coin único.",
+     "how": "Verifique os objetivos na aba de metas, cumpra os desafios (vitórias, gols etc.) e reivindique os Boss Coins ao concluir.",
      "speed": 1,
-     "source": "osmwiki.nl\/artikelen\/4001037029"
+     "source": "https:\/\/www.osmtactic.com\/tips\/boss-coins-what-are-they-and-"
+    },
+    {
+     "title": "Assistir anúncios para ganhar Boss Coins",
+     "how": "Na loja de Boss Coins, escolha a opção de assistir anúncios, veja o vídeo e receba a quantidade de moedas anunciada.",
+     "speed": 3,
+     "source": "https:\/\/www.osmtactic.com\/tips\/boss-coins-what-are-they-and-"
+    },
+    {
+     "title": "Participar de eventos e competições especiais",
+     "how": "Entre nos eventos em vigor, siga as regras (ex.: vencer partidas, marcar gols) e receba os Boss Coins como prêmio ao concluir.",
+     "speed": 2,
+     "source": "https:\/\/www.osmtactic.com\/tips\/boss-coins-what-are-they-and-"
+    },
+    {
+     "title": "Visitar o Business Club e ganhar 4 Boss Coins gratuitos por dia",
+     "how": "Acesse o Business Club no app, toque para assistir ao vídeo diário ou clique no botão de recompensa e receba 4 Boss Coins.",
+     "speed": 3,
+     "source": "https:\/\/forum.onlinesoccermanager.com\/topic\/17595\/promotions"
+    },
+    {
+     "title": "Desbloquear conquistas (achievements) para receber Boss Coins",
+     "how": "Complete as conquistas listadas no perfil, abra a tela de conquistas e clique em “Reivindicar” para ganhar as moedas.",
+     "speed": 1,
+     "source": "https:\/\/forum.onlinesoccermanager.com\/topic\/17595\/promotions"
     }
    ],
    "tips": [
-    "Use Boss Coins para acelerar treinamentos e upgrades de edifícios, ganhando vantagem imediata【13†L19-L25】",
-    "Invista em jogadores-chave ou pacotes de jogadores usando Boss Coins para melhorar rapidamente o plantel【13†L6-L10】",
-    "Contrate staff especializado (treinadores, scouts, médicos) com Boss Coins para otimizar desenvolvimento e prevenção de lesões【13†L27-L33】",
-    "Aproveite o Treino Secreto e o Club Doctor, que são desbloqueados com Boss Coins, para elevar atributos além do limite regular【13†L35-L40】",
-    "Compre itens de personalização (kits, estádio, avatar) para aumentar a moral e a identidade do clube, sem impactar diretamente a performance【13†L43-L48】",
-    "Priorize usar Boss Coins em upgrades de estádio que aumentam a capacidade de público, gerando mais Club Funds a longo prazo【13†L19-L25】"
+    "Use Boss Coins para acelerar o treinamento de jogadores, reduzindo o tempo até que eles atinjam níveis superiores【0†L11-L14】",
+    "Invista em melhorias do estádio (capacidade, campo de treinamento) para aumentar receita e eficiência do clube【0†L11-L14】",
+    "Compre itens especiais (ex.: boosters, contratos premium) que dão vantagens temporárias nas partidas【0†L11-L14】",
+    "Desbloqueie slots extras de clubes para gerenciar várias equipes simultaneamente, ampliando sua presença no jogo【0†L11-L14】",
+    "Gaste Boss Coins para concluir instantaneamente transferências ou buscas de scouting, economizando tempo de espera【0†L11-L14】"
    ],
-   "how": "O sistema gratuito de Boss Coins agora funciona por streak de login diário, oferecendo recompensas variáveis a cada dia consecutivo.",
-   "at": 1797436859623,
+   "how": "Recentemente, o OSM passou a conceder 4 Boss Coins gratuitos por dia ao visitar o Business Club, além de reforçar recompensas em eventos.",
+   "at": 1797525717328,
    "search": true
   },
   "events": "[{\"k\":\"SCOUT\",\"n\":\"Bargain Scout\",\"s\":1796158800000,\"e\":1796245200000,\"src\":\"calendario\"},{\"k\":\"OLDIES\",\"n\":\"Golden Oldies X Legends\",\"s\":1796418000000,\"e\":1796590800000,\"src\":\"calendario\"},{\"k\":\"FACILITIES\",\"n\":\"Top Facilities\",\"s\":1796763600000,\"e\":1796850000000,\"src\":\"calendario\"},{\"k\":\"CAMP\",\"n\":\"Training Camp Mania\",\"s\":1797022800000,\"e\":1797195600000,\"src\":\"calendario\"},{\"k\":\"OTHER\",\"n\":\"Superfast Trainer\",\"s\":1797368400000,\"e\":1797454800000,\"src\":\"calendario\"},{\"k\":\"LEGENDS\",\"n\":\"Legends\",\"s\":1797627600000,\"e\":1797800400000,\"src\":\"calendario\"},{\"k\":\"OTHER\",\"n\":\"Extreme Progression\",\"s\":1797627600000,\"e\":1797800400000,\"src\":\"calendario\"},{\"k\":\"FRIENDLY\",\"n\":\"Friendly Frenzy\",\"s\":1797973200000,\"e\":1798059600000,\"src\":\"calendario\"},{\"k\":\"TRANSFER\",\"n\":\"Transfer Madness\",\"s\":1798146000000,\"e\":1798318800000,\"src\":\"calendario\"},{\"k\":\"BLITZ\",\"n\":\"Stadium Blitz\",\"s\":1798578000000,\"e\":1798664400000,\"src\":\"calendario\"}]",
@@ -101500,6 +102051,29 @@
  "snapshots": [
   {
    "kind": "SQUAD",
+   "slot": 1,
+   "owner": "MY",
+   "json": {
+    "ATA": 4,
+    "MEI": 6,
+    "DEF": 6,
+    "GOL": 2,
+    "total": 19
+   },
+   "at": 1797525913007
+  },
+  {
+   "kind": "TRANSFER",
+   "slot": 1,
+   "owner": null,
+   "json": {
+    "selling": "0\/4",
+    "rows": 7
+   },
+   "at": 1797525883266
+  },
+  {
+   "kind": "SQUAD",
    "slot": 4,
    "owner": "MY",
    "json": {
@@ -101569,29 +102143,6 @@
   },
   {
    "kind": "SQUAD",
-   "slot": 1,
-   "owner": "MY",
-   "json": {
-    "ATA": 4,
-    "MEI": 6,
-    "DEF": 6,
-    "GOL": 2,
-    "total": 18
-   },
-   "at": 1797455671160
-  },
-  {
-   "kind": "TRANSFER",
-   "slot": 1,
-   "owner": null,
-   "json": {
-    "selling": "1\/4",
-    "rows": 0
-   },
-   "at": 1797455657307
-  },
-  {
-   "kind": "SQUAD",
    "slot": 4,
    "owner": "RIVAL",
    "json": {
@@ -101631,6 +102182,12 @@
   }
  ],
  "sessions": [
+  {
+   "id": "S20261217-134206",
+   "startedAt": 1797525726479,
+   "endedAt": 1797525933243,
+   "state": "done"
+  },
   {
    "id": "S20261217-083856",
    "startedAt": 1797507536276,
@@ -106193,6 +106750,643 @@
   }
  ],
  "screens": [
+  {
+   "id": 64734,
+   "session": "S20261217-134206",
+   "at": 1797525929350,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 349,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64733,
+   "session": "S20261217-134206",
+   "at": 1797525926213,
+   "type": "PREGAME",
+   "slot": 4,
+   "slotConf": 0.95,
+   "ocrChars": 339,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64732,
+   "session": "S20261217-134206",
+   "at": 1797525924281,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 412,
+   "extracted": 2,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
+  {
+   "id": 64731,
+   "session": "S20261217-134206",
+   "at": 1797525921129,
+   "type": "PREGAME",
+   "slot": 3,
+   "slotConf": 0.95,
+   "ocrChars": 373,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64730,
+   "session": "S20261217-134206",
+   "at": 1797525918543,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 336,
+   "extracted": 1,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
+  {
+   "id": 64729,
+   "session": "S20261217-134206",
+   "at": 1797525916005,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 357,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64728,
+   "session": "S20261217-134206",
+   "at": 1797525913007,
+   "type": "SQUAD",
+   "slot": 1,
+   "slotConf": 0.85,
+   "ocrChars": 373,
+   "extracted": 4,
+   "ai": "done",
+   "note": "IA aplicou 0 campos",
+   "image": "imagens\/1797525913007_SQUAD_S1.jpg"
+  },
+  {
+   "id": 64727,
+   "session": "S20261217-134206",
+   "at": 1797525911016,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 142,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64726,
+   "session": "S20261217-134206",
+   "at": 1797525908622,
+   "type": "SQUAD",
+   "slot": 1,
+   "slotConf": 0.85,
+   "ocrChars": 312,
+   "extracted": 0,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797525908622_SQUAD_S1.jpg"
+  },
+  {
+   "id": 64725,
+   "session": "S20261217-134206",
+   "at": 1797525902977,
+   "type": "SQUAD",
+   "slot": 1,
+   "slotConf": 0.85,
+   "ocrChars": 312,
+   "extracted": 5,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797525902977_SQUAD_S1.jpg"
+  },
+  {
+   "id": 64724,
+   "session": "S20261217-134206",
+   "at": 1797525900512,
+   "type": "SQUAD",
+   "slot": 1,
+   "slotConf": 0.85,
+   "ocrChars": 276,
+   "extracted": 1,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797525900512_SQUAD_S1.jpg"
+  },
+  {
+   "id": 64723,
+   "session": "S20261217-134206",
+   "at": 1797525894406,
+   "type": "SQUAD",
+   "slot": 1,
+   "slotConf": 0.85,
+   "ocrChars": 303,
+   "extracted": 4,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797525894406_SQUAD_S1.jpg"
+  },
+  {
+   "id": 64722,
+   "session": "S20261217-134206",
+   "at": 1797525890528,
+   "type": "SQUAD",
+   "slot": 1,
+   "slotConf": 0.85,
+   "ocrChars": 403,
+   "extracted": 4,
+   "ai": "none",
+   "note": "dono do cabeçalho",
+   "image": "imagens\/1797525890528_SQUAD_S1.jpg"
+  },
+  {
+   "id": 64721,
+   "session": "S20261217-134206",
+   "at": 1797525887829,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 353,
+   "extracted": 2,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64720,
+   "session": "S20261217-134206",
+   "at": 1797525883266,
+   "type": "MARKET",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 506,
+   "extracted": 4,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64719,
+   "session": "S20261217-134206",
+   "at": 1797525874108,
+   "type": "MARKET",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 499,
+   "extracted": 6,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64718,
+   "session": "S20261217-134206",
+   "at": 1797525871963,
+   "type": "MARKET",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 477,
+   "extracted": 8,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64717,
+   "session": "S20261217-134206",
+   "at": 1797525869838,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 356,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": null
+  },
+  {
+   "id": 64716,
+   "session": "S20261217-134206",
+   "at": 1797525862689,
+   "type": "TRAINING",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 443,
+   "extracted": 2,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64715,
+   "session": "S20261217-134206",
+   "at": 1797525855659,
+   "type": "TRAINING",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 331,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64714,
+   "session": "S20261217-134206",
+   "at": 1797525853040,
+   "type": "OTHER_OSM",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 91,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64713,
+   "session": "S20261217-134206",
+   "at": 1797525850209,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 357,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797525850209_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64712,
+   "session": "S20261217-134206",
+   "at": 1797525846495,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 351,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797525846495_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64711,
+   "session": "S20261217-134206",
+   "at": 1797525845074,
+   "type": "TRAINING",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 331,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64710,
+   "session": "S20261217-134206",
+   "at": 1797525841848,
+   "type": "TRAINING",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 331,
+   "extracted": 2,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64709,
+   "session": "S20261217-134206",
+   "at": 1797525840457,
+   "type": "TRAINING",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 335,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64708,
+   "session": "S20261217-134206",
+   "at": 1797525838618,
+   "type": "TRAINING",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 337,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64707,
+   "session": "S20261217-134206",
+   "at": 1797525836934,
+   "type": "TRAINING",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 327,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64706,
+   "session": "S20261217-134206",
+   "at": 1797525834859,
+   "type": "TRAINING",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 369,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64705,
+   "session": "S20261217-134206",
+   "at": 1797525832945,
+   "type": "TRAINING",
+   "slot": 1,
+   "slotConf": 0.8,
+   "ocrChars": 493,
+   "extracted": 3,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64704,
+   "session": "S20261217-134206",
+   "at": 1797525829612,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 424,
+   "extracted": 0,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797525829612_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64703,
+   "session": "S20261217-134206",
+   "at": 1797525827400,
+   "type": "PREGAME",
+   "slot": 1,
+   "slotConf": 0.95,
+   "ocrChars": 360,
+   "extracted": 1,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797525827400_PREGAME_S1.jpg"
+  },
+  {
+   "id": 64702,
+   "session": "S20261217-134206",
+   "at": 1797525824145,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 409,
+   "extracted": 2,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
+  {
+   "id": 64701,
+   "session": "S20261217-134206",
+   "at": 1797525819813,
+   "type": "TRAINING",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 542,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64700,
+   "session": "S20261217-134206",
+   "at": 1797525818072,
+   "type": "TRAINING",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 479,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64699,
+   "session": "S20261217-134206",
+   "at": 1797525815517,
+   "type": "TRAINING",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 526,
+   "extracted": 1,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64698,
+   "session": "S20261217-134206",
+   "at": 1797525813965,
+   "type": "OTHER_OSM",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 91,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64697,
+   "session": "S20261217-134206",
+   "at": 1797525811921,
+   "type": "OTHER_OSM",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 96,
+   "extracted": 0,
+   "ai": "none",
+   "note": "herdado",
+   "image": null
+  },
+  {
+   "id": 64696,
+   "session": "S20261217-134206",
+   "at": 1797525809754,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.85,
+   "ocrChars": 328,
+   "extracted": 3,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797525809754_PREGAME_S2.jpg"
+  },
+  {
+   "id": 64695,
+   "session": "S20261217-134206",
+   "at": 1797525768709,
+   "type": "RESULT",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 235,
+   "extracted": 3,
+   "ai": "none",
+   "note": "herdado",
+   "image": "imagens\/1797525768709_RESULT_S2.jpg"
+  },
+  {
+   "id": 64694,
+   "session": "S20261217-134206",
+   "at": 1797525766185,
+   "type": "RESULT",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 244,
+   "extracted": 7,
+   "ai": "none",
+   "note": "herdado",
+   "image": "imagens\/1797525766185_RESULT_S2.jpg"
+  },
+  {
+   "id": 64693,
+   "session": "S20261217-134206",
+   "at": 1797525764438,
+   "type": "RESULT",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 217,
+   "extracted": 8,
+   "ai": "none",
+   "note": "herdado",
+   "image": "imagens\/1797525764438_RESULT_S2.jpg"
+  },
+  {
+   "id": 64692,
+   "session": "S20261217-134206",
+   "at": 1797525762947,
+   "type": "RESULT",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 148,
+   "extracted": 3,
+   "ai": "none",
+   "note": "herdado",
+   "image": "imagens\/1797525762947_RESULT_S2.jpg"
+  },
+  {
+   "id": 64691,
+   "session": "S20261217-134206",
+   "at": 1797525760121,
+   "type": "RESULT",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 170,
+   "extracted": 4,
+   "ai": "none",
+   "note": "herdado",
+   "image": "imagens\/1797525760121_RESULT_S2.jpg"
+  },
+  {
+   "id": 64690,
+   "session": "S20261217-134206",
+   "at": 1797525756842,
+   "type": "RESULT",
+   "slot": 2,
+   "slotConf": 0.8,
+   "ocrChars": 269,
+   "extracted": 5,
+   "ai": "none",
+   "note": "herdado",
+   "image": "imagens\/1797525756842_RESULT_S2.jpg"
+  },
+  {
+   "id": 64689,
+   "session": "S20261217-134206",
+   "at": 1797525753178,
+   "type": "RESULT",
+   "slot": 2,
+   "slotConf": 0.85,
+   "ocrChars": 388,
+   "extracted": 13,
+   "ai": "none",
+   "note": "relatório do jogo (time)",
+   "image": "imagens\/1797525753178_RESULT_S2.jpg"
+  },
+  {
+   "id": 64688,
+   "session": "S20261217-134206",
+   "at": 1797525751159,
+   "type": "PREGAME",
+   "slot": 2,
+   "slotConf": 0.85,
+   "ocrChars": 310,
+   "extracted": 7,
+   "ai": "none",
+   "note": "pré-jogo",
+   "image": "imagens\/1797525751159_PREGAME_S2.jpg"
+  },
+  {
+   "id": 64687,
+   "session": "S20261217-134206",
+   "at": 1797525741815,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 417,
+   "extracted": 0,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
+  {
+   "id": 64686,
+   "session": "S20261217-134206",
+   "at": 1797525738787,
+   "type": "HUB",
+   "slot": 0,
+   "slotConf": 1,
+   "ocrChars": 456,
+   "extracted": 1,
+   "ai": "none",
+   "note": "central",
+   "image": null
+  },
   {
    "id": 64685,
    "session": "S20261217-083856",
@@ -157555,646 +158749,23 @@
    "ai": "none",
    "note": "dono do cabeçalho",
    "image": null
-  },
-  {
-   "id": 60734,
-   "session": "S20261212-102709",
-   "at": 1797083750361,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 401,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60733,
-   "session": "S20261212-102709",
-   "at": 1797083748383,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 819,
-   "extracted": 4,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": null
-  },
-  {
-   "id": 60732,
-   "session": "S20261212-102709",
-   "at": 1797083745076,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 463,
-   "extracted": 0,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": null
-  },
-  {
-   "id": 60731,
-   "session": "S20261212-102709",
-   "at": 1797083741836,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 468,
-   "extracted": 0,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": null
-  },
-  {
-   "id": 60730,
-   "session": "S20261212-102709",
-   "at": 1797083738575,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 473,
-   "extracted": 1,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": null
-  },
-  {
-   "id": 60729,
-   "session": "S20261212-102709",
-   "at": 1797083735214,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 300,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60728,
-   "session": "S20261212-102709",
-   "at": 1797083734013,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 155,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60727,
-   "session": "S20261212-102709",
-   "at": 1797083731251,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 153,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60726,
-   "session": "S20261212-102709",
-   "at": 1797083729554,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 281,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60725,
-   "session": "S20261212-102709",
-   "at": 1797083719742,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 281,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60724,
-   "session": "S20261212-102709",
-   "at": 1797083718104,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 261,
-   "extracted": 4,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60723,
-   "session": "S20261212-102709",
-   "at": 1797083715128,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 261,
-   "extracted": 4,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60722,
-   "session": "S20261212-102709",
-   "at": 1797083713494,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 307,
-   "extracted": 5,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60721,
-   "session": "S20261212-102709",
-   "at": 1797083711080,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 274,
-   "extracted": 3,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60720,
-   "session": "S20261212-102709",
-   "at": 1797083708342,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 401,
-   "extracted": 0,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60719,
-   "session": "S20261212-102709",
-   "at": 1797083705294,
-   "type": "SQUAD",
-   "slot": 3,
-   "slotConf": 0.85,
-   "ocrChars": 407,
-   "extracted": 6,
-   "ai": "none",
-   "note": "dono do cabeçalho",
-   "image": null
-  },
-  {
-   "id": 60718,
-   "session": "S20261212-102709",
-   "at": 1797083692968,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 432,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60717,
-   "session": "S20261212-102709",
-   "at": 1797083690942,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 414,
-   "extracted": 4,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60716,
-   "session": "S20261212-102709",
-   "at": 1797083689367,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 427,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60715,
-   "session": "S20261212-102709",
-   "at": 1797083687686,
-   "type": "MARKET",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 542,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60714,
-   "session": "S20261212-102709",
-   "at": 1797083685437,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 476,
-   "extracted": 1,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": null
-  },
-  {
-   "id": 60713,
-   "session": "S20261212-102709",
-   "at": 1797083681555,
-   "type": "MISSIONS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 149,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60712,
-   "session": "S20261212-102709",
-   "at": 1797083678850,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 467,
-   "extracted": 1,
-   "ai": "skipped",
-   "note": "o OCR já completou este pré-jogo",
-   "image": "imagens\/1797083678850_PREGAME_S3.jpg"
-  },
-  {
-   "id": 60711,
-   "session": "S20261212-102709",
-   "at": 1797083676111,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 500,
-   "extracted": 0,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": null
-  },
-  {
-   "id": 60710,
-   "session": "S20261212-102709",
-   "at": 1797083672653,
-   "type": "TRAINING",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 494,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60709,
-   "session": "S20261212-102709",
-   "at": 1797083669371,
-   "type": "TRAINING",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 443,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60708,
-   "session": "S20261212-102709",
-   "at": 1797083665877,
-   "type": "TRAINING",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 432,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60707,
-   "session": "S20261212-102709",
-   "at": 1797083660992,
-   "type": "TRAINING",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 385,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60706,
-   "session": "S20261212-102709",
-   "at": 1797083655989,
-   "type": "PREGAME",
-   "slot": 3,
-   "slotConf": 0.95,
-   "ocrChars": 470,
-   "extracted": 1,
-   "ai": "none",
-   "note": "pré-jogo",
-   "image": null
-  },
-  {
-   "id": 60705,
-   "session": "S20261212-102709",
-   "at": 1797083650592,
-   "type": "LAWYER",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 72,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60704,
-   "session": "S20261212-102709",
-   "at": 1797083649512,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 43,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60703,
-   "session": "S20261212-102709",
-   "at": 1797083644377,
-   "type": "DOCTOR",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 152,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60702,
-   "session": "S20261212-102709",
-   "at": 1797083642765,
-   "type": "DOCTOR",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 199,
-   "extracted": 1,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60701,
-   "session": "S20261212-102709",
-   "at": 1797083641572,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 78,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60700,
-   "session": "S20261212-102709",
-   "at": 1797083640376,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 18,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60699,
-   "session": "S20261212-102709",
-   "at": 1797083637575,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 342,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60698,
-   "session": "S20261212-102709",
-   "at": 1797083636352,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 340,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60697,
-   "session": "S20261212-102709",
-   "at": 1797083634885,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 337,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60696,
-   "session": "S20261212-102709",
-   "at": 1797083632478,
-   "type": "OTHER_OSM",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 16,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60695,
-   "session": "S20261212-102709",
-   "at": 1797083630089,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 555,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60694,
-   "session": "S20261212-102709",
-   "at": 1797083628858,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 530,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60693,
-   "session": "S20261212-102709",
-   "at": 1797083627516,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 522,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60692,
-   "session": "S20261212-102709",
-   "at": 1797083626301,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 280,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60691,
-   "session": "S20261212-102709",
-   "at": 1797083625079,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 426,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60690,
-   "session": "S20261212-102709",
-   "at": 1797083623791,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 496,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60689,
-   "session": "S20261212-102709",
-   "at": 1797083622534,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 491,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60688,
-   "session": "S20261212-102709",
-   "at": 1797083621242,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 428,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60687,
-   "session": "S20261212-102709",
-   "at": 1797083620071,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 243,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
-  },
-  {
-   "id": 60686,
-   "session": "S20261212-102709",
-   "at": 1797083618860,
-   "type": "SPONSORS",
-   "slot": 3,
-   "slotConf": 0.8,
-   "ocrChars": 237,
-   "extracted": 0,
-   "ai": "none",
-   "note": "herdado",
-   "image": null
   }
  ],
  "learning": [
+  "1797525943315 S1 elenco: Elenco de dono desconhecido ou de outro time (sem cabeçalho) ignorado.",
+  "1797525930149 S4 licao: Lição da IA depois da J4: Evite o estilo Jogar pelas alas devido ao baixo retorno histórico. Prefira manter o Jogo de passe para aproveitar melhor a posse.",
+  "1797525925374 S3 licao: Lição da IA depois da J34: Evite repetir formações e estilos que perderam recentemente e prefira o Jogo de passe, que apresenta melhor média de pontos.",
+  "1797525913007 S1 elenco: Contratação: Kimmith De.",
+  "1797525913007 S1 elenco: Nome mal lido removido: \"Kimmith De\" (lido poucas vezes; o jogador é \"Kimmich\").",
+  "1797525902067 S1 elenco: Vendido (estava à venda): Sancet.",
+  "1797525894406 S1 elenco: Contratação: N. Paz por 27,4M.",
+  "1797525862689 S1 treino: Treinos (tela de Treinamento): MEI Stiller, ATA lgor Jesus.",
+  "1797525841848 S1 treino: Treinos (tela de Treinamento): nenhum treinando.",
+  "1797525832945 S1 treino: Treinos (tela de Treinamento): GOL Carnesecchi (concluído, falta reclamar), DEF Quansah (concluído, falta reclamar), MEI Stiller (concluído, falta reclamar), ATA lgor Jesus, UNI Suárez.",
+  "1797525815517 S2 treino: Treinos (tela de Treinamento): GOL Heuer Fernandes, DEF Gajic, MEI Tavernier, ATA Nsongo, UNI Højlund (concluído, falta reclamar).",
+  "1797525753178 S2 resultado: Tática 4-3-3 A (Jogar pelas alas) na J11 → D 0-1 (análise do jogo)",
+  "1797525753178 S2 resultado: Na J11 a tática jogada não foi confirmada (1 campo(s) sem leitura): o resultado não é atribuído à sugerida.",
+  "1797525751159 S2 rival: Rival mudou de Glacis United para St Joseph's: dados do rival anterior foram descartados.",
   "1797507891872 S4 elenco: Vendido (estava à venda): Olawoyin, Şahin, Varesanovic.",
   "1797507885177 S4 elenco: Contratação: Kovacic por 17,8M.",
   "1797507780053 S3 treino: Treinos (tela de Treinamento): GOL Maximiano, DEF Emerson, MEI Jensen, ATA Lucas Henrique Barbosa.",
@@ -161180,22 +161751,13 @@
   "1794073243519 S1 elenco: Elenco conferido: Maquire não apareceu na leitura completa e saiu da lista.",
   "1794072972863 S2 diretoria: Valor do plantel no fim: 57.4M.",
   "1794072959648 S2 diretoria: Classificação: Liefering estava em 11º com 3 pts (gols 2-7).",
-  "1794072926687 S2 temporada: Competição nova detectada (rodada 6 depois de 22 jogadas): a anterior foi arquivada; o aprendizado das táticas continua.",
-  "1794072847392 S1 resultado: Tática 4-3-3 A (Jogar pelas alas) na J21 → E 2-2 (análise do jogo)",
-  "1794072796075 S1 rival: Apelido \"Daniisz31\" não foi confirmado em outra tela (calendário, análise ou plantel do rival): rival humano desmarcado até confirmar.",
-  "1794072792100 S1 rodada: O J21 já começou: passei para o J22 vs MSV Duisburg pelo calendário. Abra o pré-jogo no OSM para ler o rival e gere a tática.",
-  "1794071091587 S2 elenco: Elenco conferido: Hudson-Odoi, Ozegovic, Riguelme não apareceu na leitura completa e saiu da lista.",
-  "1794070865127 S2 elenco: Elenco conferido: Alajbegovic, Barco, De Sart, Doucouré, Dumfries, Emerson, Estève, Giménez, Groß, H. Wilson, Konaté, Mac Allister, Matvienko, Otávio Eleodoro Rezende Costa, Safonov, Sara, Suárez, Woltemade não apareceu na leitura completa e saiu da lista.",
-  "1794070865127 S4 elenco: Elenco conferido: Zhelev não apareceu na leitura completa e saiu da lista.",
-  "1794070846705 S2 diretoria: Direção: \"leandrozzy 0zegovic vendido por Liefering! Compr..\"",
-  "1794070791182 S2 elenco: Contratação: E. Mendy por 5,1M.",
-  "1794070756570 S2 elenco: Contratação: Ozegovic.",
-  "1794070754573 S2 elenco: Contratação: B. Scharner.",
-  "1794070754573 S2 elenco: Contratação: Pokorny.",
-  "1794070754573 S2 elenco: Contratação: Masching.",
-  "1794070754573 S2 elenco: Contratação: Hussauf.",
-  "1794070754573 S2 elenco: Contratação: Zangerl."
+  "1794072926687 S2 temporada: Competição nova detectada (rodada 6 depois de 22 jogadas): a anterior foi arquivada; o aprendizado das táticas continua."
  ],
- "pipeline": [],
+ "pipeline": [
+  "15:21:32  Dicas semanais: Ainda não é hora (próxima janela estimada).",
+  "15:21:48  Base\/Supabase GET \/rest\/v1\/rpc\/wf_stats → HTTP 500 em 14118 ms",
+  "15:21:50  Base\/Supabase GET \/rest\/v1\/wf_images → HTTP 200 em 1135 ms",
+  "15:22:32  Dicas semanais: Ainda não é hora (próxima janela estimada)."
+ ],
  "live": []
 }
