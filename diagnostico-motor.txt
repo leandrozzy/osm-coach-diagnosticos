@@ -199,13 +199,15 @@ TESTE CONTROLADO ENTRE DUAS TÁTICAS (empate técnico na simulação, só contra
 
 JOGO DECISIVO (pedidos à IA; só registro, NÃO pesa na tática até haver resultado confirmado)
 • S3 18/12 13:40 vs Mirassol FC (SP) [MANTENHA] 
+• S3 18/12 18:27 vs Mirassol FC (SP) [MANTENHA] 
 • S4 05/12 14:16 vs KF Skënderbeu [] 
 • S4 05/12 15:22 vs KF Skënderbeu [AJUSTE] Estilo de jogo Jogo de passe→Contra-ataque; Estilo 58→35
 • S4 05/12 15:59 vs KF Skënderbeu [AJUSTE] Formação 4-3-3 B→4-5-1; Estilo de jogo Jogo de passe→Remate à vista
 • S4 15/12 13:34 vs Gençlerbirligi [AJUSTE] Estilo de jogo Jogo de passe→Contra-ataque; Estilo 62→42
+• S4 18/12 18:29 vs Gaziantep [MANTENHA] 
 
 O QUE A IA APRENDEU (lições dos últimos jogos)
-• S1: Mantenha o Jogo de passe que apresentou bom aproveitamento e evite formações e estilos com desempenho abaixo do esperado contra humanos. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"} — preferir: {"formation":"","style":"Jogo de passe"}, {"formation":"5-3-2","style":""}
+• S1: Evite manter a formação 4-3-3 devido ao desempenho abaixo do esperado e priorize a 4-5-1, que apresenta melhor aproveitamento real de pontos. — evitar: {"formation":"4-3-3","style":""} — preferir: {"formation":"4-5-1","style":"Jogo de passe"}
 • S2: Evite repetir a formação 4-3-3 com Jogar pelas alas devido ao baixo desempenho histórico contra humanos. Prefira utilizar a formação 5-3-2 com Contra-ataque, que apresentou melhor aproveitamento relativo. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"} — preferir: {"formation":"5-3-2","style":"Contra-ataque"}
 • S3: Evite repetir a formação 4-2-3-1 e o estilo Jogo de passe após a derrota recente. Prefira usar a formação 4-5-1, que apresenta o melhor desempenho histórico com 2,0 pts/jogo. — evitar: {"formation":"4-2-3-1","style":"Jogo de passe"} — preferir: {"formation":"4-5-1","style":""}
 • S4: Mantenha a formação 4-5-1 com Jogo de passe, pois ela superou o rendimento esperado e evitou os tropeços recorrentes do 4-3-3. — evitar: {"formation":"4-3-3","style":""} — preferir: {"formation":"4-5-1","style":"Jogo de passe"}
