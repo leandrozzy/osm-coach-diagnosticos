@@ -196,6 +196,7 @@ APRENDIZADO DO MOTOR (o que pode bonificar, punir ou vetar)
 TESTE CONTROLADO ENTRE DUAS TÁTICAS (empate técnico na simulação, só contra humano)
 • S1 J14 vs FC Ingolstadt: 4-5-1 • Contra-ataque (já jogada 0×) × 4-5-1 • Remate à vista (0×) — diferença 0.038 pts; sugerida: 4-5-1 • Remate à vista
 • S2 J12 vs St Joseph's: 3-4-3 A • Contra-ataque (já jogada 0×) × 3-4-3 B • Remate à vista (0×) — diferença 0.034 pts; sugerida: 3-4-3 B • Remate à vista
+• S2 J13 vs St Joseph's: 4-2-4 B • Remate à vista (já jogada 0×) × 3-4-3 B • Remate à vista (0×) — diferença 0.003 pts; sugerida: 3-4-3 B • Remate à vista
 
 JOGO DECISIVO (pedidos à IA; só registro, NÃO pesa na tática até haver resultado confirmado)
 • S3 18/12 13:40 vs Mirassol FC (SP) [MANTENHA] 
@@ -205,6 +206,7 @@ JOGO DECISIVO (pedidos à IA; só registro, NÃO pesa na tática até haver resu
 • S4 05/12 15:59 vs KF Skënderbeu [AJUSTE] Formação 4-3-3 B→4-5-1; Estilo de jogo Jogo de passe→Remate à vista
 • S4 15/12 13:34 vs Gençlerbirligi [AJUSTE] Estilo de jogo Jogo de passe→Contra-ataque; Estilo 62→42
 • S4 18/12 18:29 vs Gaziantep [MANTENHA] 
+• S4 18/12 19:20 vs Gaziantep [AJUSTE] Formação 4-5-1→4-3-3 B; Marcação Homem-a-homem→À zona
 
 O QUE A IA APRENDEU (lições dos últimos jogos)
 • S1: Evite manter a formação 4-3-3 devido ao desempenho abaixo do esperado e priorize a 4-5-1, que apresenta melhor aproveitamento real de pontos. — evitar: {"formation":"4-3-3","style":""} — preferir: {"formation":"4-5-1","style":"Jogo de passe"}
