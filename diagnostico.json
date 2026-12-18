@@ -1,5 +1,5 @@
 {
- "at": 1797580159583,
+ "at": 1797590987312,
  "lastError": null,
  "app": {
   "version": "5.0.574",
@@ -58,8 +58,8 @@
    "8060bc71|search:gemini-3.5-flash": "20261215",
    "gemini-3.6-flash": "20261014",
    "55db6411|search:gemini-3.5-flash": "20261215",
-   "quotaDay": "20261217",
-   "resetAt": 1797580800000
+   "quotaDay": "20261218",
+   "resetAt": 1797667200000
   },
   "stage": ""
  },
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1797415399706",
-  "diaggit_status": "Enviado 18\/12 01:49: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviado 18\/12 04:49: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797550208501",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"2bb9b9361c940a25e94dbde074294a8b4585f67b\",\"diagnostico-motor.txt\":\"68f51fce65fe6d6a0beb52291901a025f53925ca\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"b6715ff754d1571547c02cac100f5b48acf53181\",\"diagnostico-motor.txt\":\"68f51fce65fe6d6a0beb52291901a025f53925ca\"}",
   "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -162678,7 +162678,8 @@
  ],
  "pipeline": [
   "22:48:50  Diagnóstico no GitHub: Enviado 17\/12 22:48: diagnostico.json, diagnostico.zip",
-  "01:49:19  Diagnóstico no GitHub: Enviado 18\/12 01:49: diagnostico.json, diagnostico.zip"
+  "01:49:19  Diagnóstico no GitHub: Enviado 18\/12 01:49: diagnostico.json, diagnostico.zip",
+  "04:49:47  Diagnóstico no GitHub: Enviado 18\/12 04:49: diagnostico.json, diagnostico.zip"
  ],
  "live": []
 }
