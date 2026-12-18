@@ -1,5 +1,5 @@
 {
- "at": 1797569331546,
+ "at": 1797580159583,
  "lastError": null,
  "app": {
   "version": "5.0.574",
@@ -96,7 +96,7 @@
   "world_slim_v1": "1",
   "daily_cap": "80",
   "kb_try_at": "1797415399706",
-  "diaggit_status": "Enviado 17\/12 22:48: diagnostico.json, diagnostico.zip",
+  "diaggit_status": "Enviado 18\/12 01:49: diagnostico.json, diagnostico.zip",
   "world_last_tick": "1797550208501",
   "preferred_provider": "auto",
   "world_sb_key": {
@@ -106,7 +106,7 @@
    ]
   },
   "world_mobile_data": "1",
-  "diaggit_last": "{\"diagnostico.json\":\"873d08a4eec629ee9ebd093cf75bbdc52266b508\",\"diagnostico-motor.txt\":\"68f51fce65fe6d6a0beb52291901a025f53925ca\"}",
+  "diaggit_last": "{\"diagnostico.json\":\"2bb9b9361c940a25e94dbde074294a8b4585f67b\",\"diagnostico-motor.txt\":\"68f51fce65fe6d6a0beb52291901a025f53925ca\"}",
   "meta_try_at": "1797374855681",
   "push_on": "0",
   "crest_miss_reset_v2": "1",
@@ -1391,7 +1391,7 @@
    "tick_armed": "true",
    "timer_3_train_ATA": "1797565949894",
    "timer_3_train_MEI": "1797565953301",
-   "fire_log": "18\/12 01:26:09 notificação enviada: 🏟 S2 • Obra do estádio terminou: Relvad\n18\/12 01:26:09 calendário avisou: 🏟 S2 • Obra do estádio terminou: Relvad\n18\/12 00:57:28 notificação enviada: 🏋 S4 • Treino terminou: Yahia Fofana (g\n18\/12 00:57:28 calendário avisou: 🏋 S4 • Treino terminou: Yahia Fofana (g\n18\/12 00:57:28 notificação enviada: 🏋 S4 • Treino terminou: Siaka Bakayoko \n18\/12 00:57:28 calendário avisou: 🏋 S4 • Treino terminou: Siaka Bakayoko ",
+   "fire_log": "18\/12 02:46:48 notificação enviada: 🏟 S4 • Obra do estádio terminou: Relvad\n18\/12 02:46:48 calendário avisou: 🏟 S4 • Obra do estádio terminou: Relvad\n18\/12 02:43:52 notificação enviada: 🏟 S3 • Obra do estádio terminou: Capaci\n18\/12 02:43:52 calendário avisou: 🏟 S3 • Obra do estádio terminou: Capaci\n18\/12 01:26:09 notificação enviada: 🏟 S2 • Obra do estádio terminou: Relvad\n18\/12 01:26:09 calendário avisou: 🏟 S2 • Obra do estádio terminou: Relvad",
    "timer_3_train_DEF": "1797565955293",
    "timer_1_train_GOL": "1797554668084",
    "alarm_1_tactic": "1797552720000",
@@ -162677,7 +162677,8 @@
   "1794146884692 S1 elenco: Contratação: Udol por 30,0M."
  ],
  "pipeline": [
-  "22:48:50  Diagnóstico no GitHub: Enviado 17\/12 22:48: diagnostico.json, diagnostico.zip"
+  "22:48:50  Diagnóstico no GitHub: Enviado 17\/12 22:48: diagnostico.json, diagnostico.zip",
+  "01:49:19  Diagnóstico no GitHub: Enviado 18\/12 01:49: diagnostico.json, diagnostico.zip"
  ],
  "live": []
 }
