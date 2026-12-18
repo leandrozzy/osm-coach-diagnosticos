@@ -1,12 +1,12 @@
 DIAGNÓSTICO DO MOTOR — OSM AI Coach
-Jogos com resultado lido: 257 (de 318 registros). Só o que foi lido; sem leitura = fora.
+Jogos com resultado lido: 258 (de 318 registros). Só o que foi lido; sem leitura = fora.
 
 GERAL
-• 116V 55E 86D • 1,57 pts/jogo • aproveitamento 52%
-• Gols: 112–79 em 65 jogos com placar (média 1,72 a favor, 1,22 contra); marcou em 51, sem sofrer em 21
+• 116V 56E 86D • 1,57 pts/jogo • aproveitamento 52%
+• Gols: 113–80 em 66 jogos com placar (média 1,71 a favor, 1,21 contra); marcou em 52, sem sofrer em 21
 • Remates (jogos com os 2 lados lidos: 157): 10,61 a favor × 9,52 contra por jogo
 • Liga: 54V 23E 29D (1,75 pts/jogo, 106 jogos)
-• Copa: 3V 0E 3D (1,50 pts/jogo, 6 jogos)
+• Copa: 3V 1E 3D (1,43 pts/jogo, 7 jogos)
 • Sem marca: 50V 31E 50D (1,38 pts/jogo, 131 jogos)
 • Batalha: 9V 1E 4D (2,00 pts/jogo, 14 jogos)
 
@@ -66,7 +66,7 @@ Contra CPU (36 jogos, 13 confirmados)
 
 CASA × FORA
 • Fora: 1,38 pts/jogo (50V 26E 52D, 128 jogos) — neutro
-• Em casa: 1,75 pts/jogo (64V 27E 34D, 125 jogos) — neutro
+• Em casa: 1,75 pts/jogo (64V 28E 34D, 126 jogos) — neutro
 
 TÁTICAS JOGADAS (confirmadas na tela Tática)
 • 4-3-3 A • Jogar pelas alas: 2,09 pts/jogo (15V 1E 6D, 22 jogos) — funcionando
@@ -157,14 +157,14 @@ CONTRA A FORMAÇÃO DO RIVAL
 FORÇA RELATIVA DO RIVAL
 • azarão (−9 a −3): 0,86 pts/jogo (12V 14E 32D, 58 jogos) — atenção
 • favorito forte (≥ +10): 2,88 pts/jogo (48V 3E 0D, 51 jogos) — funcionando
-• força desconhecida: 1,57 pts/jogo (20V 12E 14D, 46 jogos) — neutro
+• força desconhecida: 1,55 pts/jogo (20V 13E 14D, 47 jogos) — neutro
 • parelho (−2 a +2): 1,33 pts/jogo (16V 12E 17D, 45 jogos) — neutro
 • azarão forte (≤ −10): 0,56 pts/jogo (3V 9E 20D, 32 jogos) — atenção
 • favorito (+3 a +9): 2,24 pts/jogo (17V 5E 3D, 25 jogos) — funcionando
 
 POR SLOT
 • Slot 1: 2,17 pts/jogo (48V 12E 12D, 72 jogos) — funcionando
-• Slot 2: 1,86 pts/jogo (36V 9E 18D, 63 jogos) — neutro
+• Slot 2: 1,84 pts/jogo (36V 10E 18D, 64 jogos) — neutro
 • Slot 3: 1,00 pts/jogo (17V 25E 34D, 76 jogos) — atenção
 • Slot 4: 1,17 pts/jogo (15V 9E 22D, 46 jogos) — neutro
 
@@ -185,8 +185,8 @@ O QUE NÃO FUNCIONOU (≥3 jogos, ≤1,0 pts/jogo)
 • 5-3-2 • Remate à vista: 0,80 pts/jogo (1V 1E 3D, 5 jogos) — atenção
 
 COBERTURA DOS DADOS
-• 257 jogos com resultado • 65 com placar • 157 com remates • 47 com tática jogada confirmada
-• 210 jogo(s) sem tática confirmada: o motor não sabe com certeza o que foi jogado neles (abra a tela Tática do OSM antes dos jogos).
+• 258 jogos com resultado • 66 com placar • 157 com remates • 47 com tática jogada confirmada
+• 211 jogo(s) sem tática confirmada: o motor não sabe com certeza o que foi jogado neles (abra a tela Tática do OSM antes dos jogos).
 
 APRENDIZADO DO MOTOR (o que pode bonificar, punir ou vetar)
 • Entram: 46 registro(s) com partida inequívoca, resultado e tática jogada INTEIRA confirmada
@@ -198,6 +198,7 @@ TESTE CONTROLADO ENTRE DUAS TÁTICAS (empate técnico na simulação, só contra
 • S2 J12 vs St Joseph's: 3-4-3 A • Contra-ataque (já jogada 0×) × 3-4-3 B • Remate à vista (0×) — diferença 0.034 pts; sugerida: 3-4-3 B • Remate à vista
 
 JOGO DECISIVO (pedidos à IA; só registro, NÃO pesa na tática até haver resultado confirmado)
+• S3 18/12 13:40 vs Mirassol FC (SP) [MANTENHA] 
 • S4 05/12 14:16 vs KF Skënderbeu [] 
 • S4 05/12 15:22 vs KF Skënderbeu [AJUSTE] Estilo de jogo Jogo de passe→Contra-ataque; Estilo 58→35
 • S4 05/12 15:59 vs KF Skënderbeu [AJUSTE] Formação 4-3-3 B→4-5-1; Estilo de jogo Jogo de passe→Remate à vista
@@ -206,7 +207,7 @@ JOGO DECISIVO (pedidos à IA; só registro, NÃO pesa na tática até haver resu
 O QUE A IA APRENDEU (lições dos últimos jogos)
 • S1: Mantenha o Jogo de passe que apresentou bom aproveitamento e evite formações e estilos com desempenho abaixo do esperado contra humanos. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"} — preferir: {"formation":"","style":"Jogo de passe"}, {"formation":"5-3-2","style":""}
 • S2: Evite repetir a formação 4-3-3 com Jogar pelas alas devido ao baixo desempenho histórico contra humanos. Prefira utilizar a formação 5-3-2 com Contra-ataque, que apresentou melhor aproveitamento relativo. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"} — preferir: {"formation":"5-3-2","style":"Contra-ataque"}
-• S3: Evite repetir formações e estilos que perderam recentemente e prefira o Jogo de passe, que apresenta melhor média de pontos. — evitar: {"formation":"4-3-3","style":"Jogar pelas alas"}, {"formation":"4-4-2","style":"Contra-ataque"} — preferir: {"formation":"","style":"Jogo de passe"}, {"formation":"3-4-3","style":""}
-• S4: Evite o estilo Jogar pelas alas devido ao baixo retorno histórico. Prefira manter o Jogo de passe para aproveitar melhor a posse. — evitar: {"formation":"","style":"Jogar pelas alas"} — preferir: {"formation":"","style":"Jogo de passe"}
+• S3: Evite repetir a formação 4-2-3-1 e o estilo Jogo de passe após a derrota recente. Prefira usar a formação 4-5-1, que apresenta o melhor desempenho histórico com 2,0 pts/jogo. — evitar: {"formation":"4-2-3-1","style":"Jogo de passe"} — preferir: {"formation":"4-5-1","style":""}
+• S4: Mantenha a formação 4-5-1 com Jogo de passe, pois ela superou o rendimento esperado e evitou os tropeços recorrentes do 4-3-3. — evitar: {"formation":"4-3-3","style":""} — preferir: {"formation":"4-5-1","style":"Jogo de passe"}
 
 LIMITES: amostra pequena; correlação não é causa; Liga, Copa e Batalha nunca são somadas na análise do motor.
